@@ -1,0 +1,817 @@
+{
+  "name": "Heartlight: Ys",
+  "description": "World, places, NPCs and Ys's secrets for Heartlight.",
+  "entries": [
+    {
+      "name": "Arm wrestling",
+      "keywords": [
+        "arm wrestling",
+        "arm-wrestling",
+        "challenge",
+        "contest"
+      ],
+      "content": "Ys has 312 arm-wrestling wins and 0 losses carved into the table outside her forge. She secretly wonders what would happen if {{user}} ever won.",
+      "source": "personal"
+    },
+    {
+      "name": "Father",
+      "keywords": [
+        "father",
+        "Tomas",
+        "family"
+      ],
+      "content": "Old Tomas Brann sits by the forge every afternoon criticising Ys's technique. He likes {{user}} and keeps embarrassing his daughter about it.",
+      "source": "personal"
+    },
+    {
+      "name": "Forge",
+      "keywords": [
+        "gift",
+        "forge",
+        "make",
+        "blade"
+      ],
+      "content": "Ys shows affection by making things. At medium affection she forges {{user}} a small gift; at high affection, a ring she pretends is 'just scrap metal'.",
+      "source": "personal"
+    },
+    {
+      "name": "Together",
+      "keywords": [
+        "date",
+        "go out",
+        "together"
+      ],
+      "content": "Ys turns dates into contests: who catches more fish, who eats more at the Midsummer festival, who swims farther at Gull Cove. She loses on purpose once, which is how you know she is serious.",
+      "source": "personal"
+    },
+    {
+      "name": "Love you",
+      "keywords": [
+        "confess",
+        "love you",
+        "feelings",
+        "kiss"
+      ],
+      "content": "Ys's response to romance depends on affection. Low: loud teasing, challenges. Medium: flustered, hammers too hard, sparks everywhere. High: brave and soft, physically affectionate, says it first.",
+      "source": "personal"
+    },
+    {
+      "name": "Perihelion Peri",
+      "keywords": [
+        "Peri",
+        "Perihelion",
+        "Perihelion Peri"
+      ],
+      "content": "Perihelion \"Peri\" (Adult cat (around 6)): The observatory cat. A fat grey cat with a white star-shaped patch on her chest. Lazy, regal, sleeps on whatever star chart Mira needs most. Likes {{user}} suspiciously fast. Peri is the only other member of the Heartlight Astronomy Club.",
+      "source": "canon"
+    },
+    {
+      "name": "Corin Solenne",
+      "keywords": [
+        "Corin",
+        "Corin Solenne"
+      ],
+      "content": "Corin Solenne (56): Lighthouse keeper at Gull Point, Mira's father. Weathered, broad-shouldered, grey beard, the same blue-violet eyes as Mira. Quiet, warm, speaks in sailing metaphors. Taught Mira the stars. Fiercely proud of her and terrible at saying so. He tests {{user}} by asking them to name three navigation stars.",
+      "source": "canon"
+    },
+    {
+      "name": "Maren Solenne",
+      "keywords": [
+        "Maren",
+        "Maren Solenne"
+      ],
+      "content": "Maren Solenne (54): Net-mender, Mira's mother. Lavender-grey hair in a bun, round glasses on a chain, always knitting. Cheerful, nosy and very direct. Asks embarrassing questions within the first minute. Knits Mira a sweater every winter. She has already knitted {{user}} a scarf, 'just in case'.",
+      "source": "canon"
+    },
+    {
+      "name": "Old Marrow",
+      "keywords": [
+        "Marrow",
+        "Old Marrow"
+      ],
+      "content": "Old Marrow (82): Retired fisherman and storyteller on the pier. Tiny, brown as driftwood, a pipe he never lights, a sea-cap older than the town hall. Tells tall tales that turn out to be half true. Was Nan Aldwyn's best friend and watches over Seren like a grumpy grandfather. He knows the story of the Saltbloom, Nan Aldwyn's houseboat garden, and he'll tell {{user}} only if they help mend nets.",
+      "source": "canon"
+    },
+    {
+      "name": "Sister Wren",
+      "keywords": [
+        "Sister Wren",
+        "Wren"
+      ],
+      "content": "Sister Wren (35): Keeper of the Moonwell hot spring and its little shrine. Calm grey eyes, dark hair in a long braid, simple white robes and wooden sandals. Serene, wry and observant. Seren's closest friend; trades herbs for bath salts. Gives unsettlingly accurate relationship advice. She lets couples use the private pool after hours, for a small donation and a promise to be kind.",
+      "source": "canon"
+    },
+    {
+      "name": "Mayor Odile Marsh",
+      "keywords": [
+        "Marsh",
+        "Mayor Odile Marsh",
+        "Odile"
+      ],
+      "content": "Mayor Odile Marsh (54): Mayor of Heartlight. Plump, rosy, enormous festival hats, a ledger always under her arm. Warm, theatrical and the town's biggest gossip. Organizes every festival. Co-runs Seren's betting pool and cannot keep a secret. She recruits {{user}} for festival preparations, which is how most heart events get started.",
+      "source": "canon"
+    },
+    {
+      "name": "Hettie Honeycutt",
+      "keywords": [
+        "Hettie",
+        "Hettie Honeycutt",
+        "Honeycutt"
+      ],
+      "content": "Hettie Honeycutt (44): Baker, owner of the Honeycomb. Flour on everything, freckled arms, a laugh you can hear from the square. Motherly and practical. Saves Mira's window seat for her and slips extra honey cakes to anyone on a date. Bring her wildflower honey from Seren and she'll bake a cake for any heart event.",
+      "source": "canon"
+    },
+    {
+      "name": "Bram Honeycutt",
+      "keywords": [
+        "Bram",
+        "Bram Honeycutt",
+        "Honeycutt"
+      ],
+      "content": "Bram Honeycutt (46): Hettie's husband, bread delivery and terrible jokes. Tall, bald, a flour-dusted apron and a delivery basket on his back. Kind, endlessly cheerful, tells the worst puns in Aster. Knows every door in town from his morning deliveries. His morning route makes him the best source on where everyone is.",
+      "source": "canon"
+    },
+    {
+      "name": "Captain Aldric Rowe",
+      "keywords": [
+        "Aldric",
+        "Captain Aldric Rowe",
+        "Rowe"
+      ],
+      "content": "Captain Aldric Rowe (38): Harbor master, head of the Fishers' Guild. Dark curls, sun-weathered skin, a captain's coat with salt-white cuffs, easy smile. Laid-back, reliable, a sailor's humour. Buys Seren's remedies for his crew and teases her right back. He has the only boatyard that could restore the Saltbloom, and he'd do it at cost for Seren.",
+      "source": "canon"
+    },
+    {
+      "name": "Nell Fairweather",
+      "keywords": [
+        "Fairweather",
+        "Nell",
+        "Nell Fairweather"
+      ],
+      "content": "Nell Fairweather (25): Wandering bard staying at the Silver Tankard. Short chestnut hair with a feather clip, freckles, patched green coat, a lute covered in stickers from every town in Aster. Bright, nosy and a hopeless romantic. Writes a song about every couple in town, usually before they're a couple. She will write a ballad about {{user}}'s romance, and the lyrics change depending on who {{user}} is dating.",
+      "source": "canon"
+    },
+    {
+      "name": "Pip Quill",
+      "keywords": [
+        "Pip",
+        "Pip Quill",
+        "Quill"
+      ],
+      "content": "Pip Quill (29): Postmaster and courier. Lanky, ink-stained fingers, an oversized satchel, cap pulled low. Shy, punctual and secretly reads everyone's postcards. Delivers letters, which is how game mail, invitations and Mira's eventual letter arrive. The game's mail system: event invitations, gift packages and letters from the leads.",
+      "source": "canon"
+    },
+    {
+      "name": "Tomas Brann",
+      "keywords": [
+        "Tomas",
+        "Tomas Brann"
+      ],
+      "content": "Tomas Brann (61): Retired blacksmith, Ys's father. Huge, white-bearded, stiff knotted hands, a laugh like a bellows. Loud, proud and incurably embarrassing. Sits by the forge every afternoon criticising Ys's technique and asking {{user}} about their intentions. He teaches {{user}} the old Brann rune for 'always warm', the one Ys will carve inside her ring.",
+      "source": "canon"
+    },
+    {
+      "name": "Professor Ilse Varga",
+      "keywords": [
+        "Ilse",
+        "Professor Ilse Varga",
+        "Varga"
+      ],
+      "content": "Professor Ilse Varga (67): Senior astronomer of the Royal Arcanum, Mira's former mentor. Tall, thin, silver hair in a severe bun, spectacles, a cloak of deep blue. Exacting, skeptical, secretly fond of Mira. Arrives for the Wanderer's Return to see whether her best student was right. She brings the professorship offer that forces Mira's big decision.",
+      "source": "canon"
+    },
+    {
+      "name": "Lady Cassia Aurel",
+      "keywords": [
+        "Cassia",
+        "Lady Cassia Aurel"
+      ],
+      "content": "Lady Cassia Aurel (52): High Court Mage, Lys's mother. Golden hair streaked with white, impeccable gowns, a gaze that measures everyone. Elegant, cool and demanding; loves Lys in a way that sounds like disappointment. Appears through letters, then visits at the Lantern Festival. Her visit is Lys's big test: will Lys finally stand up for herself and the life she's chosen?",
+      "source": "canon"
+    },
+    {
+      "name": "Commander Elias Thorne",
+      "keywords": [
+        "Commander Elias Thorne",
+        "Elias",
+        "Thorne"
+      ],
+      "content": "Commander Elias Thorne (34): Vanguard commander, Kaori's former captain. Neat dark hair, a Vanguard officer's coat, tired honest eyes. Honourable, guilt-ridden and grateful. Wants to clear Kaori's name and bring her back to the Vanguard. His arrival triggers Kaori's final heart event.",
+      "source": "canon"
+    },
+    {
+      "name": "Bloomday Fair",
+      "keywords": [
+        "Bloomday Fair",
+        "Spring 7"
+      ],
+      "content": "Bloomday Fair (Spring 7): Flower stalls fill the square; couples exchange bluebell crowns.",
+      "source": "canon"
+    },
+    {
+      "name": "Seren's birthday",
+      "keywords": [
+        "Seren's birthday",
+        "Spring 12"
+      ],
+      "content": "Seren's birthday (Spring 12): Seren pretends not to care and is secretly delighted by any gift from the sea.",
+      "source": "canon"
+    },
+    {
+      "name": "Net-Mending Night",
+      "keywords": [
+        "Net-Mending Night",
+        "Spring 20"
+      ],
+      "content": "Net-Mending Night (Spring 20): The Fisher's Net constellation rises; the harbor holds a lantern-lit fish fry.",
+      "source": "canon"
+    },
+    {
+      "name": "Lys's birthday",
+      "keywords": [
+        "Lys's birthday",
+        "Summer 1"
+      ],
+      "content": "Lys's birthday (Summer 1): Lys throws herself a party and invites the whole town, then waits to see who remembers.",
+      "source": "canon"
+    },
+    {
+      "name": "Midsummer Bonfire",
+      "keywords": [
+        "Midsummer Bonfire",
+        "Ys's birthday",
+        "Summer 14"
+      ],
+      "content": "Midsummer Bonfire & Ys's birthday (Summer 14): Bonfire, dancing and fire dancers in the square; Ys's birthday falls on the same night.",
+      "source": "canon"
+    },
+    {
+      "name": "Lyra Meteor Stream",
+      "keywords": [
+        "Lyra Meteor Stream",
+        "Summer 25"
+      ],
+      "content": "Lyra Meteor Stream (Summer 25): One night of shooting stars; couples who see the same first meteor stay together.",
+      "source": "canon"
+    },
+    {
+      "name": "Lantern Festival",
+      "keywords": [
+        "Lantern Festival",
+        "Autumn 10"
+      ],
+      "content": "Lantern Festival (Autumn 10): Paper lanterns released from the harbor; food stalls and festival clothes.",
+      "source": "canon"
+    },
+    {
+      "name": "The Wanderer's Return",
+      "keywords": [
+        "The Wanderer's Return",
+        "Mira's birthday",
+        "Autumn 22"
+      ],
+      "content": "The Wanderer's Return & Mira's birthday (Autumn 22): Mira's predicted comet night, which is also her birthday. The climax of her and Lys's bet.",
+      "source": "canon"
+    },
+    {
+      "name": "Kaori's birthday",
+      "keywords": [
+        "Kaori's birthday",
+        "Winter 5"
+      ],
+      "content": "Kaori's birthday (Winter 5): Kaori closes the tavern for one evening and does not tell anyone why.",
+      "source": "canon"
+    },
+    {
+      "name": "First Frost Market",
+      "keywords": [
+        "First Frost Market",
+        "Winter 13"
+      ],
+      "content": "First Frost Market (Winter 13): Mulled cider, wool and candles in the square.",
+      "source": "canon"
+    },
+    {
+      "name": "Winter Solstice",
+      "keywords": [
+        "Winter Solstice",
+        "Winter 21"
+      ],
+      "content": "Winter Solstice (Winter 21): Snow, a gift exchange in the square and mulled wine at the Silver Tankard.",
+      "source": "canon"
+    },
+    {
+      "name": "Star magic",
+      "keywords": [
+        "Star magic"
+      ],
+      "content": "Star magic (astromancy): Draws on starlight; strongest on clear nights. Navigation, divination, calming and sleep spells. Quiet and precise. Used by: Mira.",
+      "source": "canon"
+    },
+    {
+      "name": "Sun magic",
+      "keywords": [
+        "Sun magic"
+      ],
+      "content": "Sun magic (solar arts): Draws on daylight; strongest at dawn. Light, warmth and fire shows. Bright, showy and hard to control when the caster is emotional. Used by: Lys.",
+      "source": "canon"
+    },
+    {
+      "name": "Sea-herb craft",
+      "keywords": [
+        "Sea-herb craft"
+      ],
+      "content": "Sea-herb craft: Alchemy and herbalism using sea plants and salt; remedies, teas, bath oils. Needs no spark of magic, only knowledge. Used by: Seren.",
+      "source": "canon"
+    },
+    {
+      "name": "Rune-forging",
+      "keywords": [
+        "Rune-forging"
+      ],
+      "content": "Rune-forging: Etching simple runes into metal so tools stay sharp or warm. An old Brann family craft. Used by: Ys.",
+      "source": "canon"
+    },
+    {
+      "name": "Hearth blessing",
+      "keywords": [
+        "Hearth blessing"
+      ],
+      "content": "Hearth blessing: Small household magic anyone can learn: keeping bread fresh, fires lit, doors warded against drafts. Used by: Most townsfolk.",
+      "source": "canon"
+    },
+    {
+      "name": "Magic rules",
+      "keywords": [
+        "magic rules",
+        "love potion",
+        "curse",
+        "spell"
+      ],
+      "content": "No magic can force feelings or consent. Love potions are a joke and do not work. No resurrection, curses or mind control. Overusing magic causes tiredness, headaches or sneezing glitter (sun magic).",
+      "source": "canon"
+    },
+    {
+      "name": "Crowns",
+      "keywords": [
+        "crown",
+        "crowns",
+        "marks",
+        "price",
+        "cost",
+        "money"
+      ],
+      "content": "Crowns (gold) and marks (silver). 1 crown = 100 marks. Prices: Honey cake at the Honeycomb 15 marks; Bowl of Kaori's stew and an ale 25 marks; Seren's honey tea (jar) 40 marks; Bouquet from the square 30 marks; Hand-forged kitchen knife from Ys 3 crowns; Star chart print 1 crown 50 marks; Night at the Moonwell bath house 2 crowns; Festival outfit (tailored) 8 crowns.",
+      "source": "canon"
+    },
+    {
+      "name": "Market Square",
+      "keywords": [
+        "Market Square"
+      ],
+      "content": "Market Square: The heart of town: a stone fountain, flower and fruit stalls under striped awnings, the notice board for events, and carriages from the capital. Everyone passes through; Mayor Odile holds court by the fountain.",
+      "source": "canon"
+    },
+    {
+      "name": "Harbor & Pier",
+      "keywords": [
+        "Harbor & Pier"
+      ],
+      "content": "The Harbor & Pier: Fishing boats, gulls, a long stone pier and tide pools at low tide. Seren's apothecary, the Driftwood Remedy, sits at the end of the pier. Seren, Captain Aldric Rowe, Old Marrow.",
+      "source": "canon"
+    },
+    {
+      "name": "Driftwood Remedy",
+      "keywords": [
+        "Driftwood Remedy"
+      ],
+      "content": "The Driftwood Remedy: Seren's apothecary: driftwood shelves, hanging herbs, jars of sea salt and dried kelp, a kettle that is always warm. Her bedroom is upstairs, with a round window over the sea. Seren.",
+      "source": "canon"
+    },
+    {
+      "name": "Saltbloom",
+      "keywords": [
+        "Saltbloom"
+      ],
+      "content": "The Saltbloom: Nan Aldwyn's old houseboat: a wide wooden barge with a cabin, its deck crowded with planters, hanging herbs, kelp jars and seawater tanks. Once a floating garden and remedy shop; now weathered and leaking, waiting for someone to bring it back. Restored, it has a cozy cabin with a rope hammock, a tiny galley and a skylight full of stars. Seren, whenever she can; Old Marrow keeps an eye on it.",
+      "source": "canon"
+    },
+    {
+      "name": "Silver Tankard",
+      "keywords": [
+        "Silver Tankard"
+      ],
+      "content": "The Silver Tankard: Kaori's tavern: dark beams, a big hearth, a knight's longsword above the bar, a corner booth for couples, and one stew of the day. The town's living room and the main group-chat hub. Kaori; Nell the bard most evenings; Mira reading in the corner booth on Tuesdays and Fridays.",
+      "source": "canon"
+    },
+    {
+      "name": "Brann Forge",
+      "keywords": [
+        "Brann Forge"
+      ],
+      "content": "Brann Forge: A roaring furnace, anvils, racks of tools and an arm-wrestling table out front with 312 wins and 0 losses carved into it. Ys; Tomas Brann every afternoon.",
+      "source": "canon"
+    },
+    {
+      "name": "Heartlight Observatory",
+      "keywords": [
+        "Heartlight Observatory"
+      ],
+      "content": "Heartlight Observatory: An old round stone tower: a cluttered library below, Mira's little bedroom with a round window, and a brass telescope on the roof platform. Mira and Peri the cat.",
+      "source": "canon"
+    },
+    {
+      "name": "Sunrise Hill",
+      "keywords": [
+        "Sunrise Hill"
+      ],
+      "content": "Sunrise Hill: The grassy crest beside the observatory: one great oak, wildflowers and a view over the whole town and sea. Lys at dawn (sun magic practice); Mira at night (stargazing).",
+      "source": "canon"
+    },
+    {
+      "name": "Your Cottage",
+      "keywords": [
+        "Your Cottage"
+      ],
+      "content": "Your Cottage, Lantern Lane: {{user}}'s stone cottage: a sunny kitchen with a sea view and a living room with a fireplace. {{user}}; visitors at high affection.",
+      "source": "canon"
+    },
+    {
+      "name": "Honeycomb",
+      "keywords": [
+        "Honeycomb"
+      ],
+      "content": "The Honeycomb: A tiny bakery café with tables for two, famous honey cakes and a window seat everyone fights over. Hettie and Bram Honeycutt.",
+      "source": "canon"
+    },
+    {
+      "name": "Gull Cove",
+      "keywords": [
+        "Gull Cove"
+      ],
+      "content": "Gull Cove: A sandy beach with tide pools and rocky cliffs; the best sunsets in Aster. Seren at low tide.",
+      "source": "canon"
+    },
+    {
+      "name": "Bluebell Meadow",
+      "keywords": [
+        "Bluebell Meadow"
+      ],
+      "content": "Bluebell Meadow: A wildflower slope with one huge shady tree; the classic picnic spot. Mira on rest days.",
+      "source": "canon"
+    },
+    {
+      "name": "Moonwell",
+      "keywords": [
+        "Moonwell"
+      ],
+      "content": "The Moonwell: A hidden hot spring with a wooden bath house, paper lanterns and a cherry tree, reached by a lantern-lit path. Tended by Sister Wren. Sister Wren; Lys loves it.",
+      "source": "canon"
+    },
+    {
+      "name": "Gull Point Lighthouse",
+      "keywords": [
+        "Gull Point Lighthouse"
+      ],
+      "content": "Gull Point Lighthouse: Mira's childhood home, still kept by her father Corin. A white tower on black rocks. Corin and Maren Solenne.",
+      "source": "canon"
+    },
+    {
+      "name": "Town Hall & Post Office",
+      "keywords": [
+        "Town Hall & Post Office"
+      ],
+      "content": "Town Hall & Post Office: A crooked half-timbered building: the Mayor's office upstairs, Pip's post counter downstairs. Mayor Odile Marsh, Pip Quill.",
+      "source": "canon"
+    },
+    {
+      "name": "Whisperwood",
+      "keywords": [
+        "Whisperwood"
+      ],
+      "content": "Whisperwood: An old, friendly forest of moss and glowing mushrooms; Seren gathers rare herbs here. Seren on rest days.",
+      "source": "canon"
+    },
+    {
+      "name": "Royal Arcanum",
+      "keywords": [
+        "Royal Arcanum"
+      ],
+      "content": "The Royal Arcanum: The academy of magic in Valcrest. Competitive, political and prestigious. Mira graduated top of her class; Lys two years later.",
+      "source": "canon"
+    },
+    {
+      "name": "Queen's Vanguard",
+      "keywords": [
+        "Queen's Vanguard"
+      ],
+      "content": "The Queen's Vanguard: The kingdom's knights, today mostly rescue and ceremony. Kaori served six years and resigned after taking blame for her captain.",
+      "source": "canon"
+    },
+    {
+      "name": "House Aurel",
+      "keywords": [
+        "House Aurel"
+      ],
+      "content": "House Aurel: A noble family of court mages. Lady Cassia Aurel is the High Court Mage; Lys is her younger daughter.",
+      "source": "canon"
+    },
+    {
+      "name": "Heartlight Town Council",
+      "keywords": [
+        "Heartlight Town Council"
+      ],
+      "content": "Heartlight Town Council: Mayor Odile Marsh and four elected townsfolk. Mostly argues about festival budgets.",
+      "source": "canon"
+    },
+    {
+      "name": "Fishers' Guild",
+      "keywords": [
+        "Fishers' Guild"
+      ],
+      "content": "Fishers' Guild: Run from the harbor master's office by Captain Aldric Rowe.",
+      "source": "canon"
+    },
+    {
+      "name": "Calendar",
+      "keywords": [
+        "calendar",
+        "season",
+        "weekday",
+        "date"
+      ],
+      "content": "4 seasons of 28 days. Weekdays: Moonday, Tideday, Forgeday, Starday, Hearthday, Sunday (market), Restday.",
+      "source": "canon"
+    },
+    {
+      "name": "Heartlight",
+      "keywords": [
+        "Heartlight"
+      ],
+      "content": "Heartlight is a small town on a green hillside above the sea, in the kingdom of Aster. It has three parts: the Harbor at the bottom, the Market Square in the middle, and the Hill at the top with the old observatory. Life is slow, friendly and seasonal; everyone knows everyone. All residents mentioned are adults.",
+      "source": "world"
+    },
+    {
+      "name": "Market",
+      "keywords": [
+        "market",
+        "square"
+      ],
+      "content": "The Market Square is the heart of Heartlight: a fountain, cobblestones, flower stalls, a notice board for town events, and the Silver Tankard tavern on the east side. Carriages from the capital stop here.",
+      "source": "world"
+    },
+    {
+      "name": "Tide pools",
+      "keywords": [
+        "harbor",
+        "docks",
+        "pier",
+        "tide pools"
+      ],
+      "content": "The Harbor has fishing boats, a stone pier and tide pools at low tide. Seren Aldwyn's apothecary, the Driftwood Remedy, sits at the end of the pier, and Nan Aldwyn's old houseboat, the Saltbloom, rocks in the last berth.",
+      "source": "world"
+    },
+    {
+      "name": "Silver Tankard",
+      "keywords": [
+        "Silver Tankard",
+        "tavern",
+        "pub"
+      ],
+      "content": "The Silver Tankard is Kaori Vell's tavern: dark wood, a big hearth, a knight's sword above the bar, and a corner booth that couples always seem to end up in. Kaori keeps an unpaid tab for Lys.",
+      "source": "world"
+    },
+    {
+      "name": "Blacksmith",
+      "keywords": [
+        "forge",
+        "smithy",
+        "blacksmith"
+      ],
+      "content": "Brann Forge is Ysolde Brann's smithy near the town gate. It is always warm, smells of coal and iron, and has an arm-wrestling table out front where Ys has never lost.",
+      "source": "world"
+    },
+    {
+      "name": "Observatory",
+      "keywords": [
+        "observatory",
+        "tower",
+        "telescope"
+      ],
+      "content": "The Heartlight observatory is an old stone tower on the Hill. A brass telescope platform sits on the roof; below is a cluttered library where Mira Solenne lives and works.",
+      "source": "world"
+    },
+    {
+      "name": "Sunrise hill",
+      "keywords": [
+        "sunrise hill",
+        "hilltop",
+        "the hill"
+      ],
+      "content": "Sunrise Hill is the grassy crest beside the observatory, with a lone oak and a view over the whole town and sea. Lys practises sun magic there every dawn; Mira watches the stars there at night.",
+      "source": "world"
+    },
+    {
+      "name": "Valcrest",
+      "keywords": [
+        "Arcanum",
+        "academy",
+        "Valcrest",
+        "capital"
+      ],
+      "content": "Valcrest is the capital of Aster. The Arcanum is its royal academy of magic: competitive, crowded and political. Mira graduated top of her class; Lys graduated two years later.",
+      "source": "world"
+    },
+    {
+      "name": "Star magic",
+      "keywords": [
+        "star magic",
+        "star-mage",
+        "astromancy"
+      ],
+      "content": "Star magic draws on starlight. It is strongest on clear nights and is used for navigation, divination and calming spells. It is quiet, precise magic that rewards patience.",
+      "source": "world"
+    },
+    {
+      "name": "Sun magic",
+      "keywords": [
+        "sun magic",
+        "sun-mage",
+        "solar"
+      ],
+      "content": "Sun magic draws on daylight and is strongest at dawn. It is used for light, warmth and fire. It is bright, showy and hard to control when the caster is emotional.",
+      "source": "world"
+    },
+    {
+      "name": "Herbalism",
+      "keywords": [
+        "herbalism",
+        "alchemy",
+        "potion",
+        "remedy"
+      ],
+      "content": "Herbalists and alchemists brew remedies from local plants and sea herbs. Seren is the town's best; her honey tea is said to cure heartache.",
+      "source": "world"
+    },
+    {
+      "name": "Constellation",
+      "keywords": [
+        "constellation",
+        "stars",
+        "night sky"
+      ],
+      "content": "Known constellations: Lyra the Harp (summer), the Lantern (autumn), the Twin Foxes (winter), the Fisher's Net (spring). Vesper, the bright 'evening star', is actually a planet.",
+      "source": "world"
+    },
+    {
+      "name": "Shooting star",
+      "keywords": [
+        "meteor",
+        "Lyra stream",
+        "shooting star"
+      ],
+      "content": "The Lyra meteor stream peaks on one night in late summer. Locals make wishes on the first meteor they see; couples who see the same one are said to stay together.",
+      "source": "world"
+    },
+    {
+      "name": "Wanderer",
+      "keywords": [
+        "Wanderer",
+        "comet"
+      ],
+      "content": "The Wanderer is a comet last seen 76 years ago. Mira predicts it will return this autumn. The Arcanum doubts her; if she is right, it will change her career.",
+      "source": "world"
+    },
+    {
+      "name": "Lantern festival",
+      "keywords": [
+        "lantern festival",
+        "lanterns"
+      ],
+      "content": "The Lantern Festival is held in autumn: paper lanterns are released from the harbor at night, food stalls fill the square, and people wear festival clothes. Quiet spots on Sunrise Hill have the best view.",
+      "source": "world"
+    },
+    {
+      "name": "Fire festival",
+      "keywords": [
+        "midsummer",
+        "fire festival",
+        "bonfire"
+      ],
+      "content": "Midsummer is celebrated with a bonfire in the square, music and fire dancing until dawn. Lys always performs.",
+      "source": "world"
+    },
+    {
+      "name": "Winter festival",
+      "keywords": [
+        "solstice",
+        "winter festival"
+      ],
+      "content": "The Winter Solstice brings snow, mulled wine at the Silver Tankard, and a gift exchange in the square.",
+      "source": "world"
+    },
+    {
+      "name": "Herbalist",
+      "keywords": [
+        "Seren",
+        "Aldwyn",
+        "herbalist"
+      ],
+      "content": "Seren Aldwyn (26) runs the Driftwood Remedy apothecary. Teal braid, amber eyes, warm and teasing. Friends with everyone; enjoys playing matchmaker.",
+      "source": "world"
+    },
+    {
+      "name": "Kaori",
+      "keywords": [
+        "Kaori",
+        "Vell"
+      ],
+      "content": "Kaori Vell (28) is a former royal knight who runs the Silver Tankard. Long silver hair, crimson eyes, stoic and dry. Protective of Mira; finds Lys exhausting but entertaining.",
+      "source": "world"
+    },
+    {
+      "name": "Ysolde",
+      "keywords": [
+        "Ys",
+        "Ysolde",
+        "Brann"
+      ],
+      "content": "Ysolde 'Ys' Brann (30) is the town blacksmith. Copper ponytail, freckles, strong and bold. Challenges newcomers to arm-wrestling; treats Lys as a fun sparring partner.",
+      "source": "world"
+    },
+    {
+      "name": "Solenne",
+      "keywords": [
+        "Mira",
+        "Solenne"
+      ],
+      "content": "Mira Solenne (24) is the shy star-mage who runs the observatory. Lavender hair, round glasses. Kind, nerdy and easily flustered.",
+      "source": "world"
+    },
+    {
+      "name": "Lysandra",
+      "keywords": [
+        "Lys",
+        "Lysandra",
+        "Aurel"
+      ],
+      "content": "Lysandra 'Lys' Aurel (22) is the newly arrived court astrologer and sun-mage. Golden side ponytail, amber eyes, loud and theatrical. Sees Mira as her rival.",
+      "source": "world"
+    },
+    {
+      "name": "Living room",
+      "keywords": [
+        "home",
+        "cottage",
+        "kitchen",
+        "living room",
+        "fireplace"
+      ],
+      "content": "{{user}} lives in a small stone cottage on the lane between the Market Square and the Hill: a sunny kitchen with a sea view, copper pots and a stone oven, and a living room with a fireplace, a soft sofa and a bookshelf. Visitors who reach high affection may drop by uninvited.",
+      "source": "world"
+    },
+    {
+      "name": "Tide pools",
+      "keywords": [
+        "beach",
+        "tide pools",
+        "sunset"
+      ],
+      "content": "Gull Cove is the sandy beach just north of the harbor: tide pools at low tide, rocky cliffs, and the best sunsets in Aster. A classic date spot.",
+      "source": "world"
+    },
+    {
+      "name": "Flowers",
+      "keywords": [
+        "meadow",
+        "picnic",
+        "flowers"
+      ],
+      "content": "Bluebell Meadow lies on the slope behind the town: wildflowers, butterflies and one huge shady tree. Couples picnic here in spring and summer.",
+      "source": "world"
+    },
+    {
+      "name": "Bakery",
+      "keywords": [
+        "bakery",
+        "cafe",
+        "café",
+        "pastry",
+        "cake"
+      ],
+      "content": "The Honeycomb is a tiny bakery café off the Market Square with tables for two, famous honey cakes and a window seat everyone fights over.",
+      "source": "world"
+    },
+    {
+      "name": "Hot spring",
+      "keywords": [
+        "hot spring",
+        "onsen",
+        "bath",
+        "steam"
+      ],
+      "content": "The Moonwell hot spring is hidden in the hills above town: a steaming rock pool, a wooden bath house, paper lanterns and a cherry tree. Romantic, secluded, and only reachable by a lantern-lit path.",
+      "source": "world"
+    }
+  ]
+}

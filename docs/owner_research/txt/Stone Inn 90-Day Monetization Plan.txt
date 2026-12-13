@@ -1,0 +1,325 @@
+ 
+ Stone Inn 90-Day Monetization Plan 
+ 90 days · Day 1 started — GO given · Mara & Elias · $0 production
+ The Stone Inn plan: sell the pack first, let the chats feed it.
+ One IP, four core income streams — plus five test streams added now: merch, reviews, tutorials, guides and a game, with NFTs as a conditional test only. Launched in the order that gets cash in fastest with the least platform risk. Chats are the funnel. The product you own is the income. Everything below is built on the free stack — your Horde kudos, SillyTavern locally, and $0 video tools — so production cash cost stays at $0 and the first sale already covers cash costs. Quality over quantity, costs down, margin up.
+ See the first launch ↓ 
+ See the new streams 
+ Try the revenue calculator 
+ Launch first — the decision
+ Stream 1: The Stone Inn Founder Pack on Gumroad
+ This is first because the core assets already exist — Mara's card, Elias's card, both lorebooks, both rulebooks, the fire-side art — and Gumroad pays you directly at a 90/10 split with no audience threshold, no leaderboard, and no per-message gem tax on your buyer. The few pack extras that don't exist yet (install guide, alternate greetings, Chapter 1) are built in Days 1–10, before launch. Every other stream needs traffic you don't have yet. This one only needs one link.
+ Chat platforms launch in the same fortnight, but as free funnels pointing at the pack — not as the income bet. That flips the usual mistake: most creators wait months for platform payouts that, in our research, are thin or don't exist in cash at all.
+ Launch price — Core pack
+ $19
+ Deluxe: $39 · Founder first-50 price: $14 for 7 days, then $19. You keep ~$17.10 per Core sale after Gumroad's 10%.
+ Break-even: 1 sale. Cards, art and video are made with the free stack below — no render bill, no editor subscription, no voice licence to recoup first. The real cost is time, not cash.
+ The first product
+ What the $19 actually buys
+ Split honestly: what's already built in this project, and what I build in Days 1–10 to complete the pack before it goes on sale.
+ Core — $19
+ Already built
+ Mara card — PNG with embedded V2 JSON + separate JSON backup
+ Elias Thorn card — PNG with embedded V2 JSON + Tipsy-ready JSON
+ Stone Inn lorebook / worldbook — 5 SpicyChat entries, 7 Tipsy entries
+ Rulebook — Trust / Warmth / Desire / Night meters + paste-ready rules text
+ Built in Days 1–6, before launch — with free tools
+ Install guide: import on SpicyChat, Janitor, SillyTavern & Tipsy in under 5 minutes — tested in your local SillyTavern first, our free QA lab
+ Cards finished in SillyTavern + KoboldAI Lite / Ollama locally — no per-token writing bill
+ Deluxe — $39 Most margin 
+ Everything in Core
+ Art pack — fire-side portraits & inn illustrations already created on AI Horde + ArtBot with your kudos, upscaled free in Upscayl , finished in GIMP , resized to wallpapers in Days 1–6
+ Built in Days 1–10, before launch
+ 6 alternate greetings — 3 for Mara, 3 for Elias, including the storm-night opening
+ Chapter 1: “The Debt Comes Home” — the Stone Inn story that sets up both chats
+ Future inclusion, not an existing asset
+ Free updates for 90 days — every new greeting and lore entry we ship during this plan, added as it's created
+ Deluxe is the anchor: priced so Core looks easy, and so a $12/month subscription later looks cheap by comparison.
+ Production — the free ones, worked in
+ The $0 stack that builds everything in this plan
+ This isn't a separate shopping list anymore — it's how each job in the 90 days actually gets done. One free tool per job, chosen for quality, not just price. If a free tool can't do the job well, we don't use it; we just don't pay for a second tool that does the same thing. Your two unfair advantages are already in hand: a large AI Horde kudos balance and SillyTavern running locally .
+ A
+ Images — Horde kudos, spent like money
+ Used for: every Mara & Elias render, pack art, wallpaper pack, POV stills, Fanvue art drops.
+ AI Horde + ArtBot — main renderer. Kudos never expire; your balance is queue priority, not a bill. Spend it only on hero portrait + 2–3 variants per character, at 1024px, 20–30 steps, same seed / reference for consistency.
+ ComfyUI (local, if your GPU allows) — repeat poses and outfit variants once a look is locked, so we stop burning kudos on retries.
+ Upscayl — free local upscale to print / wallpaper size. GIMP — crop, clean-up, text-free cover finishing.
+ Days 1–6 Elias full-body set Pack 2 art 
+ B
+ Writing, cards & QA — local first
+ Used for: greetings, chapters, lorebooks, rulebooks, commission builds, every QA pass.
+ SillyTavern (yours, local) — the test lab. Every card is played before it ships: greeting hook, lore triggers, meter rules. A broken card kills retention; a tested one keeps it. This is why Stone Inn stays the working name in the plan and SillyTavern stays the tool we test in.
+ KoboldAI Lite / KoboldCpp + Ollama / LM Studio — free local drafting for chapters and alternate greetings, no per-token cost.
+ RisuAI / Agnaistic / LoreWeaver — free second-opinion frontends for lorebook structure when SillyTavern view isn't enough.
+ Days 2–3 QA log Every Friday chapter Commissions 
+ C
+ Voice — free and commercially safe
+ Used for: every TikTok / Shorts / Rumble voiceover.
+ Edge TTS — fastest free voice for drafts and most POVs. Kokoro / AllTalk V2 (local) — warmer, cloned-style delivery once a voice is chosen for Mara and for Elias.
+ Your own voice on your phone — still the most trusted option for the innkeeper POVs, and always licence-clean.
+ Not ElevenLabs Free — free-plan audio is non-commercial with attribution only. We never put it on a monetised video. If voice ever needs a paid licence, that's the $5 Starter decision in the minimal-pay list — not a default.
+ 3 POVs / week 150–180 words ≈ 60–75 sec 
+ D
+ Video & Shorts — one 9:16 file, four platforms
+ Used for: TikTok, YouTube Shorts, Instagram Reels and Rumble — same file, same day.
+ OBS Studio — free screen-record of SillyTavern chats. That's our top POV format: no actor, no camera, just the chat playing out.
+ CapCut Free — fastest edit: auto-captions, 1080p export, hook in first 3 seconds, end on a choice. Avoid templates / effects with a Pro badge — those are what add a watermark.
+ DaVinci Resolve Free — quality pass for hero POVs, no watermark, up to 4K/60. Shotcut / Kdenlive / Clipchamp — open-source fallback on a weaker PC.
+ OpusClip Free (sparingly) — 60 min/month to cut a long video into Shorts; free exports are watermarked and expire in 3 days, so download same day.
+ TikTok YT Shorts Reels Rumble 
+ The video pipeline — now the default for Weeks 3–13
+ Script locally (free): draft in SillyTavern / KoboldAI Lite / Ollama. Hook in 3 seconds, 150–180 words, end on the exact choice the chat opens with.
+ Visuals from kudos: reuse the pack render or record the SillyTavern chat in OBS — don't generate a new image per video.
+ Voice for $0: Edge TTS for speed, Kokoro / AllTalk locally for the keeper voice, or your own voice.
+ Edit once: CapCut Free for speed, Resolve Free for the hero cut. Captions always on — most Shorts are watched muted.
+ Post everywhere, same day: one 9:16 export to TikTok, YouTube Shorts, Reels and Rumble. 3× a week: 1 Elias, 1 Mara, 1 chat-POV. No platform gets an exclusive we paid to make.
+ The 3 launch POVs, already scripted in the toolbox: Elias — “POV: the man who owns your inn's debt just walked in from the storm… Marry me tonight, and the inn is yours to keep.” · Mara — “POV: you're late, wet, and tired — and the innkeeper kept your seat warm.” · Storm door — “POV: the door locks at midnight. No one goes out in the storm.”
+ Kudos rules — so the balance lasts the 90 days
+ Small first: 1024px, 20–30 steps, prove the pose — upscale free afterwards
+ Hero + 2–3 variants only per character / outfit; no 20-image dumps
+ Same seed + reference image for Mara and for Elias, every time
+ Never spend kudos on a test SillyTavern or a draft cover can settle
+ Selling for $0 upfront
+ Gumroad + Patreon — no monthly fee, they take a cut per sale only, which is why the pack can launch before any revenue
+ Ko-fi Free + itch.io (0–10% you set) — free mirror listings for the pack, so one store going down never stops sales
+ Rule for anything paid: only if a free tool blocks a paid outcome, one at a time, in the minimal-pay order — OpenRouter $10 one-off → ElevenLabs Starter $5/mo → CapCut Standard $9.99/mo → Ko-fi Gold $12/mo → Canva Pro → Resolve Studio $295. Cancel if it doesn't earn back in 30 days.
+ Net effect on the plan: production cash cost for Days 1–90 is budgeted at $0 . That doesn't make the revenue scenarios more likely — promotion still decides that — but it removes the cost hurdle entirely: we don't need to “earn back” tool bills before we're in profit.
+ All prices, all streams
+ The price list for the whole 90 days
+ Launch prices are test prices. We review them on Day 30 and Day 60 against real sales — we don't guess twice. Platform splits are from the research already done for SpicyChat, Tipsy, CaiChat, CharTale, Botreon, Fanvue, Patreon and Gumroad.
+ Founder Pack — Core 
+ Gumroad · Launch Day 10 
+ $19 $14 first 50 / 7 days 
+ Your highest-margin sale. 90/10 Gumroad split → ~$17.10 kept. This is Stream 1.
+ Founder Pack — Deluxe 
+ Gumroad · Launch Day 10 
+ $39 ~$35.10 kept 
+ Anchor tier. Alternate greetings, art pack, Chapter 1, 90 days of updates.
+ Pay-per-chat — CaiChat first, then Tipsy & CharTale 
+ Ports live Day 7–14 
+ Free entry Paid chats on platform pricing 
+ CaiChat ranked #1 for Stone Inn: 80–100% of model costs on purchased tokens, $10 payout minimum. Tipsy pays in gems per chat (no public per-chat rate — we never promise one). CharTale: 20% of reader payments, $5 minimum. Free entry matters because Tipsy gives daily free gems for login + challenges — short, hooky replies ending on a choice get value in 1–3 messages.
+ Fanvue — Stone Inn After Dark 
+ Launch Day 32 
+ $12 per month · 80/20 split 
+ The recurring base for the adult persona side. $20 payout minimum. Weekly exclusive scene + art drop. SFW teasers stay public; the inn door closes here.
+ Patreon — Stone Inn Story Club 
+ Launch Day 32 · SFW 
+ $5 / $15 / $25 per month · you keep 88–95% 
+ Hearth $5: early chapters + polls. Innkeeper $15: + lore drops, alternate greetings, art. Stone Room $25: + monthly live Q&A and name-in-the-lorebook. Patreon stays SFW by design — that's its platform rule, not a limitation to fight.
+ Custom commissions — persona architect work 
+ Waitlist Day 45 · First slots Day 52 
+ $59 / $149 / $299 per commission 
+ Scene $59: one custom greeting + scene for Mara or Elias. Character $149: full original card + lorebook for a client. World $299: character + worldbook + rulebook, Cave-Basic dual-track build. Highest rate per hour of any stream — and every client build is a case study for the pack.
+ Reach ports — SpicyChat & Janitor 
+ Live Day 7 · $0 price 
+ Free Affiliate is the cash route 
+ Mara lives here for volume. Research found no creator cash payout on SpicyChat — only top-10 leaderboard premium prizes and a 30% affiliate programme. So we treat it honestly: discovery + affiliate links, never counted as chat income.
+ Workshop — “Build a card that retains” 
+ Day 75–90 · Only if the waitlist hits 30 
+ $97 Early bird $67 
+ Your persona-architect system as a teachable product: greeting hooks, lorebook design, gem-economy reply craft. Launched last, on purpose — by Day 75 you'll have 60 days of real Stone Inn numbers to teach from.
+ Guides — PDF playbooks 
+ Gumroad / Ko-fi · First guide Day 14 
+ $17 / $27 ~90% kept on Gumroad 
+ Lorebook & Rulebook Guide $17 and SillyTavern QA + Horde Kudos Guide $27 — the exact free-stack system from this plan, written from real Mara / Elias builds. No new tool cost: drafted locally, laid out in GIMP / free docs tools.
+ Merch — print-on-demand only 
+ Test Day 30+ · No inventory, no stock 
+ $29 tee · margin depends on store 
+ On a marketplace you typically keep only $2–$5 per sale ; on your own store about $9–$11 on a $29 tee . Art prints via INPRNT pay 50% . Designs reuse existing Horde art, finished free in GIMP — we never buy stock upfront.
+ Game — Stone Inn visual novel 
+ itch.io · Prototype Day 60+ 
+ $9.99 itch.io cut you set: 0–100%, default 10% 
+ Ren'Py is free. Chapter 1 of “The Debt Comes Home” rebuilt as a playable visual novel from art and script we already own. Honest range from the research: most itch.io games earn under $100 ; well-marketed ones $500–$5,000 .
+ Reviews & tutorials — free content 
+ TikTok / Shorts / Reels / Rumble · From Day 7 
+ Free Cash route is affiliate + guide sales 
+ Honest reviews of cards, tools and platforms we actually use, plus 60-second tutorials. No invented income line: they earn by sending viewers to the pack, the guides and disclosed affiliate links (e.g. SpicyChat 30%).
+ NFT — Founder Key (conditional test only) 
+ Day 60–90 · Only if 25+ Founder Packs sold 
+ $19–$39 50 editions · OpenSea 1% seller fee 
+ 1-of-50 collectible that unlocks the Deluxe pack + a private lore entry — utility, not speculation. Lazy minting on Base / Polygon: buyer pays gas, you pay $0 upfront. Honest expectation: $0–$200 total in 90 days. Full verdict in the section below.
+ More streams — in test order
+ Merch, reviews, tutorials, guides, games — and NFTs, honestly
+ None of these replace the core four. They are sequenced by cost and proof: free content first (it also promotes the pack), no-inventory merch second, a game only once we have an audience, and NFTs last and conditional. If a test doesn't earn, it gets paused at the Day 60 / Day 90 review like everything else.
+ 05
+ Tutorials — free, from Day 7
+ The fastest new stream to start because we already do the work: every SillyTavern QA pass, Horde render and lorebook fix is a 60-second tutorial waiting to be recorded.
+ Format: OBS screen-record + Edge TTS / Kokoro voice + CapCut Free — same $0 pipeline as the POVs, one extra video a week
+ Topics: “Import a card in 5 minutes”, “Spend Horde kudos without wasting them”, “Write a greeting that ends on a choice”
+ Job: trust + search traffic → pack, guides and workshop waitlist. Tutorials are the funnel, not the product
+ Verdict: Do now Cost $0 
+ 06
+ Guides — paid PDFs, from Day 14
+ Tutorials prove the topic; guides package the full system. This is the workshop in written form, months earlier and at a price anyone can pay.
+ Guide 1 ($17): Lorebook & Rulebook Guide — Trust / Warmth / Desire / Night meters, entry structure, paste-ready templates from Mara & Elias
+ Guide 2 ($27): SillyTavern QA + Horde Kudos Guide — the local test workflow and the kudos rules from the $0 stack section
+ Built free: drafted in Kobold / Ollama locally, cover in GIMP, sold on Gumroad / Ko-fi at ~90% kept
+ Verdict: Do now Feeds the $97 workshop 
+ 07
+ Reviews — honest, disclosed, from Day 7
+ Reviews of the tools and platforms in this plan — ArtBot, SillyTavern frontends, Tipsy, CaiChat, CharTale — from actual Stone Inn use, not press releases.
+ Rules: only what we've tested, affiliate links always disclosed, negatives included — that's what makes the positives believable
+ Cash route: disclosed affiliate (SpicyChat 30% is the one already in this plan) + viewers converting to pack / guide buyers
+ Never: paid praise, invented ratings, or a “review” of a tool we haven't run a card through
+ Verdict: Do now Income = affiliate + funnel only 
+ 08
+ Merch — print-on-demand, Day 30+
+ Merch only works with zero stock risk. The maths is thin, so it launches after the pack — to buyers who already want the inn on a shirt, not as a discovery channel.
+ Products: fire-side art tee ($29), Mara / Elias art prints, “The door locks at midnight” mug — all from existing Horde renders, upscaled free in Upscayl
+ Margins, honestly: $2–$5 per sale on a marketplace vs ~$9–$11 on a $29 tee in your own store; INPRNT pays 50% on prints — so prints and own-store first
+ Rule: print-on-demand only, no bulk order, no inventory. If 90 days pass with under 10 merch sales, it stays a side listing, not a focus
+ Verdict: Test Day 30+ Cost $0 upfront 
+ 09
+ Game — Ren'Py visual novel, Day 60+
+ Chapter 1 already exists as a Deluxe asset. Ren'Py turns it into a playable game for $0 — same script, same art, choices where the chat greetings end on a choice.
+ Build: Ren'Py (free) + existing Horde art + Kokoro / AllTalk voice clips; free Chapter 1 demo on itch.io, full version $9.99
+ itch.io terms: you set the revenue cut from 0–100% (default 10%) — we set 10% and keep ~90%
+ Expectation: most games earn under $100; $500–$5,000 needs real marketing — which by Day 60 is exactly what the POV + tutorial engine is for
+ Verdict: Prototype Day 60+ Reuses owned assets 
+ 10
+ NFTs — not a core stream. Test once, if ever.
+ Short answer from the research: technically possible, not a main income stream in 2026. The market collapsed and the buyers left.
+ The collapse: annual trading volume fell from over $50 billion in 2022 to roughly $1.2 billion year-to-date in 2026 — a decline over 97%. Active traders fell from 529,000+ at peak to under 20,000 in Q1 2026; about 6,000 daily buyers remain
+ Prices & royalties: average sale ~$400 at the boom, ~$96 in 2025, ~$57 in a late-2026 sample week. Median small-creator royalty income is under $1,000 a year, and royalties (ERC-2981) are voluntary — marketplaces can make them optional
+ Platforms closing: Binance NFT, Nifty Gateway, Foundation, Kraken NFT, X2Y2 and JPG.Store have all shut down since early 2025. OpenSea is still open and charges sellers 1%
+ The only sane test: 50× “Stone Inn Founder Key” at $19–$39, lazy-minted on Base / Polygon (cents, buyer pays gas, $0 upfront for us), each unlocking the $39 Deluxe pack + a private lore entry. No utility = no sale
+ Gate: Day 60–90, only if the Founder Pack has already sold 25+. Expectation $0–$200 total — proof of demand if it sells, not a business if it doesn't
+ Verdict: Conditional test only Never in the core forecast 
+ Sequencing rule for all five: free content (tutorials / reviews) → cheap owned products (guides) → no-inventory physical (merch) → reused-asset product (game) → conditional collectible (NFT). Each step funds and de-risks the next, and none of them add a tool bill — every one is built with the $0 stack above.
+ Why this order
+ Four core streams, five tests — one rule: nothing over 40%
+ 01
+ Owned products — first
+ The Gumroad Founder Pack (Day 10) and Pack 2 (Day 65). Money lands in your account, on your terms. No algorithm can take it away.
+ 02
+ Chats + affiliate — the funnel
+ Mara for reach (SpicyChat, Janitor), Elias for the paying Tipsy audience, CaiChat/CharTale for actual per-chat cash, plus SpicyChat's 30% affiliate. Every greeting ends with the pack link path.
+ 03
+ Subscriptions — the recurring base
+ Fanvue ($12) + Patreon ($5 / $15 / $25), launching Day 32 — only once there's a story archive to subscribe to . A subscription with nothing behind it churns in week one.
+ 04
+ Services & teaching — your skill
+ Custom commissions at $59 / $149 / $299 from Day 52, and the $97 workshop in Days 75–90 if the waitlist proves demand. Highest rate per hour of the four streams.
+ The research pattern behind this: most creators earn near zero early, and the curve is steep. The accounts that do earn run 3–4 streams at once rather than betting on one platform. This plan is built to be that stack — in the order that pays soonest. The five test streams (tutorials, guides, reviews, merch, game, plus the conditional NFT) sit outside the 40% rule until one of them proves itself for a full month — a test that spikes once doesn't get to become a dependency.
+ The 90 days
+ Three phases, no dead weeks
+ Days 1–30 · Sell
+ First sale
+ Package what exists, port it everywhere, make the first dollar from a product you own.
+ Days 1–6: Pack assembly & sales page — SillyTavern QA, ArtBot renders, GIMP / Upscayl finish, all $0
+ Day 7: Mara & Elias ports live
+ Day 10: Founder Pack launches at $14
+ Day 17: Price rises to $19 / $39
+ Days 10–30: 12 POVs made in OBS + CapCut Free / Resolve Free, daily free-gem hooks on Tipsy
+ Day 7+: Tutorial Shorts + honest reviews start (free funnel) · Day 14: Guide 1 ($17) live
+ Days 31–60 · Subscribe
+ Recurring base
+ Turn one-off buyers into monthly income, and open the highest-rate stream: your skill itself.
+ Day 32: Fanvue $12 + Patreon $5/$15/$25 live
+ Weekly: one Stone Inn chapter, every Friday — drafted locally in Ollama / Kobold, checked in SillyTavern
+ Day 30+: Merch test live — print-on-demand only, prints + own store first
+ Day 45: Commission waitlist opens
+ Day 52: First 3 commission slots at $59–$299 — built with the same free stack, so margin is time only
+ Day 60: Price & funnel review, kill what's dead
+ Days 61–90 · Scale
+ Second products
+ Only now — with real numbers — do we build the things that need proof: pack two, events, teaching.
+ Day 65: Pack 2 — “Winter at the Inn” ($24 / $44) — new Horde art batch, kudos-budgeted in advance
+ Day 60+: Ren'Py visual novel prototype — free demo on itch.io, full version $9.99
+ Seasonal event entries on Tipsy & CrushOn
+ Day 60–90: NFT Founder Key test — only if 25+ Founder Packs sold, $0 upfront, $0–$200 expected
+ Day 75: Workshop waitlist check (30 = go) — teach the free stack itself as part of the curriculum
+ Days 80–90: Affiliate push — SpicyChat 30%, Tipsy referrals
+ Day 90: Full review & next-90 plan
+ Week by week
+ What actually happens, in order
+ Tap a phase to open it. Every task below is either mine to execute or yours to approve — see the split further down.
+ Weeks 1–2 — Build & launch the pack 
+ Asset audit (done Day 1): Mara + Elias PNGs verified with embedded V2, all JSONs parse clean. Still missing: V3 ccv3 chunk, CaiChat / CharTale versions, SillyTavern QA log, Elias full-body renders, sales copy.
+ Pack assembly — $0 tools only: renders finished in ArtBot / Upscayl / GIMP, cards QA'd in your local SillyTavern, drafts in KoboldAI Lite / Ollama. I build the Core and Deluxe bundles, the install guide, and the Gumroad sales copy.
+ Ports: Mara to SpicyChat & Janitor for reach; Elias to Tipsy & CaiChat for cash. Greetings rewritten per platform — Tipsy gets the short, choice-ending, free-gem-friendly version.
+ Launch: Founder price $14 for the first 50 buyers or 7 days. Announcement POV #1 — recorded in OBS, voiced with Edge TTS / Kokoro, edited in CapCut Free — goes out the same day to TikTok, Shorts, Reels and Rumble.
+ Weeks 3–4 — Traffic engine on 
+ 12 POVs across the month — 3 a week, one 9:16 file posted to TikTok, YouTube Shorts, Reels and Rumble the same day: “POV: he owns your inn's debt” (Elias) and “POV: the innkeeper remembers your tea” (Mara), each ending on the choice the chat opens with. Pipeline: local script → OBS SillyTavern recording or existing Horde render → Edge TTS / Kokoro voice → CapCut Free (Resolve Free for hero cuts).
+ Tutorials & reviews start: one tutorial Short a week from the QA work we're already doing, and honest, affiliate-disclosed reviews of tools we've actually tested. Both funnel to the pack — no separate production cost.
+ Day 14 — Guide 1 live: the Lorebook & Rulebook Guide ($17) on Gumroad, built from the Mara / Elias system. Guide 2 ($27, SillyTavern QA + kudos) follows once tutorial comments show what people actually ask.
+ Daily Tipsy habit: log in, claim free gems, run the daily challenges — and design every Elias reply so a free player feels the story in 1–3 messages.
+ Day 17 price rise to $19 / $39, announced 48 hours ahead so the founder price does real urgency work.
+ Chapter 1 published free as the top of the story funnel; Chapter 2 becomes the first Deluxe / Patreon asset.
+ Weeks 5–8 — Subscriptions & commissions 
+ Day 30+ merch test: print-on-demand listings go live — INPRNT prints (50%) and own-store tees (~$9–$11 kept on $29) before any marketplace listing ($2–$5). Designs are existing art, upscaled free. No stock bought, ever.
+ Day 32: Fanvue ($12) and Patreon ($5 / $15 / $25) launch together, seeded with 4 weeks of chapters and art so day-one subscribers get an archive, not a promise.
+ Every Friday: one new Stone Inn chapter — cliffhanger ending, poll for the $5 tier, early access for $15+.
+ Day 45: commission waitlist opens inside the pack and on both subscription pages.
+ Day 52: first 3 paid slots delivered — Scene $59, Character $149, World $299 — built entirely with the free stack (SillyTavern QA, Horde art, local drafting), so the fee is for skill and time, not tool costs. Testimonials feed the Gumroad page.
+ Day 60 review: any stream under 5% of revenue and falling gets paused. No sentimentality.
+ Weeks 9–13 — Scale what proved itself 
+ Pack 2 — “Winter at the Inn” at $24 / $44: new season, new greetings, new lore entries, sold first to Pack 1 buyers at a bundle price.
+ Game prototype: Chapter 1 rebuilt in free Ren'Py, free demo + $9.99 full version on itch.io at a 10% cut we set. Merch review in the same pass: under 10 sales = side listing, not a focus.
+ NFT gate check: 25+ Founder Packs sold → mint the 50× Founder Key test on Base / Polygon via OpenSea lazy minting ($19–$39, unlocks Deluxe). Under 25 → skip it entirely, no sunk cost either way.
+ Events: enter Elias in Tipsy seasonal events (the Halloween precedent paid 5,000–40,000 Coins to a Top 10) and keep Mara in SpicyChat contests for premium prizes.
+ Workshop decision on Day 75: 30+ on the waitlist → build it at $97 ($67 early bird), including the $0 stack module — Horde kudos budgeting, SillyTavern QA, and the free Shorts pipeline. Under 30 → it waits. The number decides, not enthusiasm.
+ Day 90: I deliver the full review — revenue per stream, cost per hour, what to double, what to drop — and the next 90-day plan.
+ Honest maths
+ What 90 days could look like — you set the numbers
+ These are scenarios, not promises. Research is clear that most creators earn near zero early. Drag the sliders to a pace you believe, and watch what the stack — not any single stream — adds up to. Chat income is left as your own estimate because Tipsy publishes no per-chat rate. Production cost in every scenario is $0 — free stack only — so the totals below are what you keep after platform splits, with no tool bills to subtract first. One $14 founder sale already puts cash profit above cash costs.
+ Founder Packs sold per month — 25 
+ Blended $24 average (mix of $19 Core / $39 Deluxe), ~90% kept after Gumroad.
+ Subscribers (Fanvue + Patreon combined) — 30 
+ Blended $11/month kept after platform splits.
+ Commissions per month — 2 
+ Blended $149 (Character tier). Starts month 2.
+ Chat + affiliate income per month — $40 
+ CaiChat / Tipsy gems / CharTale / SpicyChat 30% affiliate, combined — reviews feed this line too. Your estimate — no platform publishes a reliable rate to bake in.
+ Guides + game sales per month — 10 
+ Blended $20 kept per sale (guides $17 / $27 at ~90%, game $9.99 at ~90% on itch.io). Guides start month 1, game month 3 — the 90-day total below counts guides only in month 1 to stay honest.
+ Merch sales per month — 10 
+ Blended $8 kept per sale — between marketplace $2–$5, own-store ~$9–$11 per tee, and 50% on INPRNT prints. Starts month 2. NFTs are deliberately not in this calculator: $0–$200 one-off, conditional, never forecast.
+ Per month at full stack (from month 2) $0 
+ 90-day total (month 1: pack, chats & guides only — no subs, commissions or merch yet) $0 
+ Biggest single stream — 
+ Check the third box as you drag: if any one stream passes ~40% of the total, the stack is unbalanced — that's the risk this plan is designed to avoid.
+ Execution
+ You asked me to execute this. Here's how that works.
+ I run this plan with you, step by step, in our chats — building the assets, writing the copy, and reporting back at every checkpoint. What I can't do is hold your accounts or take payments for you, so the split below is the honest one: I do the work, you hold the keys. 
+ I execute
+ Build & verify every card, lorebook, rulebook and pack bundle — prompts, seeds and kudos budgets for every Horde render included
+ Write all sales pages, greetings, chapters, POV scripts and posts — scripts timed for Edge TTS / Kokoro delivery
+ Adapt Mara & Elias per platform (SpicyChat, Tipsy, CaiChat, Janitor…)
+ Cut the POVs: OBS recording plan, CapCut / Resolve edit notes, captions and hooks for all four video platforms
+ Track the Day 30 / 60 / 90 reviews and tell you what to kill or double
+ Remind you of each deadline — price rise, event entry, Friday chapter
+ Draft every commission build for your approval before delivery
+ You approve & hold
+ Create the Gumroad, Fanvue, Patreon & platform accounts (your name, your payout details)
+ Run the SillyTavern QA pass locally — you hold the install, the saves and the Horde account / kudos
+ Approve each launch before it goes live — nothing publishes without your yes
+ Press publish / upload where a platform needs your logged-in account — including posting the same 9:16 POV file to TikTok, Shorts, Reels and Rumble
+ Receive all payments directly — money never routes through me
+ Day 1 “go” — given. The 90-day clock is running
+ First 7 days — Day 1 started on your go: 
+ Day 1 — Asset audit done: both PNGs verified, all JSONs clean. Gaps listed in Weeks 1–2 above.
+ Days 2–3 — I assemble Core + Deluxe bundles and draft the Gumroad page for your approval. Elias full-body renders queued on Horde within the kudos budget; SillyTavern QA log started.
+ Days 4–5 — You create the Gumroad account; I prepare the Tipsy, CaiChat, SpicyChat & Janitor listings.
+ Day 6 — Final check: prices, links, install guide, announcement POV script + OBS / CapCut test export.
+ Day 7 — Ports go live. Pack launch follows on Day 10 at the $14 founder price.
+ How we know it's working
+ Numbers we watch, and the risks we already know
+ Checkpoints
+ Day 10: Pack live, first sale target — even 1 sale proves the pipe works
+ Day 30: Pack conversion from POV views; Tipsy return-chat rate on Elias
+ Day 60: Subscriber churn; commission waitlist length; revenue per stream vs the 40% rule
+ Day 90: Total revenue, hours in, and a keep / kill / double decision per stream
+ Known risks — from the research, not fine print
+ Tipsy left the Apple App Store (around 21 Oct 2026, still absent in major markets on 7 Dec 2026) — web + Android still work, but we never build on one store
+ Tipsy Coins vs gems are not documented as the same thing — we never convert or promise a cash value for either
+ SpicyChat pays creators no cash in anything the research found — it is budgeted here as $0 chat income, affiliate only
+ Every Tipsy message costs the user gems — long replies are a churn risk, so Elias stays tight and choice-led by design
+ Free ≠ licence-free — ElevenLabs Free has no commercial licence, CapCut Pro templates can watermark an export, and OpusClip Free exports are watermarked. The stack above avoids all three by default
+ Kudos are finite priority, not cash — overspending them on variants slows later renders, which is why Pack 2 art is budgeted before Day 65
+ Merch margins are thin by design — $2–$5 on a marketplace is a logo tax, not income. Own store + prints first, and never a bulk stock order to “get a better margin”
+ NFTs are a collapsed, speculative market — volume down 97%+ from 2022, royalties voluntary, six major platforms already closed. It stays out of the calculator and out of the forecast; the Founder Key is a gated one-off test, not a stream
+ Reviews live or die on honesty — one undisclosed affiliate link or paid-praise post costs more trust than a year of reviews earns
+ Stone Inn — Mara & Elias. Prices above are launch test prices set for this plan, to be reviewed on Day 30 and Day 60 against real sales. Platform splits and programme details (Gumroad 90/10, Fanvue 80/20, Patreon 88–95% kept, CaiChat 80–100% of model costs on purchased tokens with a $10 minimum, CharTale 20% with a $5 minimum, SpicyChat 30% affiliate with no creator cash payout found, Tipsy creator gems with no published per-chat rate) come from the platform research done earlier in this project. Production tools in the $0 stack (AI Horde / ArtBot, SillyTavern, KoboldAI Lite, Ollama, Upscayl, GIMP, Edge TTS, Kokoro, AllTalk V2, OBS, CapCut Free, DaVinci Resolve Free) are the free tiers / open-source versions named in the toolbox — features and licences can change, so we re-check a tool before a paid launch depends on it. Extra-stream figures (merch margins of $2–$5 on marketplaces and ~$9–$11 kept on a $29 own-store tee, INPRNT 50% on prints, itch.io's seller-set cut of 0–100% with a 10% default and typical game earnings under $100, and the NFT market figures — volume down from over $50B in 2022 to ~$1.2B year-to-date in 2026, OpenSea's 1% seller fee, median small-creator royalties under $1,000/year) come from the extra-streams research done for this project in December 2026. Guide, merch and game prices are launch test prices set for this plan, reviewed on Day 30 and Day 60 like the rest. Nothing on this page is a revenue guarantee.
+ Day 1 is running: asset audit done, pack live on Day 10 — built entirely on the free stack above.

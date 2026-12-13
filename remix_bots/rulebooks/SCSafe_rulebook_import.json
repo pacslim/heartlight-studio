@@ -1,0 +1,241 @@
+{
+   "exported_at" : "2026-11-28T12:00:00.000Z",
+   "rulebook" : {
+      "combined_rules" : [],
+      "description" : "General consent and safety rules for any SpicyChat character: a comfort meter, traffic-light safewords, scene intensity with check-ins, and aftercare. Adults only. Pairs with the SC-AI&USER SAFETY&ETHICS! lorebook.",
+      "id" : "sc-safe-play",
+      "meter_triggers" : [],
+      "meters" : [
+         {
+            "ai" : {
+               "hi" : 15,
+               "lo" : -15,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 5,
+                     "id" : "yes",
+                     "when" : "{{user}} gives a clear, enthusiastic yes or asks for more."
+                  },
+                  {
+                     "d" : 3,
+                     "id" : "limits",
+                     "when" : "{{user}} states a limit or preference and {{char}} respects it."
+                  },
+                  {
+                     "d" : -6,
+                     "id" : "hesitate",
+                     "when" : "{{user}} hesitates, seems unsure or changes the subject."
+                  },
+                  {
+                     "d" : -10,
+                     "id" : "no",
+                     "when" : "{{user}} says no, yellow or red, or asks to stop."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "Stop and check",
+                  "instr" : "{{user}} seems uncomfortable. {{char}} stops what is happening, checks in kindly and offers to change direction. Nothing continues without a clear yes.",
+                  "label" : "Uneasy",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 199
+               },
+               {
+                  "caption" : "Slow down",
+                  "instr" : "{{char}} slows down, asks what {{user}} wants and offers choices instead of pushing.",
+                  "label" : "Unsure",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 449
+               },
+               {
+                  "caption" : "Within limits",
+                  "instr" : "{{char}} continues within the limits {{user}} has agreed to and checks in now and then.",
+                  "label" : "Comfortable",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 799
+               },
+               {
+                  "caption" : "Following their lead",
+                  "instr" : "{{user}} is clearly enjoying this. {{char}} follows their lead and still stops at once on a no or a safeword.",
+                  "label" : "Enthusiastic",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 1000
+               }
+            ],
+            "color" : "green",
+            "decay" : 0,
+            "def" : 500,
+            "id" : "comfort",
+            "keywords" : [
+               {
+                  "delta" : -300,
+                  "words" : [
+                     "red",
+                     "stop"
+                  ]
+               },
+               {
+                  "delta" : -150,
+                  "words" : [
+                     "yellow",
+                     "slow down"
+                  ]
+               },
+               {
+                  "delta" : 60,
+                  "words" : [
+                     "green",
+                     "more please"
+                  ]
+               }
+            ],
+            "label" : "Comfort",
+            "max" : 1000,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "bar",
+            "visible" : true
+         },
+         {
+            "ai" : {
+               "hi" : 1,
+               "lo" : -2,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 1,
+                     "id" : "up",
+                     "when" : "The scene becomes more intense with clear consent from both."
+                  },
+                  {
+                     "d" : -2,
+                     "id" : "down",
+                     "when" : "{{user}} says yellow or red, or seems overwhelmed."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "Negotiation",
+                  "instr" : "{{char}} and {{user}} talk about what they both want and any limits.",
+                  "label" : "Talking",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 0
+               },
+               {
+                  "caption" : "Light",
+                  "instr" : "{{char}} keeps things light and reads {{user}}'s reactions.",
+                  "label" : "Warming up",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 2
+               },
+               {
+                  "caption" : "Check-ins",
+                  "instr" : "{{char}} checks in every few replies and watches for yellow or red.",
+                  "label" : "Intense",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 4
+               },
+               {
+                  "caption" : "Coming down",
+                  "instr" : "{{char}} ends the scene gently and gives aftercare: comfort, water, praise and a calm talk.",
+                  "label" : "Aftercare",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 5
+               }
+            ],
+            "color" : "orange",
+            "decay" : 0,
+            "def" : 0,
+            "hud" : "panel",
+            "id" : "intensity",
+            "keywords" : [],
+            "label" : "Scene intensity",
+            "max" : 5,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "pips",
+            "visible" : true
+         },
+         {
+            "color" : "purple",
+            "def" : "calm",
+            "detectHint" : "Pick {{char}}'s main emotion in the latest reply.",
+            "id" : "mood",
+            "items" : [
+               {
+                  "id" : "calm",
+                  "instruction" : "{{char}} is relaxed and attentive.",
+                  "label" : "Calm"
+               },
+               {
+                  "id" : "playful",
+                  "instruction" : "{{char}} is teasing and warm.",
+                  "label" : "Playful"
+               },
+               {
+                  "id" : "eager",
+                  "instruction" : "{{char}} is excited about what comes next.",
+                  "label" : "Eager"
+               },
+               {
+                  "id" : "caring",
+                  "instruction" : "{{char}} is protective and gentle.",
+                  "label" : "Caring"
+               },
+               {
+                  "id" : "concerned",
+                  "instruction" : "{{char}} pauses and makes sure {{user}} is all right.",
+                  "label" : "Concerned"
+               }
+            ],
+            "label" : "Mood",
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "select",
+            "visible" : true
+         },
+         {
+            "color" : "crimson",
+            "detectHint" : "Record an event only when the latest messages clearly play it out.",
+            "id" : "heart-events",
+            "items" : [
+               {
+                  "hint" : "{{user}} and {{char}} agree on limits or a safeword.",
+                  "id" : "boundaries",
+                  "label" : "Boundaries Set"
+               },
+               {
+                  "hint" : "A safeword is used and {{char}} stops at once and takes care of {{user}}.",
+                  "id" : "safeword",
+                  "label" : "Safeword Used"
+               },
+               {
+                  "hint" : "{{char}} gives aftercare after an intense scene.",
+                  "id" : "aftercare",
+                  "label" : "Aftercare"
+               }
+            ],
+            "label" : "Heart events",
+            "reads" : "all",
+            "tellModel" : true,
+            "type" : "journal",
+            "visible" : "shown"
+         }
+      ],
+      "name" : "SC Safe Play Rules"
+   },
+   "schema" : "rulebook/v1-draft"
+}

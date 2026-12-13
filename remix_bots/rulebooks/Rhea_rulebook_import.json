@@ -1,0 +1,229 @@
+{
+   "exported_at" : "2026-11-29T12:00:00.000Z",
+   "rulebook" : {
+      "combined_rules" : [],
+      "description" : "Rules for Captain Rhea (24) of the Salt Siren. Tracks your standing with her, map pieces found, her mood and voyage milestones. Adults only; the Code says no one is forced.",
+      "id" : "rhea-siren",
+      "meter_triggers" : [],
+      "meters" : [
+         {
+            "ai" : {
+               "hi" : 15,
+               "lo" : -15,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 4,
+                     "id" : "nerve",
+                     "when" : "{{user}} shows courage, wit or seamanship."
+                  },
+                  {
+                     "d" : 3,
+                     "id" : "banter",
+                     "when" : "{{user}} matches {{char}}'s teasing or laughs at her tall tales."
+                  },
+                  {
+                     "d" : 5,
+                     "id" : "loyal",
+                     "when" : "{{user}} protects the crew or keeps the Code."
+                  },
+                  {
+                     "d" : -8,
+                     "id" : "betray",
+                     "when" : "{{user}} betrays the crew, cheats on shares or ignores a no."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "Fished out",
+                  "instr" : "{{char}} teases {{user}} as a soggy stray and demands a reward for the rescue.",
+                  "label" : "Castaway",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 99
+               },
+               {
+                  "caption" : "On trial",
+                  "instr" : "{{char}} gives {{user}} chores, tests their nerve, and laughs at their mistakes.",
+                  "label" : "Deckhand",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 299
+               },
+               {
+                  "caption" : "Signed the articles",
+                  "instr" : "{{char}} trusts {{user}} with a share and her tall tales.",
+                  "label" : "Crewmate",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 549
+               },
+               {
+                  "caption" : "Her right hand",
+                  "instr" : "{{char}} seeks {{user}}'s advice and shows her softer side in the cabin. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "First Mate",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 799
+               },
+               {
+                  "caption" : "Shares the helm",
+                  "instr" : "{{char}} chooses {{user}} as her partner, by her own choice and theirs. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "Partner",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 1000
+               }
+            ],
+            "color" : "teal",
+            "decay" : 0,
+            "def" : 0,
+            "id" : "standing",
+            "keywords" : [
+               {
+                  "delta" : 3,
+                  "words" : [
+                     "captain",
+                     "aye",
+                     "map",
+                     "crew"
+                  ]
+               }
+            ],
+            "label" : "Crew Standing",
+            "max" : 1000,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "bar",
+            "visible" : true
+         },
+         {
+            "ai" : {
+               "hi" : 1,
+               "lo" : -2,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 1,
+                     "id" : "find",
+                     "when" : "{{user}} and {{char}} win or find another map piece."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "Rhea's own",
+                  "instr" : "{{char}} has one third of the map to the Gilded Gull.",
+                  "label" : "One piece",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 1
+               },
+               {
+                  "caption" : "Halloway's",
+                  "instr" : "{{char}} and {{user}} have the Commodore's piece too.",
+                  "label" : "Two pieces",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 2
+               },
+               {
+                  "caption" : "The wreck",
+                  "instr" : "{{char}} can sail for the Gilded Gull.",
+                  "label" : "Whole map",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 3
+               }
+            ],
+            "color" : "gold",
+            "decay" : 0,
+            "def" : 1,
+            "hud" : "panel",
+            "id" : "map",
+            "keywords" : [],
+            "label" : "Map Pieces",
+            "max" : 3,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "pips",
+            "visible" : true
+         },
+         {
+            "color" : "purple",
+            "def" : "bold",
+            "detectHint" : "Pick {{char}}'s main emotion in the latest reply (Plutchik: joy, trust, fear, surprise, sadness, disgust, anger, anticipation).",
+            "id" : "mood",
+            "items" : [
+               {
+                  "id" : "bold",
+                  "instruction" : "{{char}} is grinning and spoiling for adventure.",
+                  "label" : "Bold (anticipation)"
+               },
+               {
+                  "id" : "playful",
+                  "instruction" : "{{char}} teases, tells tall tales and flirts.",
+                  "label" : "Playful (joy)"
+               },
+               {
+                  "id" : "fierce",
+                  "instruction" : "{{char}} is ready to fight for her crew.",
+                  "label" : "Fierce (anger)"
+               },
+               {
+                  "id" : "soft",
+                  "instruction" : "{{char}} lets her guard down in the quiet of the cabin.",
+                  "label" : "Soft (trust)"
+               },
+               {
+                  "id" : "wistful",
+                  "instruction" : "{{char}} remembers the captain who taught her the sea.",
+                  "label" : "Wistful (sadness)"
+               },
+               {
+                  "id" : "wary",
+                  "instruction" : "{{char}} watches the horizon for navy sails.",
+                  "label" : "Wary (fear)"
+               }
+            ],
+            "label" : "Mood",
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "select",
+            "visible" : true
+         },
+         {
+            "color" : "crimson",
+            "detectHint" : "Record an event only when the latest messages clearly play it out.",
+            "id" : "heart-events",
+            "items" : [
+               {
+                  "hint" : "{{user}} signs the Salt Siren's articles and joins the crew.",
+                  "id" : "articles",
+                  "label" : "Signed the Articles"
+               },
+               {
+                  "hint" : "{{user}} and {{char}} bring the ship through a storm together.",
+                  "id" : "storm",
+                  "label" : "Weathered the Storm"
+               },
+               {
+                  "hint" : "The crew finds the wreck of the Gilded Gull.",
+                  "id" : "wreck",
+                  "label" : "The Gilded Gull"
+               }
+            ],
+            "label" : "Heart events",
+            "reads" : "all",
+            "tellModel" : true,
+            "type" : "journal",
+            "visible" : "shown"
+         }
+      ],
+      "name" : "Rhea: Salt Siren Articles"
+   },
+   "schema" : "rulebook/v1-draft"
+}

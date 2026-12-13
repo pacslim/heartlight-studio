@@ -1,0 +1,270 @@
+<title>Heartlight Casting Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: JRPG party-select screen — cast strip on top, one character's "status sheet" below, picks tray at the end */
+:root{
+  --bg:#f3eff8; --panel:#ffffff; --ink:#231d33; --muted:#6c6382; --line:#ddd4ea;
+  --accent:#b0476f; --accent-ink:#ffffff; --gold:#a8792a; --chip:#ece6f4;
+  --display:"Marcellus", "Palatino Linotype", Georgia, serif;
+  --body:"Figtree", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#15121f; --panel:#1f1a2e; --ink:#efe9f8; --muted:#a69cbd; --line:#342c49;
+  --accent:#e57aa0; --accent-ink:#1a1222; --gold:#d9ac5a; --chip:#2a2340; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#15121f; --panel:#1f1a2e; --ink:#efe9f8; --muted:#a69cbd; --line:#342c49;
+  --accent:#e57aa0; --accent-ink:#1a1222; --gold:#d9ac5a; --chip:#2a2340; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+.wrap{max-width:1120px;margin:0 auto;display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,42px);letter-spacing:.01em}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.lede{color:var(--muted);max-width:62ch;margin:6px 0 0}
+.note{font-size:13px;color:var(--muted)}
+/* cast strip */
+.cast{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+@media (max-width:960px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.castcard{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 12px 14px;
+  text-align:left;cursor:pointer;color:inherit;font:inherit;display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:center}
+.castcard[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.castcard:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.castcard svg{width:56px;height:84px}
+.castcard .nm{font-family:var(--display);font-size:19px;line-height:1.15}
+.castcard .rl{font-size:13px;color:var(--muted)}
+.star{position:absolute;top:8px;right:8px;background:none;border:0;font-size:18px;cursor:pointer;color:var(--muted);padding:4px;line-height:1}
+.star[aria-pressed="true"]{color:var(--gold)}
+/* sheet */
+.sheet{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px}
+@media (max-width:760px){.sheet{grid-template-columns:1fr}}
+.figbox{display:grid;gap:10px;justify-items:center;align-content:start}
+.figbox svg{width:200px;max-width:100%;height:auto;background:var(--chip);border-radius:12px}
+.info{display:grid;gap:18px;min-width:0}
+.head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.head h2{font-size:32px}
+.age{font-size:13px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 18px;font-size:14px}
+.stats dt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.stats dd{margin:0}
+.pal{display:flex;gap:6px;flex-wrap:wrap}
+.sw{width:26px;height:26px;border-radius:50%;border:1px solid var(--line)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 12px;font:500 14px var(--body);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.outfit{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.orow{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.orow h3{font-size:22px}
+.tier{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.tier.t3{border-color:var(--accent);color:var(--accent)}
+.like{border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px;padding:7px 14px;font:600 14px var(--body);cursor:pointer}
+.like[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.prompt{display:grid;gap:6px}
+.prompt pre{margin:0;background:var(--chip);border-radius:10px;padding:12px;font:13px/1.5 var(--mono);white-space:pre-wrap;word-break:break-word;max-height:220px;overflow:auto}
+.btn{justify-self:start;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:6px 12px;font:500 13px var(--body);cursor:pointer}
+/* tray */
+.tray{border:1px dashed var(--line);border-radius:16px;padding:18px;display:grid;gap:10px}
+.tray ul{margin:0;padding-left:18px}
+.empty{color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.figbox svg *{transition:fill .25s}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Concept board · Step 1 art direction</div>
+    <h1>Heartlight Casting Board</h1>
+    <p class="lede">Five adult heroines for the A(i)-Life sim, including a rival who competes with Mira for your attention. Pick the leads you like with ★, flip through each wardrobe, and mark the outfits you want with ♥. Every look has a ready-made prompt for a local Stable Diffusion (SDXL anime) model so you can generate real concept sheets.</p>
+    <p class="note">The figures are colour-block mocks for palette and silhouette. They are not final art.</p>
+  </header>
+
+  <section class="cast" id="cast" aria-label="Characters"></section>
+
+  <section class="sheet" id="sheet" aria-live="polite"></section>
+
+  <section class="tray">
+    <div class="eyebrow">Your picks</div>
+    <div id="picks"></div>
+    <button class="btn" id="copyPicks" type="button">Copy picks</button>
+    <span class="note" id="copyMsg"></span>
+  </section>
+</div>
+
+<script>
+const STYLE = "anime JRPG character concept art, cel shading, clean lineart, soft painterly lighting, full body, character design sheet, front view, plain background";
+const NEG = "child, teen, childlike, loli, flat chest childlike body, deformed hands, extra fingers, nudity, explicit, text, watermark, blurry";
+
+const CAST = [
+ {id:"seren", name:"Seren Aldwyn", age:26, role:"Seaside herbalist", hairStyle:"long",
+  hair:"#3f9a95", eye:"#d79a2b", skin:"#f3d6c2",
+  look:"long sea-glass teal hair in a loose side braid, amber eyes, gentle smile, slender adult figure",
+  vibe:"Warm, teasing, a little reckless", likes:"Tide pools, honey tea, flirting through compliments", dislikes:"Being rushed",
+  palette:["#3f9a95","#f4ead2","#d79a2b","#d98ba0"],
+  outfits:[
+   {k:"Everyday", n:"Apothecary apron", t:1, sil:"dress", c:["#f4ead2","#3f9a95","#d79a2b"], d:"Cream linen blouse, teal pinafore dress with herb pouches, rolled sleeves, leather satchel."},
+   {k:"Date night", n:"Lantern-festival wrap", t:2, sil:"dress", c:["#d98ba0","#b85f7c","#d79a2b"], d:"Off-shoulder rose wrap dress with a high slit, gold shell earrings, hair pinned with a sea-glass comb."},
+   {k:"Adventure", n:"Tidewalker gear", t:1, sil:"pants", c:["#3f9a95","#5b4a3a","#d79a2b"], d:"Cropped teal jacket, fitted trousers, knee boots, alchemy vials on a bandolier."},
+   {k:"Night-in", n:"Seafoam babydoll", t:3, sil:"set", c:["#9fd8cf","#9fd8cf","#f4ead2"], d:"Seafoam lace babydoll with a sheer chiffon overlay, ribbon ties at the shoulders and matching lace briefs."},
+   {k:"Festival", n:"Summer yukata", t:2, sil:"dress", c:["#2f6f8f","#f4ead2","#d79a2b"], d:"Indigo yukata with wave pattern, amber obi, paper fan, geta sandals."}
+  ]},
+ {id:"kaori", name:"Kaori Vell", age:28, role:"Ex-royal knight, tavern owner", hairStyle:"long",
+  hair:"#d9dde6", eye:"#b2283b", skin:"#efd0bd",
+  look:"long straight silver-white hair, crimson eyes, tall athletic adult woman, faint scar on cheek, composed expression",
+  vibe:"Stoic and dry, secretly soft", likes:"Sword drills at dawn, strong ale, honest people", dislikes:"Flattery",
+  palette:["#d9dde6","#b2283b","#1f2a48","#c79a3d"],
+  outfits:[
+   {k:"Everyday", n:"Tavern keeper", t:1, sil:"pants", c:["#f2f2f2","#1f2a48","#b2283b"], d:"White shirt with rolled sleeves, navy waistcoat, dark trousers, red neck scarf, bar towel on the belt."},
+   {k:"Date night", n:"Court gown, reworked", t:2, sil:"dress", c:["#1f2a48","#1f2a48","#c79a3d"], d:"Navy velvet gown cut low at the back, gold embroidery from her old knight's crest, long gloves."},
+   {k:"Adventure", n:"Crimson vanguard armor", t:1, sil:"skirt", c:["#b2283b","#3a3f52","#c79a3d"], d:"Light plate cuirass over a crimson tabard, armored skirt, greaves, longsword on the hip."},
+   {k:"Night-in", n:"Crimson corset set", t:3, sil:"set", c:["#b2283b","#2a1a22","#2a1a22"], stockings:true, d:"Crimson satin corset bodice with black lace trim, garter belt and sheer black stockings."},
+   {k:"Festival", n:"Winter solstice coat", t:2, sil:"dress", c:["#f2f2f2","#b2283b","#c79a3d"], d:"White fur-trimmed coat over a red knit dress, gold buttons, knee boots."}
+  ]},
+ {id:"mira", name:"Mira Solenne", age:24, role:"Star-mage scholar", hairStyle:"long",
+  hair:"#a993d6", eye:"#4d6bd1", skin:"#f6dccb",
+  look:"long wavy lavender hair, violet-blue eyes, round glasses, soft curvy adult figure, shy blush",
+  vibe:"Shy, nerdy, flustered by compliments", likes:"Comets, old books, late-night talks", dislikes:"Crowds",
+  palette:["#a993d6","#1d2147","#e2c46b","#f1eefa"],
+  outfits:[
+   {k:"Everyday", n:"Observatory robes", t:1, sil:"dress", c:["#1d2147","#1d2147","#e2c46b"], d:"Oversized midnight robe with star embroidery, cozy sweater underneath, pencils in her hair."},
+   {k:"Date night", n:"Constellation dress", t:2, sil:"dress", c:["#2b2f6a","#2b2f6a","#e2c46b"], d:"Fitted halter dress in deep blue with tiny gold sequins forming star maps, open shoulders."},
+   {k:"Adventure", n:"Astral mage regalia", t:1, sil:"skirt", c:["#f1eefa","#a993d6","#e2c46b"], d:"Short capelet, layered skirt, thigh-high boots, floating orrery focus."},
+   {k:"Night-in", n:"Star-map chemise", t:3, sil:"set", c:["#1d2147","#1d2147","#e2c46b"], d:"Midnight silk chemise with embroidered star-map lace, thin straps and an oversized knit cardigan sliding off one shoulder."},
+   {k:"Festival", n:"Moon-viewing kimono", t:2, sil:"dress", c:["#f1eefa","#a993d6","#e2c46b"], d:"Pale lilac kimono with rabbit and moon motif, gold hairpin."}
+  ]},
+ {id:"lys", name:"Lysandra “Lys” Aurel", age:22, role:"Sun-mage, Mira's rival", hairStyle:"pony",
+  hair:"#e8c35a", eye:"#d9822b", skin:"#f6d9c4",
+  look:"long golden-blonde hair in a high side ponytail, amber-orange eyes, tall confident adult woman, toned curvy figure, sharp confident smirk",
+  vibe:"Confident, flashy, competitive, secretly insecure", likes:"Applause, sunrise duels, beating Mira at anything", dislikes:"Being ignored, Mira being right about comets",
+  palette:["#e8c35a","#c8452f","#fff4dc","#3b2a5a"],
+  outfits:[
+   {k:"Everyday", n:"Court astrologer", t:1, sil:"dress", c:["#fff4dc","#c8452f","#e8c35a"], d:"White and gold high-collar coat-dress with a red sash, sun medallion and heeled boots."},
+   {k:"Date night", n:"Solar flare gown", t:2, sil:"dress", c:["#c8452f","#c8452f","#e8c35a"], d:"Red satin gown with an open back, gold sun-ray embroidery and gold cuffs."},
+   {k:"Adventure", n:"Dawnblade regalia", t:1, sil:"pants", c:["#e8c35a","#3b2a5a","#c8452f"], d:"Gold-trimmed battle coat, fitted dark leggings, armored knee boots and a sun-disc staff."},
+   {k:"Night-in", n:"Gilded silk set", t:3, sil:"set", c:["#e8c35a","#e8c35a","#c8452f"], d:"Gold silk bralette and briefs with red lace trim under a sheer amber robe."},
+   {k:"Festival", n:"Midsummer flame dancer", t:2, sil:"skirt", c:["#c8452f","#e8c35a","#fff4dc"], d:"Red and gold dancer's top, flowing skirt, coin belt and fire ribbons."}
+  ]},
+ {id:"ys", name:"Ysolde “Ys” Brann", age:30, role:"Town blacksmith", hairStyle:"pony",
+  hair:"#c4622d", eye:"#3f8a4f", skin:"#e8b896",
+  look:"copper-red high ponytail, green eyes, freckles, tanned toned muscular adult woman, confident grin",
+  vibe:"Bold, playful, competitive", likes:"Arm-wrestling, spicy food, honest effort", dislikes:"Pretending",
+  palette:["#c4622d","#2f4a36","#2b2523","#f0a340"],
+  outfits:[
+   {k:"Everyday", n:"Forge wear", t:1, sil:"pants", c:["#f0e2cc","#2b2523","#c4622d"], d:"Cropped tank top, leather apron, work trousers, heavy gloves tucked in the belt."},
+   {k:"Date night", n:"Leather & lace", t:2, sil:"skirt", c:["#2b2523","#2f4a36","#f0a340"], d:"Black leather jacket over a green lace camisole, short skirt, ankle boots."},
+   {k:"Adventure", n:"Emberguard", t:1, sil:"pants", c:["#2f4a36","#2b2523","#f0a340"], d:"Sleeveless brigandine, rune-etched gauntlets, big warhammer."},
+   {k:"Night-in", n:"Ember sport set", t:3, sil:"set", c:["#f0a340","#f0a340","#2b2523"], d:"Ember-orange sport-cut bralette and high-waist briefs, with an optional decorative leather strap harness and choker as cosmetics."},
+   {k:"Festival", n:"Harvest dirndl", t:2, sil:"dress", c:["#2f4a36","#f0e2cc","#c4622d"], d:"Green bodice dirndl with a white puff-sleeve blouse, flower crown, tankard in hand."}
+  ]}
+];
+const TIERS = {1:"Starter", 2:"Affection ♥♥", 3:"Romance ♥♥♥"};
+
+let state = {active:"seren", outfit:{}, stars:{}, likes:{}};
+try{ const s = JSON.parse(localStorage.getItem("heartlight") || "null"); if(s) state = Object.assign(state, s); }catch(e){}
+function save(){ try{ localStorage.setItem("heartlight", JSON.stringify(state)); }catch(e){} }
+
+function figure(c, o){
+  const [top, bottom, acc] = o ? o.c : [c.palette[1], c.palette[0], c.palette[2]];
+  const sil = o ? o.sil : "dress", sk = c.skin, h = c.hair;
+  let back = c.hairStyle==="long" ? `<path d="M34 46 Q34 14 60 14 Q86 14 86 46 L90 150 Q60 162 30 150 Z" fill="${h}"/>`
+           : c.hairStyle==="pony" ? `<ellipse cx="60" cy="42" rx="26" ry="28" fill="${h}"/><path d="M78 24 Q104 30 96 110 Q90 70 80 40 Z" fill="${h}"/>`
+           : `<path d="M32 50 Q32 14 60 14 Q88 14 88 50 L86 72 L34 72 Z" fill="${h}"/>`;
+  let lower = "", torso = `<path d="M38 88 L82 88 L78 150 L42 150 Z" fill="${top}"/>`;
+  let legs = `<rect x="44" y="150" width="14" height="136" rx="6" fill="${sk}"/><rect x="62" y="150" width="14" height="136" rx="6" fill="${sk}"/>`;
+  if(sil==="dress") lower = `<path d="M42 148 L78 148 L94 232 L26 232 Z" fill="${bottom}"/>`;
+  if(sil==="skirt") lower = `<path d="M42 148 L78 148 L88 200 L32 200 Z" fill="${bottom}"/>`;
+  if(sil==="pants") legs = `<rect x="43" y="148" width="16" height="138" rx="6" fill="${bottom}"/><rect x="61" y="148" width="16" height="138" rx="6" fill="${bottom}"/>`;
+  if(sil==="set"){
+    torso = `<path d="M38 88 L82 88 L78 150 L42 150 Z" fill="${sk}"/><path d="M40 96 L80 96 L79 114 L41 114 Z" fill="${top}"/>`;
+    lower = `<path d="M42 146 L78 146 L70 168 L50 168 Z" fill="${bottom}"/>`;
+    if(o.stockings) legs += `<rect x="44" y="196" width="14" height="90" rx="6" fill="${acc}" opacity=".85"/><rect x="62" y="196" width="14" height="90" rx="6" fill="${acc}" opacity=".85"/>`;
+  }
+  return `<svg viewBox="0 0 120 300" role="img" aria-label="${c.name} colour-block figure">
+    ${back}
+    <rect x="54" y="70" width="12" height="20" fill="${sk}"/>
+    <rect x="26" y="90" width="11" height="96" rx="5" fill="${sk}"/><rect x="83" y="90" width="11" height="96" rx="5" fill="${sk}"/>
+    ${legs}${torso}${lower}
+    <rect x="41" y="146" width="38" height="5" fill="${acc}"/>
+    <rect x="40" y="282" width="18" height="8" rx="3" fill="${acc}"/><rect x="62" y="282" width="18" height="8" rx="3" fill="${acc}"/>
+    <ellipse cx="60" cy="48" rx="21" ry="25" fill="${sk}"/>
+    <path d="M38 44 Q40 18 60 18 Q82 18 82 44 Q70 32 60 36 Q50 30 38 44 Z" fill="${h}"/>
+    <ellipse cx="52" cy="52" rx="3" ry="4" fill="${c.eye}"/><ellipse cx="68" cy="52" rx="3" ry="4" fill="${c.eye}"/>
+  </svg>`;
+}
+
+function promptFor(c, o){
+  return `${STYLE}, adult woman, ${c.age} years old, mature adult features, ${c.look}, wearing ${o.d.charAt(0).toLowerCase()+o.d.slice(1).replace(/\.$/,"")}, colour palette ${o.c.join(" ")}\n\nNegative: ${NEG}`;
+}
+
+function renderCast(){
+  document.getElementById("cast").innerHTML = CAST.map(c => `
+    <div style="position:relative">
+      <button class="castcard" type="button" data-id="${c.id}" aria-pressed="${state.active===c.id}">
+        ${figure(c, null)}
+        <span><span class="nm">${c.name}</span><br><span class="rl">${c.role} · ${c.age}</span></span>
+      </button>
+      <button class="star" type="button" data-star="${c.id}" aria-pressed="${!!state.stars[c.id]}" aria-label="Star ${c.name}">★</button>
+    </div>`).join("");
+}
+
+function renderSheet(){
+  const c = CAST.find(x => x.id===state.active);
+  const oi = state.outfit[c.id] ?? 0, o = c.outfits[oi], key = c.id+":"+oi;
+  document.getElementById("sheet").innerHTML = `
+    <div class="figbox">${figure(c, o)}<span class="note">${o.k} · ${o.n}</span></div>
+    <div class="info">
+      <div class="head"><h2>${c.name}</h2><span class="age">Age ${c.age} · ${c.role}</span></div>
+      <dl class="stats">
+        <div><dt>Personality</dt><dd>${c.vibe}</dd></div>
+        <div><dt>Likes</dt><dd>${c.likes}</dd></div>
+        <div><dt>Dislikes</dt><dd>${c.dislikes}</dd></div>
+        <div><dt>Palette</dt><dd class="pal">${c.palette.map(p=>`<span class="sw" style="background:${p}" title="${p}"></span>`).join("")}</dd></div>
+      </dl>
+      <div class="tabs" role="tablist" aria-label="Wardrobe">${c.outfits.map((x,i)=>`<button class="tab" role="tab" type="button" data-o="${i}" aria-selected="${i===oi}">${x.k}${state.likes[c.id+":"+i]?" ♥":""}</button>`).join("")}</div>
+      <div class="outfit">
+        <div class="orow"><h3>${o.n}</h3><span class="tier ${o.t===3?"t3":""}">${TIERS[o.t]}</span></div>
+        <p style="margin:0">${o.d}</p>
+        <div class="pal">${o.c.map(p=>`<span class="sw" style="background:${p}" title="${p}"></span>`).join("")}</div>
+        <button class="like" type="button" data-like="${key}" aria-pressed="${!!state.likes[key]}">${state.likes[key]?"♥ In wardrobe":"♡ Add to wardrobe"}</button>
+        <div class="prompt">
+          <span class="eyebrow">Image prompt · SDXL anime model</span>
+          <pre id="promptText">${promptFor(c,o)}</pre>
+          <button class="btn" type="button" id="copyPrompt">Copy prompt</button>
+        </div>
+      </div>
+    </div>`;
+}
+
+function picksText(){
+  const lines = [];
+  CAST.forEach(c => {
+    const liked = c.outfits.map((o,i)=>state.likes[c.id+":"+i]?`${o.k}: ${o.n}`:null).filter(Boolean);
+    if(state.stars[c.id] || liked.length) lines.push(`${state.stars[c.id]?"★ ":""}${c.name}${liked.length?" — "+liked.join("; "):""}`);
+  });
+  return lines;
+}
+function renderPicks(){
+  const l = picksText();
+  document.getElementById("picks").innerHTML = l.length ? `<ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul>`
+    : `<p class="empty" style="margin:0">Nothing picked yet. Star a character or add outfits to the wardrobe, then copy your picks back into the chat.</p>`;
+}
+function render(){ renderCast(); renderSheet(); renderPicks(); }
+
+async function copy(text, el){
+  try{ await navigator.clipboard.writeText(text); return true; }
+  catch(e){ if(el){ const r=document.createRange(); r.selectNodeContents(el); const s=getSelection(); s.removeAllRanges(); s.addRange(r);} return false; }
+}
+
+document.addEventListener("click", async e => {
+  const t = e.target.closest("button"); if(!t) return;
+  if(t.dataset.id){ state.active=t.dataset.id; }
+  else if(t.dataset.star){ state.stars[t.dataset.star]=!state.stars[t.dataset.star]; }
+  else if(t.dataset.o){ state.outfit[state.active]=+t.dataset.o; }
+  else if(t.dataset.like){ state.likes[t.dataset.like]=!state.likes[t.dataset.like]; }
+  else if(t.id==="copyPrompt"){ const ok = await copy(document.getElementById("promptText").textContent, document.getElementById("promptText")); t.textContent = ok?"Copied":"Selected, press Ctrl+C"; return; }
+  else if(t.id==="copyPicks"){ const l=picksText(); const ok = await copy("My Heartlight picks:\n"+(l.join("\n")||"(none)"), document.getElementById("picks")); document.getElementById("copyMsg").textContent = ok?"Copied. Paste it into the chat.":"Selected, press Ctrl+C."; return; }
+  else return;
+  save(); render();
+});
+render();
+</script>

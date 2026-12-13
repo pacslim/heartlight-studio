@@ -1,0 +1,2 @@
+ok wsfm_logo_a AlbedoBase XL (SDXL) seed 20261313 31s branding\wsfm_logo_a.webp
+ok wsfm_logo_b AlbedoBase XL (SDXL) seed 20261314 41s branding\wsfm_logo_b.webp

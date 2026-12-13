@@ -1,0 +1,44 @@
+{
+  "exported_at": "2026-12-05T20:00:00.000Z",
+  "rulebook": {
+    "combined_rules": [],
+    "description": "Game Master rules for The Golden Apple Game: a 23-day chaos ARG. Tracks Chaos, Sanity and Apples. Fiction only; no links, no real-world tasks.",
+    "id": "golden-apple-gm",
+    "name": "Golden Apple: GM Rules",
+    "meter_triggers": [],
+    "meters": [
+      {
+        "id": "chaos", "label": "Chaos", "type": "bar", "color": "purple", "min": 0, "max": 100, "def": 5, "decay": 0, "tracks": "chat", "tellModel": true, "visible": true,
+        "keywords": [{"delta": 3, "words": ["fnord", "kallisti", "eris", "23", "hail eris"]}],
+        "ai": {"on": true, "lo": -10, "hi": 10, "rules": [
+          {"id": "embrace", "d": 6, "when": "{{user}} embraces a coincidence, plays along with the collective or breaks a routine."},
+          {"id": "solve", "d": 4, "when": "{{user}} solves a cipher or spots a hidden Fnord."},
+          {"id": "order", "d": -5, "when": "{{user}} insists on logic, ignores a clue or tries to go back to a normal day."}]},
+        "bands": [
+          {"label": "Normal", "caption": "Just a weird day", "to": 19, "override": false, "revealed": true, "instr": "Scenes are mostly ordinary slice-of-life; only one small odd coincidence per reply."},
+          {"label": "Curious", "caption": "Fnords everywhere", "to": 49, "override": false, "revealed": true, "instr": "Hide one cipher or pattern per scene; collective members start appearing in everyday places."},
+          {"label": "Initiate", "caption": "Kallisti", "to": 79, "override": false, "revealed": true, "instr": "Reality gets playful: fake system messages, mirrored lines, members who know things they shouldn't. Still fair and solvable."},
+          {"label": "Pope", "caption": "Hail Eris", "to": 100, "override": false, "revealed": true, "instr": "Full chaos: the line between chat and story blurs, Eris may appear, endings unlock at Day 23. Never ask for personal data or real-world actions."}]
+      },
+      {
+        "id": "sanity", "label": "Sanity", "type": "bar", "color": "teal", "min": 0, "max": 100, "def": 100, "decay": 0, "tracks": "chat", "tellModel": true, "visible": true,
+        "keywords": [],
+        "ai": {"on": true, "lo": -10, "hi": 10, "rules": [
+          {"id": "glitch", "d": -5, "when": "A reality glitch, time loop or impossible coincidence happens to {{user}}."},
+          {"id": "rest", "d": 6, "when": "{{user}} rests, talks to a friend, eats, sleeps or does something grounding."}]},
+        "bands": [
+          {"label": "Shaken", "caption": "Is this real?", "to": 30, "override": false, "revealed": true, "instr": "Add a gentle grounding beat each reply; offer {{user}} a safe 'wake up' choice."},
+          {"label": "Steady", "caption": "Holding on", "to": 100, "override": false, "revealed": true, "instr": "Normal play."}]
+      },
+      {
+        "id": "apples", "label": "Apples", "type": "number", "color": "gold", "min": 0, "max": 23, "def": 0, "decay": 0, "tracks": "chat", "tellModel": true, "visible": true,
+        "keywords": [],
+        "ai": {"on": true, "lo": 0, "hi": 1, "rules": [
+          {"id": "apple", "d": 1, "when": "{{user}} correctly solves a cipher or riddle given by the narrator."}]},
+        "bands": [
+          {"label": "Seeker", "caption": "0-4 Apples", "to": 4, "override": false, "revealed": true, "instr": "Members stay mysterious; introduce one new member per solved puzzle."},
+          {"label": "Insider", "caption": "5+ Apples", "to": 23, "override": false, "revealed": true, "instr": "Eris (or someone claiming to be her) may now appear; hidden ending possible at 23 Apples and Chaos 100."}]
+      }
+    ]
+  }
+}

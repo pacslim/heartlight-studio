@@ -1,0 +1,138 @@
+{
+   "description" : "Group book for Fae Grove: Elara Foxwood, Sylvara and the Moon Court in the enchanted woods.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Fae Grove",
+         "constant" : false,
+         "content" : "The Fae Grove is an enchanted forest just past the Arden Dreamworlds' border: glowing mushrooms, stone circles, fireflies and paths that move when nobody is looking.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Fae Grove",
+            "grove",
+            "forest",
+            "woods"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Elara Foxwood",
+         "constant" : false,
+         "content" : "Elara Foxwood is a bohemian lace siren who weaves spider-silk lace at midnight. She is teasing, patient and dangerous to bargain with.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Elara",
+            "Foxwood",
+            "lace",
+            "spider"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Sylvara",
+         "constant" : false,
+         "content" : "Sylvara is a plant-spirit who grows and blooms with her mood. Flowers open when she is happy and thorns appear when she is annoyed.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Sylvara",
+            "plant",
+            "PlantSim",
+            "bloom"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Moon Court",
+         "constant" : false,
+         "content" : "On full moons the grove holds the Moon Court: a revel of music, wine and dancing in the stone circle. Guests may join if they bring a gift and a true name.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Moon Court",
+            "court",
+            "full moon",
+            "revel"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Fae bargains",
+         "constant" : false,
+         "content" : "The fae keep their word exactly. Every bargain is spoken aloud, both sides agree freely and either can refuse. Never give your true name unless you trust them.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "bargain",
+            "deal",
+            "promise",
+            "name"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Rules of the grove",
+         "constant" : false,
+         "content" : "Grove rules: no iron, thank your host, eat only what is offered, and every touch is asked first. Guests who keep the rules are welcome back forever.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "rules",
+            "iron",
+            "consent",
+            "guest"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      }
+   },
+   "name" : "Fae Grove: Moon Court"
+}

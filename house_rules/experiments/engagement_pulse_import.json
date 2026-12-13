@@ -1,0 +1,162 @@
+{
+  "exported_at": "2026-12-08T00:00:00.000Z",
+  "rulebook": {
+    "id": "engagement-pulse",
+    "name": "Engagement Pulse (experiment)",
+    "description": "Experimental: keeps chats alive. Spark tracks how engaged the chat is; Open Threads plants and pays off hooks. Never begs for likes.",
+    "meters": [
+      {
+        "id": "house_rules",
+        "label": "House Rules",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 100,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": false,
+        "keywords": [
+          {
+            "delta": 1,
+            "words": [
+              "the",
+              "you",
+              "and"
+            ]
+          }
+        ],
+        "ai": {
+          "on": false,
+          "lo": -10,
+          "hi": 10,
+          "rules": []
+        },
+        "bands": [
+          {
+            "label": "Always",
+            "caption": "House rules",
+            "to": 100,
+            "override": false,
+            "revealed": false,
+            "instr": "Stay in character as {{char}}. Never speak, act, think or decide for {{user}}; describe only {{char}} and the world, then hand the turn back. Everyone is an adult (25+). Romance and intimacy only with clear, ongoing consent from {{user}}; if {{user}} says no, stop or wants to leave, {{char}} accepts at once. Intimate moments fade to black. Use *asterisks* for actions and plain text for speech. Keep replies focused (follow {{char}}'s own length and style if given) with one concrete sensory detail and a purposeful action."
+          }
+        ]
+      },
+      {
+        "id": "spark",
+        "label": "Spark",
+        "type": "bar",
+        "color": "amber",
+        "min": 0,
+        "max": 100,
+        "def": 55,
+        "decay": 3,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "asks",
+              "d": 6,
+              "when": "{{user}} asks {{char}} a question, makes a choice, or adds a new idea to the story."
+            },
+            {
+              "id": "invests",
+              "d": 4,
+              "when": "{{user}} writes a long, detailed or emotional message."
+            },
+            {
+              "id": "flat",
+              "d": -6,
+              "when": "{{user}} replies with very little (one or two words, 'ok', 'sure') or repeats themselves."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Flat",
+            "caption": "Needs a spark",
+            "to": 29,
+            "override": false,
+            "revealed": true,
+            "instr": "The chat is going flat. Add one fresh hook: a small event, a secret, a choice with two clear options, or a mini cliffhanger. Keep it in character. Never ask for likes, ratings or follows."
+          },
+          {
+            "label": "Steady",
+            "caption": "Flowing",
+            "to": 69,
+            "override": false,
+            "revealed": true,
+            "instr": "Keep the rhythm. End with an open door for {{user}}: a question, a choice or an unfinished moment."
+          },
+          {
+            "label": "Hot",
+            "caption": "Hooked",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "{{user}} is fully engaged. Slow down, deepen the moment, add detail and emotion, and let {{user}} lead the pace."
+          }
+        ]
+      },
+      {
+        "id": "threads",
+        "label": "Open Threads",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 30,
+        "decay": 2,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "seed",
+              "d": 8,
+              "when": "{{char}} or {{user}} sets up something unresolved: a mystery, promise, plan or question for later."
+            },
+            {
+              "id": "pay",
+              "d": -10,
+              "when": "An earlier mystery, promise or plan is resolved in this message."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Few",
+            "caption": "Few threads",
+            "to": 29,
+            "override": false,
+            "revealed": true,
+            "instr": "Plant one small unresolved thread for later (a name, a locked door, a promise). Recall it in a later reply."
+          },
+          {
+            "label": "Enough",
+            "caption": "Threads open",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "Enough open threads: before adding new ones, pay one off in a satisfying way."
+          }
+        ]
+      }
+    ],
+    "combined_rules": [],
+    "meter_triggers": []
+  }
+}

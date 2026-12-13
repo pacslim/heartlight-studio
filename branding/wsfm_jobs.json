@@ -1,0 +1,8 @@
+[
+{"name": "wsfm_logo_a", "style": "local:branding/wsfm_styles.json#logo", "seed": 20261313,
+ "subject": "emblem logo for a creative studio, a glowing atom orbit fused with a magic rune circle and a small heart at the center, neon violet and polished gold on deep black, symmetrical, clean vector-like, premium luxury brand mark, centered, dark background",
+ "negative": "text, letters, words, watermark, person, face, cluttered, lowres, blurry, photo"},
+{"name": "wsfm_logo_b", "style": "local:branding/wsfm_styles.json#logo", "seed": 20261314,
+ "subject": "luxury studio emblem, ornate alchemy sigil merged with a circuit board pattern and a crescent moon, gold filigree lines glowing violet on matte black, perfectly centered round badge, minimal, high-end brand icon",
+ "negative": "text, letters, words, watermark, person, face, cluttered, lowres, blurry, photo"}
+]

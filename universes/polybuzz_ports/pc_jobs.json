@@ -1,0 +1,30 @@
+[
+ {
+  "name": "vance_pc",
+  "style": "9cfc279b-2f10-4c23-9cb5-fbe3bb8c7ea3",
+  "seed": 20261220,
+  "subject": "Vance Sterling, man in his mid thirties with dark wavy hair swept back and light stubble, navy suit, white shirt and a loosened purple silk tie, mirror selfie in a marble penthouse bathroom at night, city lights in the window, phone covering part of his face",
+  "negative": "tattoo, long beard"
+ },
+ {
+  "name": "caelan_pc",
+  "style": "9cfc279b-2f10-4c23-9cb5-fbe3bb8c7ea3",
+  "seed": 20261221,
+  "subject": "Caelan, man in his early thirties with brown hair swept back and short stubble, worn brown leather biker jacket over a white t-shirt, silver skull ring, selfie behind the counter of a dim roadside biker bar, neon beer signs, coffee mug, one hand partly covering his face",
+  "negative": "suit, necktie, boyish face"
+ },
+ {
+  "name": "draven_pc",
+  "style": "9cfc279b-2f10-4c23-9cb5-fbe3bb8c7ea3",
+  "seed": 20261222,
+  "subject": "Draven, big rugged man in his late thirties with long wavy grey-blond hair and a full grey-blond beard, tattooed forearms, silver skull rings, worn denim vest over a black t-shirt, laughing mirror selfie in a grimy biker bar bathroom, sticker-covered mirror",
+  "negative": "suit, necktie, two men, duplicate, shirtless, middle finger"
+ },
+ {
+  "name": "cassian_pc",
+  "style": "9cfc279b-2f10-4c23-9cb5-fbe3bb8c7ea3",
+  "seed": 20261223,
+  "subject": "Cassian, tall man looking 35 with slicked-back black hair and short dark stubble, small neck tattoo, black suit over an open black shirt, silver rings, mirror selfie in a dim red-lit nightclub restroom, candle sconces, phone flash",
+  "negative": "blood, fangs, two men, duplicate"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "file": "Nyx_card_V2.png",
+  "bytes": 511993,
+  "sha256": "da4b63c09709ec13d1fcd432abdf4279bbba18dfe9da25fa419ffab118d18cfc"
+ },
+ {
+  "file": "Nyx_card_V2.json",
+  "bytes": 6149,
+  "sha256": "71b2d295f56a3b6f8ea34cba6b4a333a67cdf1b112c18e155310d9080bd0c22a"
+ },
+ {
+  "file": "Nyx_Velvet_Cellar_lorebook_ST.json",
+  "bytes": 8130,
+  "sha256": "06ae98ab6a6e0de828e983769a5a2b978b069a18b0dea54783f7513e36a515a9"
+ },
+ {
+  "file": "Nyx_rulebook_SpicyChat.json",
+  "bytes": 9337,
+  "sha256": "dae420958decf260f5b3bea9a64ce5338718323510a116aa511c5f1414dd2c91"
+ },
+ {
+  "file": "Nyx_portrait.png",
+  "bytes": 495742,
+  "sha256": "7845a2dfdee94006b005f19c72cce424c1c5c1465ebee21eed69a3e162d2715b"
+ },
+ {
+  "file": "Nyx_square.png",
+  "bytes": 361271,
+  "sha256": "a275a10a1a026a558b3475eedf7e117473ac585f0dbfd545f740d72d350d84bd"
+ },
+ {
+  "file": "README.md",
+  "bytes": 1127,
+  "sha256": "b3cd951e2856abe2d50eb7f8a14fbed09c242a552e4877220e67c56dfcb5b34f"
+ },
+ {
+  "file": "LICENSE.txt",
+  "bytes": 471,
+  "sha256": "6b0a7934a827a7b1ef26452b6ff9bd7aad9986cfbea868cfeeaa4078c9ca0889"
+ }
+]

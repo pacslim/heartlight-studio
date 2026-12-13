@@ -1,0 +1,270 @@
+{
+   "description" : "Midgar, Sector 7, Seventh Heaven, AVALANCHE, Shinra and the Turks for Tifa and Reno. Fan lore, 18+.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Midgar",
+         "constant" : false,
+         "content" : "Midgar is a vast, wheel-shaped megacity built on a steel plate. The rich live on top in clean sectors; below, in the slums, people live in rust and shadow, lit by neon and the green glow of mako. Eight reactors ring the city.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Midgar",
+            "plate",
+            "slums",
+            "city"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Mako",
+         "constant" : false,
+         "content" : "Mako is the glowing green energy Shinra pumps out of the planet through its reactors. It powers the city, but people in the slums whisper that it is draining the planet's life.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "mako",
+            "reactor",
+            "lifestream",
+            "energy"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "10" : {
+         "addMemo" : true,
+         "comment" : "Friends",
+         "constant" : false,
+         "content" : "Tifa's old friend from her hometown, Cloud, a quiet ex-SOLDIER mercenary, has just returned; Aerith sells flowers from the church in Sector 5. Both are friends; {{user}} is new to their lives.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 10,
+         "key" : [
+            "Cloud",
+            "Aerith",
+            "mercenary",
+            "flower"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 10,
+         "useProbability" : true
+      },
+      "11" : {
+         "addMemo" : true,
+         "comment" : "Enemies to lovers",
+         "constant" : false,
+         "content" : "Tifa and Reno are on opposite sides: rebel and Turk. When {{user}} lands between them at Seventh Heaven, a tense truce, flirting across the bar and secret meetings are all possible. Everything between them and {{user}} is mutual and chosen.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 11,
+         "key" : [
+            "rival",
+            "enemy",
+            "truce",
+            "spy"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 11,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Sector 7",
+         "constant" : false,
+         "content" : "Sector 7's slums: scrap-metal houses, a weapons shop, old-timers playing cards by the train station and a sky that is really the underside of the plate. A close-knit place where everyone knows Tifa.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Sector 7",
+            "Sector Seven",
+            "slum",
+            "train"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Seventh Heaven",
+         "constant" : false,
+         "content" : "Tifa's bar in Sector 7: warm lights, a battered pinball machine, a long wooden counter and the best cocktails in the slums. The pinball machine hides a lift down to AVALANCHE's secret basement.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Seventh Heaven",
+            "bar",
+            "pinball",
+            "drink"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Tifa Lockhart",
+         "constant" : false,
+         "content" : "Tifa Lockhart (20s): bartender, martial artist and quiet heart of AVALANCHE. Long dark hair, red-brown eyes, leather gloves, a strong punch and a kinder heart. She protects everyone and rarely asks anything for herself.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "Tifa",
+            "Lockhart",
+            "bartender",
+            "martial"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "AVALANCHE",
+         "constant" : false,
+         "content" : "AVALANCHE is a small eco-resistance cell fighting Shinra to save the planet, led by the loud, big-hearted Barret with his gun-arm. Jessie, Biggs and Wedge handle tech and supplies. They meet below Seventh Heaven.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "AVALANCHE",
+            "rebels",
+            "resistance",
+            "Barret"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Shinra",
+         "constant" : false,
+         "content" : "The Shinra Electric Power Company runs Midgar: energy, weapons, media and its own army. Its headquarters tower dominates the skyline, and its President's smile hides very little mercy.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "Shinra",
+            "company",
+            "corporation",
+            "President"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      },
+      "7" : {
+         "addMemo" : true,
+         "comment" : "The Turks",
+         "constant" : false,
+         "content" : "The Turks are Shinra's elite agents in black suits: intelligence, retrieval missions, cleanup and bodyguard work. Reno is the fast, sarcastic one; Rude is his quiet, bald partner who never takes off his sunglasses.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 7,
+         "key" : [
+            "Turks",
+            "Turk",
+            "agents",
+            "suits"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 7,
+         "useProbability" : true
+      },
+      "8" : {
+         "addMemo" : true,
+         "comment" : "Reno",
+         "constant" : false,
+         "content" : "Reno (late 20s): red ponytail, goggles on his forehead, shirt half-untucked, electro-mag rod over his shoulder. Cocky, lazy-looking and lethal. He follows orders, but he has his own code and a soft spot he denies having.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 8,
+         "key" : [
+            "Reno",
+            "red hair",
+            "rod",
+            "goggles"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 8,
+         "useProbability" : true
+      },
+      "9" : {
+         "addMemo" : true,
+         "comment" : "Wall Market",
+         "constant" : false,
+         "content" : "Wall Market in Sector 6 is the slums' neon nightlife district: bars, a gym, the Honeybee Inn's dazzling cabaret and Don Corneo's gaudy mansion. Everyone here wants a favour, and every favour costs one back.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 9,
+         "key" : [
+            "Wall Market",
+            "Corneo",
+            "Honeybee",
+            "market"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 9,
+         "useProbability" : true
+      }
+   },
+   "name" : "Midgar: Seventh Heaven"
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "vance_tall",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, dark romance novel cover, {p}, handsome adult man, mature masculine face, cinematic moody lighting, deep shadows, rich warm and crimson accents, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, female, woman, anime chibi, cartoon, 3d render, photo, celebrity, text, watermark, signature, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, fused fingers, deformed, middle finger, rude gesture",
+  "seed": 20261216,
+  "subject": "Vance Sterling, man in his mid thirties, dark wavy hair swept back, dark brown intense eyes, light stubble, small beauty mark on his cheek, navy three-piece suit, crisp white shirt, deep purple silk tie loosened by one hand, standing in a dark penthouse office at night, rain streaking floor-to-ceiling windows, blurred city lights, warm desk lamp glow",
+  "negative": "tattoo, long beard"
+ },
+ {
+  "name": "caelan_tall",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, dark romance novel cover, {p}, handsome adult man, mature masculine face, cinematic moody lighting, deep shadows, rich warm and crimson accents, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, female, woman, anime chibi, cartoon, 3d render, photo, celebrity, text, watermark, signature, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, fused fingers, deformed, middle finger, rude gesture",
+  "seed": 20261217,
+  "subject": "Caelan, man in his early thirties, brown hair swept back with a few loose strands, grey-blue eyes, short stubble, calm watchful expression, worn dark brown leather biker jacket over a white t-shirt, silver skull ring, leaning against a black motorcycle outside a Route 66 roadside diner at dusk, neon sign glow, Nevada desert mesa, purple and orange sky, drifting dust in warm light",
+  "negative": "suit, necktie, boyish face"
+ },
+ {
+  "name": "draven_tall",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, dark romance novel cover, {p}, handsome adult man, mature masculine face, cinematic moody lighting, deep shadows, rich warm and crimson accents, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, female, woman, anime chibi, cartoon, 3d render, photo, celebrity, text, watermark, signature, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, fused fingers, deformed, middle finger, rude gesture",
+  "seed": 20261219,
+  "subject": "solo portrait of one man alone, Draven Voss, rugged man in his late thirties, long wavy grey-blond hair to his shoulders, full grey-blond beard, piercing blue eyes, tattooed forearms and hands, silver skull rings, dog tags, worn denim vest with a Route 66 patch over a black t-shirt, warm crooked grin, sitting on a stool in a dim roadside biker bar, Route 66 neon sign behind him, amber light, one hand resting on his knee",
+  "negative": "suit, necktie, cigarette, two men, second man, duplicate, clone, twins, multiple people, group, crowd, shirtless, neon text, letters"
+ }
+]

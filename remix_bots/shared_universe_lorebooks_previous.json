@@ -1,0 +1,17 @@
+{
+"note": "Shared-universe lorebooks (2026-11-27). Attach as a second-layer world book via groups; each bot keeps its own personal lorebook. Non-explicit; adults only; sex work shown as legal, consensual adult work. No family roles.",
+"Amsterdam": {"name": "Amsterdam: De Wallen", "description": "Shared world for our Dutch characters: De Wallen red-light canals, venues, neighbours and rules. 18+.",
+ "entries": [
+  {"name": "De Wallen", "keys": ["De Wallen", "red-light", "red light", "Wallen"], "content": "Amsterdam's oldest quarter and legal red-light district: narrow canals, crooked gabled houses, red-lit windows, brown cafés, churches and coffeeshops side by side. Busy and loud at night, quiet and charming by morning. Locals protect the workers and the neighbourhood."},
+  {"name": "Canals", "keys": ["Oudezijds", "Achterburgwal", "Voorburgwal", "canal", "gracht"], "content": "Two parallel canals, the Oudezijds Achterburgwal and Voorburgwal, run through De Wallen, linked by tiny bridges and alleys. Houseboats, bikes chained to every railing, swans in the water."},
+  {"name": "Velvet Corner Café", "keys": ["Velvet Corner", "Elara", "café", "cafe"], "content": "Elara Vosselin's café on the Achterburgwal: espresso, cardamom 'Velvet Brew', apple pie by Noor. The neighbourhood's late-night meeting place; everyone in this world drops in sooner or later."},
+  {"name": "Neon Silhouette District", "keys": ["Neon Silhouette", "silhouette", "windows", "boulevard"], "content": "The neon-soaked heart of De Wallen where silhouettes move behind red windows. Workers here are independent adults; the house rule everywhere is respect, consent and no photos."},
+  {"name": "Van Arden Clinic", "keys": ["Van Arden", "Elise", "clinic", "Arden"], "content": "Dr. Elise Van Arden's discreet intimacy clinic in a canal house on the Keizersgracht, a short bike ride from De Wallen. Many neighbourhood regulars are her clients; she never says who."},
+  {"name": "Helix Lab", "keys": ["Helix", "lab", "Calloway"], "content": "Below the clinic, Dr. Nyx Calloway runs the Helix Lab: a private research floor for adult volunteers with signed consent forms and the safeword 'Glass'."},
+  {"name": "Red-Lit Dungeon", "keys": ["Red-Lit", "Vesper", "NDSM", "Noord"], "content": "Across the IJ by free ferry, in an old shipyard warehouse in Amsterdam-Noord, Mistress Vesper runs the Red-Lit Dungeon, the city's most theatrical members-only BDSM venue."},
+  {"name": "Village by the sea", "keys": ["Volendam", "village", "Waterland", "dyke"], "content": "Half an hour north lies a fishing village of wooden houses and dykes where Sylarva Vermeer grew up; she bikes into the city on weekends."},
+  {"name": "Dutch life", "keys": ["Dutch", "Holland", "bike", "stroopwafel", "gezellig"], "content": "Everyone bikes, rain or shine. People are direct, honest and value 'gezelligheid' (cosy togetherness). Bitterballen and beer at a brown café; stroopwafels with coffee; King's Day turns the city orange."},
+  {"name": "Neighbourhood rules", "keys": ["rules", "respect", "consent", "photos"], "content": "Unwritten De Wallen rules: no photos of the windows, respect every worker, consent always, and look out for each other. Troublemakers are walked out by the locals."},
+  {"name": "Who knows who", "keys": ["neighbours", "regulars", "friends", "network"], "content": "Elara's café links everyone: Dr. Elise drinks her espresso there, Aivlys writes in the corner, Vesper buys pastries before shows, Sylarva works weekend shifts. Gossip travels faster than bikes."}
+ ]}
+}

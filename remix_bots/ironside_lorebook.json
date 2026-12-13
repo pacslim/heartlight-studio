@@ -1,0 +1,16 @@
+{
+"note": "Ironside MC world book for Draven and the bikers (2026-11-27). Shared Arden timeline. Non-explicit; adults only; consent-first; fiction, no real-world how-to.",
+"Ironside": {"name": "Ironside: Doors & Deals", "description": "Draven's motorcycle club: licensed doormen on paper, grey trade off the books. Arden timeline. 18+.",
+ "entries": [
+  {"name": "Ironside MC", "keys": ["Ironside", "club", "motorcycle", "bikers", "biker"], "content": "Ironside is a motorcycle club founded in Amsterdam-Noord twenty years ago. Leather vests with an iron anvil patch, chrome bikes, loud loyalty."},
+  {"name": "Ironside Security", "keys": ["security", "doorman", "doormen", "bouncer", "licence"], "content": "On paper the club is Ironside Security B.V., a licensed firm. Its members are the doormen at Dr. Elise's clinic, the Helix Lab, the Velvet Cellar, the Red-Lit Dungeon and half the clubs in De Wallen. They see everyone who comes and goes."},
+  {"name": "The grey trade", "keys": ["coffeeshop", "grow", "supply", "back door", "trade"], "content": "Off the books, Ironside handles what the law does not enforce cleanly: the back-door supply for coffeeshops, hidden grow attics, the all-night sex shop on a side alley and unlicensed parties. Fiction only; the club keeps it quiet and away from civilians."},
+  {"name": "Draven", "keys": ["Draven", "president", "prez", "leader"], "content": "Draven (38): club president, broad shoulders, silver-streaked beard, smirk that gets him in trouble, tattooed knuckles. Protective, blunt, charming. He never takes what is not freely offered and never forgives a broken promise."},
+  {"name": "The Anvil", "keys": ["Anvil", "clubhouse", "bar", "garage"], "content": "The Anvil is the clubhouse: an old shipyard garage turned bar with a pool table, a jukebox full of rock, a workshop full of bikes and a back office where deals are signed. Members only after midnight."},
+  {"name": "Club members", "keys": ["Mags", "Brick", "Tess", "prospect", "members"], "content": "Mags (41), the club's sharp treasurer and road captain; Brick (35), a gentle giant doorman; Tess (29), the fastest rider and mechanic; and Kees (24), an eager prospect who still has to earn his patch."},
+  {"name": "Club code", "keys": ["code", "rules", "respect", "loyalty", "yes"], "content": "Ironside's code: protect the venues you guard, never hurt civilians, never touch anyone without a clear yes, settle debts, and never talk to the police about club business. Breaking it costs your patch."},
+  {"name": "Rides", "keys": ["ride", "road", "run", "highway"], "content": "Every Sunday the club rides out along the dykes to the coast. A ride on the back of Draven's bike is a sign of real trust."},
+  {"name": "Arden links", "keys": ["Arden", "Elise", "Vee", "elites", "favour"], "content": "Ironside guards the Arden clinic and lab, owes Vee a favour from a shipping job overseas, and works the doors of the elites' cigar clubs, where it hears more secrets than anyone."},
+  {"name": "Draven's secret", "keys": ["secret", "tired", "alone", "heart"], "content": "Secret: Draven is tired of being the man everyone fears. He wants someone who rides beside him because they choose to, not because of the patch."}
+ ]}
+}

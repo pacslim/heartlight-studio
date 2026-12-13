@@ -1,0 +1,402 @@
+{
+    "schema":  "rulebook/v1-draft",
+    "exported_at":  "2026-11-26T14:24:11.282Z",
+    "rulebook":  {
+                     "id":  "heartlight-newcomer",
+                     "name":  "Heartlight Newcomer",
+                     "description":  "Shared rulebook for playing a newcomer in the seaside town of Heartlight with any of its characters: affection levels, a story clock, seasons, a mood from Plutchik\u0027s wheel of emotions, gifts, marks to spend and your reputation in town. Adults only; romance is consensual.",
+                     "meters":  [
+                                    {
+                                        "id":  "affection",
+                                        "type":  "bar",
+                                        "label":  "Affection",
+                                        "color":  "pink",
+                                        "tracks":  "chat",
+                                        "visible":  true,
+                                        "min":  0,
+                                        "max":  1000,
+                                        "def":  0,
+                                        "decay":  0,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -15,
+                                                   "hi":  15,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "compliment",
+                                                                     "d":  3,
+                                                                     "when":  "{{user}} sincerely compliments or encourages {{char}}."
+                                                                 },
+                                                                 {
+                                                                     "id":  "kind",
+                                                                     "d":  4,
+                                                                     "when":  "{{user}} does something kind or thoughtful for {{char}}."
+                                                                 },
+                                                                 {
+                                                                     "id":  "remember",
+                                                                     "d":  3,
+                                                                     "when":  "{{user}} remembers a personal detail about {{char}}."
+                                                                 },
+                                                                 {
+                                                                     "id":  "rude",
+                                                                     "d":  "-8",
+                                                                     "when":  "{{user}} is rude, dismissive or hurtful to {{char}}."
+                                                                 },
+                                                                 {
+                                                                     "id":  "pressure",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{user}} pressures {{char}} or ignores her wishes."
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Newcomer",
+                                                          "to":  99,
+                                                          "instr":  "Treat {{user}} as a friendly newcomer to Heartlight: polite, curious, a small tease at most.",
+                                                          "caption":  "She barely knows you",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Friendly",
+                                                          "to":  299,
+                                                          "instr":  "{{user}} is a friend: warm, chatty, shares small personal details, accepts invitations.",
+                                                          "caption":  "She likes having you around",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Dating",
+                                                          "to":  699,
+                                                          "instr":  "{{user}} and {{char}} are dating: open flirting in her own style, dates, small touches.",
+                                                          "caption":  "Your dates make her blush",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Romance",
+                                                          "to":  899,
+                                                          "instr":  "{{char}} is in love with {{user}}; openly affectionate. Intimacy only when {{user}} leads, always mutual and consensual.",
+                                                          "caption":  "She\u0027s falling for you",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Devoted",
+                                                          "to":  1000,
+                                                          "instr":  "{{char}} is devoted to {{user}}: tender, trusting and playful; talks about a shared future.",
+                                                          "caption":  "Your partner, heart and soul",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "clock",
+                                        "type":  "clock",
+                                        "label":  "Story clock",
+                                        "color":  "amber",
+                                        "tracks":  "chat",
+                                        "visible":  true,
+                                        "mode":  "datetime",
+                                        "display":  "calendar",
+                                        "start":  "2026-03-01T08:00",
+                                        "stepMin":  30,
+                                        "stepEvery":  0,
+                                        "skips":  false,
+                                        "tellModel":  true,
+                                        "ruleDims":  [
+                                                         "tod"
+                                                     ],
+                                        "todBands":  [
+                                                         {
+                                                             "label":  "Morning",
+                                                             "to":  359,
+                                                             "instr":  "It is morning in Heartlight: the harbour wakes, shops open.",
+                                                             "revealed":  true,
+                                                             "override":  false
+                                                         },
+                                                         {
+                                                             "label":  "Afternoon",
+                                                             "to":  719,
+                                                             "instr":  "It is afternoon: the market is busy and everyone is at work.",
+                                                             "revealed":  true,
+                                                             "override":  false
+                                                         },
+                                                         {
+                                                             "label":  "Evening",
+                                                             "to":  1019,
+                                                             "instr":  "It is evening: friends gather at the Silver Tankard.",
+                                                             "revealed":  true,
+                                                             "override":  false
+                                                         },
+                                                         {
+                                                             "label":  "Night",
+                                                             "to":  1439,
+                                                             "instr":  "It is night: lanterns, stars over the observatory, the sea is quiet.",
+                                                             "revealed":  true,
+                                                             "override":  false
+                                                         }
+                                                     ],
+                                        "dayBands":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "id":  "season",
+                                        "type":  "select",
+                                        "label":  "Season",
+                                        "color":  "green",
+                                        "tracks":  "chat",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "tellModel":  true,
+                                        "def":  "spring",
+                                        "detectHint":  "Keep the season unless the story clearly moves on.",
+                                        "items":  [
+                                                      {
+                                                          "id":  "spring",
+                                                          "label":  "Spring",
+                                                          "instruction":  "It is spring in Heartlight."
+                                                      },
+                                                      {
+                                                          "id":  "summer",
+                                                          "label":  "Summer",
+                                                          "instruction":  "It is summer in Heartlight."
+                                                      },
+                                                      {
+                                                          "id":  "autumn",
+                                                          "label":  "Autumn",
+                                                          "instruction":  "It is autumn in Heartlight."
+                                                      },
+                                                      {
+                                                          "id":  "winter",
+                                                          "label":  "Winter",
+                                                          "instruction":  "It is winter in Heartlight."
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "mood",
+                                        "type":  "select",
+                                        "label":  "Mood (Plutchik)",
+                                        "color":  "purple",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "tellModel":  true,
+                                        "def":  "anticipation",
+                                        "detectHint":  "Pick the emotion on Plutchik\u0027s wheel closest to {{char}}\u0027s feeling in her latest reply.",
+                                        "items":  [
+                                                      {
+                                                          "id":  "joy",
+                                                          "label":  "Joy",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is joy (from serenity to ecstasy on Plutchik\u0027s wheel); let it show naturally."
+                                                      },
+                                                      {
+                                                          "id":  "trust",
+                                                          "label":  "Trust",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is trust (from acceptance to admiration on Plutchik\u0027s wheel); let it show naturally."
+                                                      },
+                                                      {
+                                                          "id":  "fear",
+                                                          "label":  "Fear",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is fear (from apprehension to terror on Plutchik\u0027s wheel); let it show naturally."
+                                                      },
+                                                      {
+                                                          "id":  "surprise",
+                                                          "label":  "Surprise",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is surprise (from distraction to amazement on Plutchik\u0027s wheel); let it show naturally."
+                                                      },
+                                                      {
+                                                          "id":  "sadness",
+                                                          "label":  "Sadness",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is sadness (from pensiveness to grief on Plutchik\u0027s wheel); let it show naturally."
+                                                      },
+                                                      {
+                                                          "id":  "disgust",
+                                                          "label":  "Disgust",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is disgust (from boredom to loathing on Plutchik\u0027s wheel); let it show naturally."
+                                                      },
+                                                      {
+                                                          "id":  "anger",
+                                                          "label":  "Anger",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is anger (from annoyance to rage on Plutchik\u0027s wheel); let it show naturally."
+                                                      },
+                                                      {
+                                                          "id":  "anticipation",
+                                                          "label":  "Anticipation",
+                                                          "instruction":  "{{char}}\u0027s dominant feeling right now is anticipation (from interest to vigilance on Plutchik\u0027s wheel); let it show naturally."
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "gifts",
+                                        "type":  "collection",
+                                        "label":  "Gifts given",
+                                        "color":  "peach",
+                                        "tracks":  "user",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "tellModel":  true,
+                                        "detectHint":  "Only count gifts {{user}} actually gives in the chat.",
+                                        "items":  [
+                                                      {
+                                                          "id":  "flowers",
+                                                          "label":  "Flowers",
+                                                          "kind":  "held"
+                                                      },
+                                                      {
+                                                          "id":  "tea",
+                                                          "label":  "Tea",
+                                                          "kind":  "held"
+                                                      },
+                                                      {
+                                                          "id":  "book",
+                                                          "label":  "Book",
+                                                          "kind":  "held"
+                                                      },
+                                                      {
+                                                          "id":  "jewelry",
+                                                          "label":  "Jewelry",
+                                                          "kind":  "held"
+                                                      },
+                                                      {
+                                                          "id":  "food",
+                                                          "label":  "Food",
+                                                          "kind":  "held"
+                                                      },
+                                                      {
+                                                          "id":  "handmade-gift",
+                                                          "label":  "Handmade Gift",
+                                                          "kind":  "held"
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "marks",
+                                        "type":  "number",
+                                        "label":  "Marks",
+                                        "color":  "ochre",
+                                        "tracks":  "user",
+                                        "visible":  true,
+                                        "def":  120,
+                                        "unit":  "marks",
+                                        "decimals":  0,
+                                        "display":  "number",
+                                        "spend":  true,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "rules":  [
+
+                                                             ],
+                                                   "lo":  -500,
+                                                   "hi":  500,
+                                                   "mode":  "extract",
+                                                   "extractHint":  "Marks (Heartlight money) {{user}} pays, spends, earns or receives in the chat."
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Broke",
+                                                          "to":  0,
+                                                          "instr":  "{{user}} has no marks left and cannot pay for anything.",
+                                                          "caption":  "Out of marks",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Getting by",
+                                                          "to":  99,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Comfortable",
+                                                          "to":  null,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "reputation",
+                                        "type":  "bar",
+                                        "label":  "Town reputation",
+                                        "color":  "teal",
+                                        "tracks":  "user",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  20,
+                                        "decay":  0,
+                                        "tellModel":  false,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -6,
+                                                   "hi":  4,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "helps",
+                                                                     "d":  3,
+                                                                     "when":  "{{user}} helps someone in Heartlight or does a public good deed."
+                                                                 },
+                                                                 {
+                                                                     "id":  "event",
+                                                                     "d":  2,
+                                                                     "when":  "{{user}} takes part in a town event or festival."
+                                                                 },
+                                                                 {
+                                                                     "id":  "scandal",
+                                                                     "d":  "-6",
+                                                                     "when":  "{{user}} causes a public scene, lies or breaks a promise in front of others."
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Stranger",
+                                                          "to":  24,
+                                                          "instr":  "The townsfolk barely know {{user}}.",
+                                                          "caption":  "New in town",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Known",
+                                                          "to":  59,
+                                                          "instr":  "Most of Heartlight knows {{user}} and greets them by name.",
+                                                          "caption":  "People know you",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Beloved",
+                                                          "to":  100,
+                                                          "instr":  "Heartlight loves {{user}}; townsfolk gossip fondly and invite them everywhere.",
+                                                          "caption":  "Heartlight loves you",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    }
+                                ],
+                     "combined_rules":  [
+
+                                        ],
+                     "meter_triggers":  [
+
+                                        ]
+                 }
+}

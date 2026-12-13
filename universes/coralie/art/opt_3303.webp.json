@@ -1,0 +1,15 @@
+{
+ "prompt": "anime illustration, cel shading, clean line art, cheerful adult woman age 26, hairstylist, warm wide smile, tan skin, freckles, long wavy copper hair with two loose beach braids, hazel eyes, mint linen salon apron over a white sleeveless blouse, comb in hand, open-air wooden beach salon deck with palm shade and turquoise sea, fully clothed, waist-up portrait, expressive face, vibrant summer colors",
+ "seed": "3303",
+ "model": "AlbedoBase XL (SDXL)",
+ "params": {
+  "sampler_name": "k_euler_a",
+  "steps": 28,
+  "cfg_scale": 6.5,
+  "width": 832,
+  "height": 1216,
+  "karras": true,
+  "hires_fix": false,
+  "clip_skip": 1
+ }
+}

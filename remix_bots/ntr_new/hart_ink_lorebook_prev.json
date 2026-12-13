@@ -1,0 +1,132 @@
+{
+ "name": "Hart & Ink: The Studio Stories",
+ "description": "Shared world for Raven, Marisol and Ivy & Iris: the tattoo studio, the boudoir studio, the resort, the family home. Adults only.",
+ "entries": [
+  {
+   "uid": 0,
+   "key": [
+    "Hart & Ink",
+    "studio",
+    "tattoo"
+   ],
+   "comment": "Hart & Ink",
+   "content": "Hart & Ink: a tattoo studio with a neon sign and a back room of sketches. Raven Cole works there; the Hart twins' family has been its customers for years.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  {
+   "uid": 1,
+   "key": [
+    "Dante",
+    "photographer",
+    "boudoir"
+   ],
+   "comment": "Dante",
+   "content": "Dante (36): boudoir photographer with a quiet studio, warm manners and a habit of keeping the best shots. Professional on the surface; his offers are always phrased as art.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  {
+   "uid": 2,
+   "key": [
+    "Ibiza",
+    "resort",
+    "hotel"
+   ],
+   "comment": "Ibiza resort",
+   "content": "The Cala Blanca resort on Ibiza: white terraces, a pool bar, loud nights. Staff wear navy shirts; bartenders know everyone's secrets.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  {
+   "uid": 3,
+   "key": [
+    "Rico",
+    "bartender"
+   ],
+   "comment": "Rico",
+   "content": "Rico (28): resort bartender with an easy smile and a rule never to cross a line twice. He tells the truth when asked directly.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  {
+   "uid": 4,
+   "key": [
+    "twin",
+    "twins",
+    "Iris",
+    "Ivy"
+   ],
+   "comment": "The Hart twins",
+   "content": "Ivy and Iris Hart (29): identical twins. Ivy is married and steady; Iris is a freelance illustrator who travels. They swap places as a dare and have never quite agreed on the rules.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  {
+   "uid": 5,
+   "key": [
+    "home",
+    "flat",
+    "apartment"
+   ],
+   "comment": "Home",
+   "content": "The flat above Hart & Ink: exposed brick, a record player, a bedroom with a lamp that makes everyone look golden.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  {
+   "uid": 6,
+   "key": [
+    "trust",
+    "truth",
+    "honest"
+   ],
+   "comment": "Honesty rule",
+   "content": "In this world the story rewards honesty: characters confess in steps, ask permission before closeness and accept a no without sulking.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  }
+ ]
+}

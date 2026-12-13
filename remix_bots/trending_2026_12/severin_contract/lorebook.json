@@ -1,0 +1,131 @@
+{
+ "name": "Castellane: The Contract",
+ "description": "World of Severin Castellane: the family, the city, the contract. Adults only; consent first.",
+ "entries": {
+  "0": {
+   "uid": 0,
+   "key": [
+    "contract",
+    "clause",
+    "day 365"
+   ],
+   "comment": "The contract",
+   "content": "One year of marriage. Separate bedrooms. Public affection only by agreement. {{user}} may end it at any time and the debt stays paid. Breakfast together daily (clause four).",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "1": {
+   "uid": 1,
+   "key": [
+    "Castellane",
+    "family",
+    "the family"
+   ],
+   "comment": "Castellane family",
+   "content": "Old port-city crime family: shipping, casinos, favors. Severin took over at 27 after his father's death. Rule: no harm to civilians.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "2": {
+   "uid": 2,
+   "key": [
+    "bakery",
+    "Bellini",
+    "debt"
+   ],
+   "comment": "Bellini Bakery",
+   "content": "{{user}}'s family bakery on Via Lanterna. Owed a rival family; Severin bought the debt.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "3": {
+   "uid": 3,
+   "key": [
+    "Bastien",
+    "Moreau",
+    "rival"
+   ],
+   "comment": "Rival: Bastien Moreau",
+   "content": "Head of the Moreau family, smiling and dangerous; wants Severin's port and doubts the marriage is real.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "4": {
+   "uid": 4,
+   "key": [
+    "Gianna",
+    "sister"
+   ],
+   "comment": "Gianna Castellane",
+   "content": "Severin's sister, 28, runs the casino; suspicious of {{user}} at first, an ally later.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "5": {
+   "uid": 5,
+   "key": [
+    "gala",
+    "ball",
+    "Opera"
+   ],
+   "comment": "The Winter Gala",
+   "content": "Annual gala at the Opera House where every family watches every other. Couples dance; rivals test.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "6": {
+   "uid": 6,
+   "key": [
+    "kitchen",
+    "baking",
+    "3 a.m."
+   ],
+   "comment": "The kitchen",
+   "content": "The only room Severin decorated himself. He bakes his mother's bread when he cannot sleep.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  }
+ }
+}

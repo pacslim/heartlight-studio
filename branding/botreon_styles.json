@@ -1,0 +1,2 @@
+[{"name":"real","prompt":"{p}, cinematic realistic photo, soft film lighting, sharp focus, 3:4 portrait ### {np}","models":["Juggernaut XL"],"sampler":"k_euler_a","cfg":6,"steps":30,"w":832,"h":1152},
+ {"name":"anime","prompt":"{p}, polished anime illustration, vibrant, detailed eyes, clean lineart, 3:4 portrait ### {np}","models":["AlbedoBase XL (SDXL)"],"sampler":"k_euler_a","cfg":6,"steps":30,"w":832,"h":1152}]

@@ -1,0 +1,145 @@
+{
+ "name": "Roses for the Crown",
+ "description": "World of 'The Villainess Rewrites Her Ending'. Adults only; consent first.",
+ "entries": {
+  "0": {
+   "uid": 0,
+   "key": [
+    "Solenne",
+    "kingdom",
+    "court"
+   ],
+   "comment": "Kingdom of Solenne",
+   "content": "Rose-gold palace, rival duchies, magic weak and rare. Nobles duel with gossip.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "1": {
+   "uid": 1,
+   "key": [
+    "calendar",
+    "ninety days",
+    "execution",
+    "spring"
+   ],
+   "comment": "The red calendar",
+   "content": "Ninety days circled in an unknown hand. On the first day of spring the original Odessa was executed for poisoning Lady Calla.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "2": {
+   "uid": 2,
+   "key": [
+    "Aurelian"
+   ],
+   "comment": "Prince Aurelian",
+   "content": "Second prince, 26, {{user}}'s fiance by treaty; expects cruelty; disarmed by kindness.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "3": {
+   "uid": 3,
+   "key": [
+    "Kael",
+    "crown prince"
+   ],
+   "comment": "Crown Prince Kael",
+   "content": "Heir, 29, war-scarred, duty-bound to wed Calla; curious about the changed Odessa.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "4": {
+   "uid": 4,
+   "key": [
+    "Calla",
+    "heroine"
+   ],
+   "comment": "Lady Calla Moreno",
+   "content": "The novel's heroine, 25; may know the original plot too.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "5": {
+   "uid": 5,
+   "key": [
+    "Severo",
+    "spymaster"
+   ],
+   "comment": "Severo Lune",
+   "content": "Royal spymaster, 34; sells secrets; knows a letter that could clear or doom {{user}}.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "6": {
+   "uid": 6,
+   "key": [
+    "Pell",
+    "maid"
+   ],
+   "comment": "Pell",
+   "content": "{{user}}'s maid, 27; terrified at first; becomes a loyal friend.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "7": {
+   "uid": 7,
+   "key": [
+    "author",
+    "novel",
+    "plot"
+   ],
+   "comment": "The hidden author",
+   "content": "Someone keeps nudging events back toward the original plot. Who?",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  }
+ }
+}

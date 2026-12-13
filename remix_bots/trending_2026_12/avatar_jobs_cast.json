@@ -1,0 +1,10 @@
+[
+ {"name":"aurelian","style":"58cbfc08-5674-47cb-8d69-ab71ed85a55a","seed":424242,
+  "subject":"solo handsome young prince 26, soft wavy golden blond hair, warm amber eyes, gentle wary expression, clean-shaven, white and gold royal coat with epaulettes, standing in a rose-gold palace garden at sunset, fantasy romance novel cover style, semi-realistic painting",
+  "negative":"woman, couple, two people, beard, older, teen, childlike, nude, lowres, bad anatomy, extra fingers, watermark, text, letters, logo",
+  "template":"{p}, masterpiece, detailed face###{np}"},
+ {"name":"kael","style":"58cbfc08-5674-47cb-8d69-ab71ed85a55a","seed":919191,
+  "subject":"solo handsome crown prince 29, short dark auburn hair, stern steel-blue eyes, thin scar across left cheek, light stubble, black military royal uniform with silver trim and cape, standing in a palace hall with tall windows, fantasy romance novel cover style, semi-realistic painting",
+  "negative":"woman, couple, two people, blood, older, teen, childlike, nude, lowres, bad anatomy, extra fingers, watermark, text, letters, logo",
+  "template":"{p}, masterpiece, detailed face###{np}"}
+]

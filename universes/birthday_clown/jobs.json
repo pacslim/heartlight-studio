@@ -1,0 +1,24 @@
+[
+ {
+  "name": "pippa",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, polished realistic digital painting, {p}, beautiful adult woman, mature face, warm living room lamp light, playful comedic mood, detailed skin and fabric, three-quarter body ### {np}, child, children, kid, teen, young-looking, man, nude, naked, creepy, horror clown, scary, cartoon, 3d render, celebrity, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, duplicate",
+  "seed": 20261264,
+  "subject": "solo portrait of Pippa, playful woman around thirty dressed as a party clown, (bright red round clown nose:1.4), (rainbow curly clown wig:1.2), white clown face paint with rosy cheeks, polka-dot clown jumpsuit, (fake lapel flower squirting a jet of water:1.3), holding (a twisted balloon animal poodle:1.3), cheeky wink, confetti, cosy living room at night",
+  "negative": "evil, dark, blood",
+  "models": [
+   "Juggernaut XL"
+  ]
+ },
+ {
+  "name": "rory",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, polished realistic digital painting, {p}, handsome adult man, mature face, warm living room lamp light, playful comedic mood, detailed skin and fabric, three-quarter body ### {np}, child, children, kid, teen, young-looking, woman, nude, naked, creepy, horror clown, scary, cartoon, 3d render, celebrity, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, duplicate",
+  "seed": 20261265,
+  "subject": "solo portrait of Rory, playful man in his early thirties dressed as a party clown, (bright red round clown nose:1.4), (rainbow curly clown wig:1.2), white clown face paint, freckles, polka-dot clown suit with suspenders over a white t-shirt, (fake lapel flower squirting a jet of water:1.3), holding (a twisted balloon animal dog:1.3), mischievous grin, confetti, cosy living room at night",
+  "negative": "evil, dark, blood",
+  "models": [
+   "Juggernaut XL"
+  ]
+ }
+]

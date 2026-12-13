@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Heartlight x PolyBuzz Midnight Video Call",
+  "source": "PolyBuzz creative-generation template 9 (Midnight Video Call)",
+  "info": "Late-night phone video call screenshot: dim bedroom lit by the screen, REC timestamp and viewfinder corners, cozy intimate mood. Fictional adults only; no real-person likeness. 9:16.",
+  "prompt": "{p}, late night video call screenshot, phone front camera view, dim bedroom lit only by the phone screen, soft blue screen glow on the face, grainy low light, red REC dot and timestamp in the corner, viewfinder frame corners, intimate cozy mood, looking into the camera, adult ### {np}, bright daylight, studio lighting, professional photo, child, teen, young-looking, underage, celebrity, real person likeness, watermark, logo, extra fingers, extra hands, deformed hands, distorted face",
+  "models": "Juggernaut XL",
+  "sampler": "k_dpmpp_2m",
+  "cfg": "5",
+  "steps": "30",
+  "w": "768",
+  "h": "1344"
+ },
+ {
+  "name": "Heartlight x PolyBuzz Morning Light",
+  "source": "PolyBuzz creative-generation template 10 (Morning Light Companion)",
+  "info": "Bright, airy morning-after-coffee look: sunlight through sheer white curtains, white linen, mug in hand, soft pastel tones. Fictional adults only; no real-person likeness. 2:3.",
+  "prompt": "{p}, bright soft morning sunlight through sheer white curtains, cozy white bedroom, white linen bedding, holding a warm coffee mug, airy pastel tones, dreamy soft focus, gentle sleepy smile, lifestyle photo, adult ### {np}, dark, night, neon, horror, child, teen, young-looking, underage, celebrity, real person likeness, text, watermark, logo, extra fingers, extra hands, deformed hands, distorted face",
+  "models": "Juggernaut XL",
+  "sampler": "k_dpmpp_2m",
+  "cfg": "5",
+  "steps": "30",
+  "w": "832",
+  "h": "1216"
+ },
+ {
+  "name": "Heartlight x PolyBuzz Rearview Mirror",
+  "source": "PolyBuzz creative-generation template 14 (In the Rearview Mirror)",
+  "info": "Back-seat point of view at night: the character's eyes caught in the rearview mirror, city traffic bokeh through the windshield. Fictional adults only; no real-person likeness. 2:3.",
+  "prompt": "{p}, point of view from the back seat of a car at night, the driver's intense eyes reflected in the rearview mirror, back of his head and shoulder in the foreground, blurred city traffic lights bokeh through the windshield, dashboard glow, cinematic shallow depth of field, moody, adult ### {np}, full body, daylight, child, teen, young-looking, underage, celebrity, real person likeness, text, watermark, logo, extra fingers, deformed hands, distorted face",
+  "models": "Juggernaut XL",
+  "sampler": "k_dpmpp_2m",
+  "cfg": "5",
+  "steps": "30",
+  "w": "832",
+  "h": "1216"
+ },
+ {
+  "name": "Heartlight x PolyBuzz Bar Confidant",
+  "source": "PolyBuzz creative-generation template 8 (The Tipsy Listener)",
+  "info": "Late-night bar listener: chin on hand at a dark wooden bar, whiskey glass, warm amber bokeh and bottles, semi-real painterly anime. Fictional adults only; no real-person likeness. 2:3.",
+  "prompt": "{p}, sitting at a dark wooden bar late at night, leaning chin on one hand, glass of whiskey on the counter, warm amber bokeh lights and shelves of bottles behind, soft knowing smile, listening closely, cinematic semi-realistic anime style, painterly detail, adult ### {np}, daylight, child, teen, young-looking, underage, celebrity, real person likeness, text, watermark, logo, extra fingers, extra hands, deformed hands, distorted face",
+  "models": "AlbedoBase XL (SDXL)",
+  "sampler": "k_dpmpp_2m",
+  "cfg": "6",
+  "steps": "30",
+  "w": "832",
+  "h": "1216"
+ },
+ {
+  "name": "Heartlight x PolyBuzz Cross-Dimensional",
+  "source": "PolyBuzz creative-generation template 2 (Cross-Dimensional Photo), re-made without real people: the PolyBuzz version fills the photo with celebrity lookalikes, which we never use.",
+  "info": "One photoreal adult in a real autumn park at golden hour, surrounded by flat 2D cel-shaded anime adults as cut-out figures: a playful mixed-media group photo. Original characters only; no celebrities, no franchise characters. 3:4.",
+  "prompt": "{p}, cross-dimensional mixed media photo, one photorealistic adult in a real autumn park at golden hour, surrounded by flat 2D cel-shaded original anime adults as cut-out figures, playful group photo mood, falling orange leaves, warm film grain ### {np}, celebrity, famous person, real person likeness, franchise character, superhero, mascot, logo, brand, text, watermark, child, teen, young-looking, underage, extra fingers, deformed hands, distorted face",
+  "models": "Juggernaut XL",
+  "sampler": "k_dpmpp_2m",
+  "cfg": "5",
+  "steps": "30",
+  "w": "832",
+  "h": "1152"
+ },
+ {
+  "name": "Heartlight Toon Blend 90s",
+  "source": "Owner idea 2026-12-12: our own cross-dimensional mix, live-action plus hand-drawn 1990s cartoon (the genre of 1980s/90s live-action/animation hybrids), with original characters only; replaces the failed Cross-Dimensional attempt.",
+  "info": "A semi-realistic, film-grain 1990s live-action scene with one real-looking adult sharing the frame with a hand-drawn, cel-shaded original cartoon character with bold ink outlines and flat colours, interacting (touching shoulders, sharing a drink, arguing). Original characters only; no famous cartoon characters, studios or logos. 3:4.",
+  "prompt": "{p}, live-action and animation hybrid film still, 1990s 35mm film grain, semi-realistic adult person in a real practical set, sharing the frame with a hand-drawn cel-animated original cartoon character with bold black ink outlines, flat bright colours and rubber-hose exaggerated proportions, the cartoon casts real shadows and interacts physically with the real person, warm tungsten lighting, playful comedy mood ### {np}, celebrity, famous cartoon character, rabbit in overalls, mouse with round ears, studio logo, brand, text, watermark, photorealistic cartoon, 3d render, cgi, anime, chibi, child, teen, young-looking, underage, extra fingers, deformed hands, distorted face",
+  "models": "Juggernaut XL",
+  "sampler": "k_dpmpp_2m",
+  "cfg": "6",
+  "steps": "30",
+  "w": "832",
+  "h": "1152"
+ }
+]

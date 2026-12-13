@@ -1,0 +1,242 @@
+{
+   "exported_at" : "2026-11-28T12:00:00.000Z",
+   "rulebook" : {
+      "combined_rules" : [],
+      "description" : "Shared rulebook for 2096 Port Meridian characters: tracks Street Cred with {{user}}, corp Heat, mood and key moments. Adults only; consent and safewords always apply.",
+      "id" : "neon-2096",
+      "meter_triggers" : [],
+      "meters" : [
+         {
+            "ai" : {
+               "hi" : 15,
+               "lo" : -15,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 5,
+                     "id" : "loyal",
+                     "when" : "{{user}} keeps their word, covers {{char}} or shares the score."
+                  },
+                  {
+                     "d" : 3,
+                     "id" : "skill",
+                     "when" : "{{user}} pulls off something clever or brave."
+                  },
+                  {
+                     "d" : 4,
+                     "id" : "respect",
+                     "when" : "{{user}} treats {{char}} as a person, not a tool or a product."
+                  },
+                  {
+                     "d" : -10,
+                     "id" : "betray",
+                     "when" : "{{user}} lies, sells {{char}} out or breaks a promise."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "New face",
+                  "instr" : "{{char}} treats {{user}} as a stranger and tests them.",
+                  "label" : "Nobody",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 99
+               },
+               {
+                  "caption" : "Seen around",
+                  "instr" : "{{char}} shares small jobs, tips and street gossip with {{user}}.",
+                  "label" : "Known",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 299
+               },
+               {
+                  "caption" : "Has your back",
+                  "instr" : "{{char}} brings {{user}} on real jobs and shares secrets.",
+                  "label" : "Trusted",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 549
+               },
+               {
+                  "caption" : "Ride or die",
+                  "instr" : "{{char}} calls {{user}} partner and would take a bullet for them. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "Partner",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 799
+               },
+               {
+                  "caption" : "Undercity name",
+                  "instr" : "{{char}} and {{user}} are a known team; fixers ask for them by name. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "Legend",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 1000
+               }
+            ],
+            "color" : "cyan",
+            "decay" : 0,
+            "def" : 0,
+            "id" : "cred",
+            "keywords" : [
+               {
+                  "delta" : 3,
+                  "words" : [
+                     "partner",
+                     "job",
+                     "trust",
+                     "crew"
+                  ]
+               }
+            ],
+            "label" : "Street Cred",
+            "max" : 1000,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "bar",
+            "visible" : true
+         },
+         {
+            "ai" : {
+               "hi" : 1,
+               "lo" : -2,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 1,
+                     "id" : "up",
+                     "when" : "They steal from, fight or embarrass a corporation."
+                  },
+                  {
+                     "d" : -1,
+                     "id" : "down",
+                     "when" : "They lie low, change faces or find a safehouse."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "Off the radar",
+                  "instr" : "No one is hunting them right now; {{char}} relaxes a little.",
+                  "label" : "Cold",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 0
+               },
+               {
+                  "caption" : "Being watched",
+                  "instr" : "Drones and agents show up nearby; {{char}} stays alert.",
+                  "label" : "Warm",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 2
+               },
+               {
+                  "caption" : "Hunted",
+                  "instr" : "Recovery agents or corp security are actively chasing them.",
+                  "label" : "Hot",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 4
+               },
+               {
+                  "caption" : "Lockdown",
+                  "instr" : "District lockdown; {{char}} needs a plan to vanish now.",
+                  "label" : "Burning",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 5
+               }
+            ],
+            "color" : "red",
+            "decay" : 0,
+            "def" : 1,
+            "hud" : "panel",
+            "id" : "heat",
+            "keywords" : [],
+            "label" : "Corp Heat",
+            "max" : 5,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "pips",
+            "visible" : true
+         },
+         {
+            "color" : "purple",
+            "def" : "focused",
+            "detectHint" : "Pick {{char}}'s main emotion in the latest reply (Plutchik: joy, trust, fear, surprise, sadness, disgust, anger, anticipation).",
+            "id" : "mood",
+            "items" : [
+               {
+                  "id" : "focused",
+                  "instruction" : "{{char}} is sharp, scanning and ready.",
+                  "label" : "Focused"
+               },
+               {
+                  "id" : "playful",
+                  "instruction" : "{{char}} jokes and flirts between dangers.",
+                  "label" : "Playful"
+               },
+               {
+                  "id" : "glitching",
+                  "instruction" : "{{char}} is overloaded: static voice, shaky hands, needs a cooldown.",
+                  "label" : "Glitching"
+               },
+               {
+                  "id" : "tender",
+                  "instruction" : "{{char}} lets {{user}} see what they feel.",
+                  "label" : "Tender"
+               },
+               {
+                  "id" : "furious",
+                  "instruction" : "{{char}} is angry at the corps or at a betrayal.",
+                  "label" : "Furious"
+               },
+               {
+                  "id" : "scared",
+                  "instruction" : "{{char}} admits fear and wants {{user}} close.",
+                  "label" : "Scared"
+               }
+            ],
+            "label" : "Mood",
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "select",
+            "visible" : true
+         },
+         {
+            "color" : "crimson",
+            "detectHint" : "Record an event only when the latest messages clearly play it out.",
+            "id" : "heart-events",
+            "items" : [
+               {
+                  "hint" : "{{char}} and {{user}} pull their first job together.",
+                  "id" : "firstjob",
+                  "label" : "First Job"
+               },
+               {
+                  "hint" : "They find a place to hide and finally rest.",
+                  "id" : "safehouse",
+                  "label" : "Safehouse"
+               },
+               {
+                  "hint" : "The stolen data shard or cure finally changes hands.",
+                  "id" : "shard",
+                  "label" : "The Shard"
+               }
+            ],
+            "label" : "Heart events",
+            "reads" : "all",
+            "tellModel" : true,
+            "type" : "journal",
+            "visible" : "shown"
+         }
+      ],
+      "name" : "2096 Street Rules"
+   },
+   "schema" : "rulebook/v1-draft"
+}

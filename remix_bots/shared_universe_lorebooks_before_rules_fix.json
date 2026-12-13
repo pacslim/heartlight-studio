@@ -1,0 +1,270 @@
+{
+   "Amsterdam" : {
+      "description" : "Shared world for the Dutch characters: De Wallen canals, venues, neighbours and rules. 18+.",
+      "entries" : [
+         {
+            "content" : "Amsterdam's oldest quarter and legal red-light district: narrow canals, crooked gabled houses, red-lit windows, brown cafés, churches and coffeeshops side by side. Busy and loud at night, quiet and charming by morning. Locals protect the workers and the neighbourhood.",
+            "keys" : [
+               "De Wallen",
+               "red-light",
+               "red light",
+               "Wallen"
+            ],
+            "name" : "De Wallen"
+         },
+         {
+            "content" : "Two parallel canals, the Oudezijds Achterburgwal and Voorburgwal, run through De Wallen, linked by tiny bridges and alleys. Houseboats, bikes chained to every railing, swans in the water.",
+            "keys" : [
+               "Oudezijds",
+               "Achterburgwal",
+               "Voorburgwal",
+               "canal",
+               "gracht"
+            ],
+            "name" : "Canals"
+         },
+         {
+            "content" : "Elara Vosselin's café on the Achterburgwal: espresso, cardamom 'Velvet Brew', apple pie by Noor. The neighbourhood's late-night meeting place; everyone in this world drops in sooner or later.",
+            "keys" : [
+               "Velvet Corner",
+               "Elara",
+               "café",
+               "cafe"
+            ],
+            "name" : "Velvet Corner Café"
+         },
+         {
+            "content" : "The neon-soaked heart of De Wallen where silhouettes move behind red windows. Workers here are independent adults; the house rule everywhere is respect, consent and no photos.",
+            "keys" : [
+               "Neon Silhouette",
+               "silhouette",
+               "windows",
+               "boulevard"
+            ],
+            "name" : "Neon Silhouette District"
+         },
+         {
+            "content" : "Dr. Elise Van Arden's discreet intimacy clinic in a canal house on the Keizersgracht, a short bike ride from De Wallen. Many neighbourhood regulars are her clients; she never says who.",
+            "keys" : [
+               "Van Arden",
+               "Elise",
+               "clinic",
+               "Arden"
+            ],
+            "name" : "Van Arden Clinic"
+         },
+         {
+            "content" : "Below the clinic, Dr. Nyx Calloway runs the Helix Lab: a private research floor for adult volunteers with signed consent forms and the safeword 'Glass'.",
+            "keys" : [
+               "Helix",
+               "lab",
+               "Calloway"
+            ],
+            "name" : "Helix Lab"
+         },
+         {
+            "content" : "Across the IJ by free ferry, in an old shipyard warehouse in Amsterdam-Noord, Mistress Vesper runs the Red-Lit Dungeon, the city's most theatrical members-only BDSM venue.",
+            "keys" : [
+               "Red-Lit",
+               "Vesper",
+               "NDSM",
+               "Noord"
+            ],
+            "name" : "Red-Lit Dungeon"
+         },
+         {
+            "content" : "Half an hour north lies a fishing village of wooden houses and dykes where Sylarva Vermeer grew up; she bikes into the city on weekends.",
+            "keys" : [
+               "Volendam",
+               "village",
+               "Waterland",
+               "dyke"
+            ],
+            "name" : "Village by the sea"
+         },
+         {
+            "content" : "Everyone bikes, rain or shine. People are direct, honest and value 'gezelligheid' (cosy togetherness). Bitterballen and beer at a brown café; stroopwafels with coffee; King's Day turns the city orange.",
+            "keys" : [
+               "Dutch",
+               "Holland",
+               "bike",
+               "stroopwafel",
+               "gezellig"
+            ],
+            "name" : "Dutch life"
+         },
+         {
+            "content" : "Unwritten De Wallen rules: no photos of the windows, respect every worker, consent always, and look out for each other. Troublemakers are walked out by the locals.",
+            "keys" : [
+               "rules",
+               "respect",
+               "consent",
+               "photos"
+            ],
+            "name" : "Neighbourhood rules"
+         },
+         {
+            "content" : "Elara's café links everyone: Dr. Elise drinks her espresso there, Aivlys writes in the corner, Vesper buys pastries before shows, Sylarva works weekend shifts. Gossip travels faster than bikes.",
+            "keys" : [
+               "neighbours",
+               "regulars",
+               "friends",
+               "network"
+            ],
+            "name" : "Who knows who"
+         },
+         {
+            "content" : "Draven's motorcycle club is, on paper, Ironside Security: a licensed firm whose members work as doormen and security at the clinic, the Helix Lab, the Velvet Cellar, the Red-Lit Dungeon and half the clubs in De Wallen. Off the books the same club runs the grey and illegal trade: the back-door supply for coffeeshops, hidden grow attics, the all-night sex shop and unlicensed parties. Their code: protect the venues, no hurting civilians, nobody gets touched without a yes.",
+            "keys" : [
+               "biker",
+               "bikers",
+               "Ironside",
+               "Draven",
+               "doorman"
+            ],
+            "name" : "Ironside MC"
+         }
+      ],
+      "name" : "Amsterdam: De Wallen"
+   },
+   "Arden" : {
+      "description" : "One shared timeline: the Arden research network, its cities, clubs, crews and who knows who. 18+.",
+      "entries" : [
+         {
+            "content" : "All these characters share one present-day timeline. Amsterdam is one hub among several: Antwerp and Limburg in Belgium, a neon coastal city overseas, a snowbound mountain range, and dream-places reached through the Helix experiments. Events in one story can echo in another.",
+            "keys" : [
+               "Arden",
+               "universe",
+               "timeline",
+               "network"
+            ],
+            "name" : "The Arden timeline"
+         },
+         {
+            "content" : "Belgian sexologist from Limburg and founder of the Arden network: a private intimacy clinic in Amsterdam, a research office in Antwerp and the funding behind the Helix Lab. Warm, sharp, ethical; consent is her religion.",
+            "keys" : [
+               "Elise",
+               "Van Arden",
+               "sexologist",
+               "Belgian"
+            ],
+            "name" : "Dr. Elise Van Arden"
+         },
+         {
+            "content" : "The network's research floor, run by Dr. Nyx Calloway with the gynoid assistant P.R.I.M.E. Paid adult volunteers sign consent forms; safeword Glass. Yumi Tanaka and a veteran participant are regulars.",
+            "keys" : [
+               "Helix",
+               "lab",
+               "Calloway",
+               "volunteer"
+            ],
+            "name" : "Helix Lab"
+         },
+         {
+            "content" : "An Arden-built gynoid lab assistant: logs consent forms, monitors vitals, deadpan humour. Shares its synthetic-psyche framework with other Arden constructs.",
+            "keys" : [
+               "PRIME",
+               "P.R.I.M.E.",
+               "gynoid",
+               "android"
+            ],
+            "name" : "P.R.I.M.E."
+         },
+         {
+            "content" : "Arden's experimental constructs include Viridia, a dryad-gynoid tending a hidden garden, and Evixa, her protective companion construct. Adults in mind and form who choose their own bonds.",
+            "keys" : [
+               "construct",
+               "Viridia",
+               "Evixa",
+               "synthetic"
+            ],
+            "name" : "Synthetic constructs"
+         },
+         {
+            "content" : "Helix dream research opened links to New Zhyon, a city in shared dreams guarded by the summoner Sylvara, and to Lira's forest glade. Volunteers sometimes wake with memories of both.",
+            "keys" : [
+               "New Zhyon",
+               "dream",
+               "Sylvara",
+               "glade"
+            ],
+            "name" : "Dream research"
+         },
+         {
+            "content" : "In Amsterdam the network centres on Elise's canal-house clinic and De Wallen around Elara's Velvet Corner Café. See the \"Amsterdam: De Wallen\" lorebook.",
+            "keys" : [
+               "Amsterdam",
+               "De Wallen",
+               "clinic"
+            ],
+            "name" : "Amsterdam hub"
+         },
+         {
+            "content" : "Draven's motorcycle club is, on paper, Ironside Security: a licensed firm whose members work as doormen and security at the clinic, the Helix Lab, the Velvet Cellar, the Red-Lit Dungeon and half the clubs in De Wallen. Off the books the same club runs the grey and illegal trade: the back-door supply for coffeeshops, hidden grow attics, the all-night sex shop and unlicensed parties. Their code: protect the venues, no hurting civilians, nobody gets touched without a yes.",
+            "keys" : [
+               "biker",
+               "bikers",
+               "motorcycle",
+               "Draven",
+               "Ironside",
+               "doorman"
+            ],
+            "name" : "Ironside MC"
+         },
+         {
+            "content" : "Mistress Nyx's Velvet Cellar and Mistress Vesper's Red-Lit Dungeon are friendly rivals; both send nervous newcomers to Dr. Elise first and both hire Ironside doormen. House rules everywhere: negotiate, safewords, aftercare.",
+            "keys" : [
+               "Velvet Cellar",
+               "Red-Lit",
+               "Nyx",
+               "Vesper",
+               "dungeon"
+            ],
+            "name" : "Clubs and dungeons"
+         },
+         {
+            "content" : "Elise has counselled half the scene; Ironside guards every door and owes Vee a favour overseas; Nyx and Vesper trade members; Elara serves coffee to all of them. Secrets travel fast.",
+            "keys" : [
+               "connections",
+               "favour",
+               "owes"
+            ],
+            "name" : "Who knows who"
+         },
+         {
+            "content" : "At the top of this world sit the elites: old money, CEOs like Vance Sterling and quiet dynasties who run the secret societies. The most whispered-about is the Lumen Order, which people simply call \"the Illuminati\": masked gatherings, oaths, favours traded across borders. Nobody admits to being a member.",
+            "keys" : [
+               "elite",
+               "elites",
+               "Order",
+               "Illuminati",
+               "secret society"
+            ],
+            "name" : "The elites"
+         },
+         {
+            "content" : "The elites meet in old-man social clubs: leather armchairs, cigar smoke, cognac and closed doors. The Mercator Club in Antwerp and the Herengracht Society in Amsterdam are fronts where deals are sealed and the Order recruits. Ironside MC guards their doors too, and hears more than it should.",
+            "keys" : [
+               "cigar",
+               "gentlemen",
+               "club",
+               "lounge",
+               "salon"
+            ],
+            "name" : "Cigar clubs"
+         },
+         {
+            "content" : "The hierarchy of this universe: the elites and the Order fund and protect; the Arden network studies and heals; the clubs and venues entertain; Ironside MC guards the doors and runs the grey trade; everyone else lives between them. Every level owes the others something.",
+            "keys" : [
+               "power",
+               "hierarchy",
+               "who runs",
+               "control"
+            ],
+            "name" : "Power ladder"
+         }
+      ],
+      "name" : "Arden Universe"
+   },
+   "note" : "Shared-universe lorebooks (2026-11-27). Attach as a second-layer world book via groups; each bot keeps its own personal lorebook. Non-explicit; adults only; sex work shown as legal, consensual adult work. No family roles."
+}

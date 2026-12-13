@@ -1,0 +1,24 @@
+[
+ {
+  "name": "elisa_v3_real",
+  "style": "baea4b2b-431b-425c-9729-766b5e41b696",
+  "seed": 20261281,
+  "models": [
+   "Juggernaut XL"
+  ],
+  "subject": "solo portrait of one woman, Elisa, glamorous mature woman in her late forties, long wavy dark blonde hair, striking green eyes, sun-tanned skin, athletic curvy dancer's body, emerald sequined competition dress with a high slit, backstage by a mirror ringed with bulbs, confident sultry smile, hands on hips, adult, photorealistic, 85mm photo, natural skin texture, fine wrinkles at the eyes",
+  "negative": "two women, duplicate, twins, young, teen, child, extra fingers, deformed hands, brown hair, black hair, cartoon, anime, drawing",
+  "template": "{p} ### {np}"
+ },
+ {
+  "name": "elisa_v3_anime",
+  "style": "baea4b2b-431b-425c-9729-766b5e41b696",
+  "seed": 20261282,
+  "models": [
+   "AlbedoBase XL (SDXL)"
+  ],
+  "subject": "solo portrait of one woman, Elisa, glamorous mature woman in her late forties, long wavy dark blonde hair, striking green eyes, sun-tanned skin, athletic curvy dancer's body, emerald sequined competition dress with a high slit, backstage by a mirror ringed with bulbs, confident sultry smile, hands on hips, adult, anime style, cel shading, clean lineart, vibrant stage lights",
+  "negative": "two women, duplicate, twins, young, teen, child, extra fingers, deformed hands, brown hair, black hair, photo, realistic, 3d",
+  "template": "{p} ### {np}"
+ }
+]

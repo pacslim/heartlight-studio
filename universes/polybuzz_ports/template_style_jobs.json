@@ -1,0 +1,37 @@
+[
+ {
+  "name": "vance_videocall",
+  "style": "local:horde_styles_polybuzz.json#Heartlight x PolyBuzz Midnight Video Call",
+  "seed": 20261230,
+  "subject": "Vance Sterling, handsome man around forty with dark wavy hair swept back and grey at the temples, light stubble, white shirt with the collar open and a loosened purple silk tie, lying back on dark pillows in a penthouse bedroom, tired fond half smile",
+  "negative": "tattoo"
+ },
+ {
+  "name": "caelan_bar",
+  "style": "local:horde_styles_polybuzz.json#Heartlight x PolyBuzz Bar Confidant",
+  "seed": 20261231,
+  "subject": "Caelan, rugged man in his thirties with brown hair swept back and short stubble, grey-blue eyes, worn brown leather biker jacket over a white t-shirt, silver skull ring, roadside biker bar on Route 66",
+  "negative": "suit, necktie, woman"
+ },
+ {
+  "name": "draven_morning",
+  "style": "local:horde_styles_polybuzz.json#Heartlight x PolyBuzz Morning Light",
+  "seed": 20261232,
+  "subject": "Draven, big rugged man in his late thirties with long wavy grey-blond hair and a full grey-blond beard, tattooed forearms, black t-shirt, sitting on the edge of the bed holding two coffee mugs, shy grin",
+  "negative": "shirtless, woman, two men"
+ },
+ {
+  "name": "cassian_rearview",
+  "style": "local:horde_styles_polybuzz.json#Heartlight x PolyBuzz Rearview Mirror",
+  "seed": 20261233,
+  "subject": "Cassian, man looking 35 with slicked-back black hair, dark eyes and short dark stubble, black suit, silver rings on the steering wheel, red neon of a nightclub fading behind",
+  "negative": "fangs, blood, woman"
+ },
+ {
+  "name": "seren_crossdim",
+  "style": "local:horde_styles_polybuzz.json#Heartlight x PolyBuzz Cross-Dimensional",
+  "seed": 20261234,
+  "subject": "the photorealistic adult is Seren, a woman of twenty-six with long sea-glass teal braids, cream linen blouse and teal dress, laughing, holding a basket of herbs",
+  "negative": ""
+ }
+]

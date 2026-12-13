@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Gratis tools voor character creators — Stone Inn maak-stack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #edf1ef;
+        --surface: #ffffff;
+        --surface-2: #e2eae6;
+        --ink: #15211d;
+        --muted: #4c5e58;
+        --line: #c6d4cf;
+        --ember: #b0490f;
+        --ember-soft: #f7e3d3;
+        --teal: #0d6a5c;
+        --teal-soft: #d7ebe5;
+        --gold: #8a6410;
+        --gold-soft: #f3e8c8;
+        --danger: #a02c1d;
+        --danger-soft: #f6dcd6;
+        --mono: "IBM Plex Mono", ui-monospace, monospace;
+        --sans: "IBM Plex Sans", system-ui, sans-serif;
+        --serif: "Spectral", Georgia, serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1210;
+          --surface: #141d1a;
+          --surface-2: #1c2823;
+          --ink: #e9f0ec;
+          --muted: #9db3aa;
+          --line: #2b3a34;
+          --ember: #f0974a;
+          --ember-soft: #3a2413;
+          --teal: #45c9b2;
+          --teal-soft: #123730;
+          --gold: #e3bc55;
+          --gold-soft: #38300f;
+          --danger: #f08a76;
+          --danger-soft: #3d1a12;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 16.5px;
+        line-height: 1.55;
+        overflow-wrap: break-word;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      a { color: var(--teal); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- lead ---------- */
+      .lead { padding: 52px 0 8px; }
+      .lead h1 {
+        font-family: var(--serif);
+        font-weight: 700;
+        font-size: clamp(2rem, 5.4vw, 3.4rem);
+        line-height: 1.08;
+        margin: 0 0 16px;
+        max-width: 19em;
+      }
+      .lead h1 em { font-style: italic; color: var(--ember); }
+      .lead p.lede { font-size: 1.13rem; color: var(--muted); max-width: 44em; margin: 0 0 26px; }
+      .lead p.lede strong { color: var(--ink); }
+      .stat-strip {
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 8px 0 14px;
+      }
+      .stat {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 16px 13px;
+      }
+      .stat .num { font-family: var(--mono); font-weight: 600; font-size: 1.55rem; line-height: 1.1; color: var(--ember); }
+      .stat .lbl { font-size: .86rem; color: var(--muted); margin-top: 5px; line-height: 1.4; }
+      .legend {
+        display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline;
+        font-size: .85rem; color: var(--muted); padding: 10px 0 4px;
+      }
+      .tag {
+        display: inline-block; font-family: var(--mono); font-size: .68rem; font-weight: 600;
+        letter-spacing: .04em; padding: 2px 7px; border-radius: 20px; vertical-align: 2px; white-space: nowrap;
+      }
+      .tag.v { background: var(--teal-soft); color: var(--teal); }
+      .tag.s { background: var(--gold-soft); color: var(--gold); }
+      .tag.i { background: var(--ember-soft); color: var(--ember); }
+      .tag.g { background: var(--danger-soft); color: var(--danger); }
+
+      /* ---------- nav ---------- */
+      nav.toc {
+        display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 6px;
+      }
+      nav.toc a {
+        text-decoration: none; color: var(--ink); background: var(--surface);
+        border: 1px solid var(--line); border-radius: 999px; padding: 9px 15px; font-size: .9rem; font-weight: 500;
+        min-height: 2.25rem; display: inline-flex; align-items: center;
+      }
+      nav.toc a:hover { border-color: var(--teal); color: var(--teal); }
+
+      /* ---------- sections ---------- */
+      section { padding: 40px 0 6px; }
+      .sec-head { border-top: 2px solid var(--ink); padding-top: 16px; margin-bottom: 20px; }
+      .sec-head .no { font-family: var(--mono); font-size: .85rem; color: var(--ember); font-weight: 600; }
+      .sec-head h2 { font-family: var(--serif); font-size: clamp(1.5rem, 3.4vw, 2.05rem); font-weight: 700; margin: 4px 0 8px; line-height: 1.15; }
+      .sec-head p { color: var(--muted); max-width: 46em; margin: 0; }
+      h3 { font-family: var(--serif); font-size: 1.22rem; margin: 30px 0 10px; }
+      p { max-width: 48em; }
+      .muted { color: var(--muted); }
+      .small { font-size: .88rem; }
+
+      .grid { display: grid; gap: 14px; }
+      .grid.c2 { grid-template-columns: repeat(2, 1fr); }
+      .grid.c3 { grid-template-columns: repeat(3, 1fr); }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 18px 14px;
+      }
+      .card h4 { margin: 0 0 6px; font-size: 1.02rem; font-weight: 700; }
+      .card h4 .price { float: right; font-family: var(--mono); color: var(--teal); font-size: .95rem; }
+      .card p { margin: 0 0 8px; font-size: .94rem; color: var(--muted); max-width: none; }
+      .card p strong { color: var(--ink); }
+      .card ul { margin: 6px 0 4px; padding-left: 18px; font-size: .94rem; color: var(--muted); }
+      .card ul li { margin-bottom: 4px; }
+      .card ul li strong { color: var(--ink); }
+
+      .callout {
+        border-radius: 12px; padding: 16px 18px; margin: 16px 0; font-size: .96rem;
+      }
+      .callout p { margin: 0 0 6px; max-width: none; }
+      .callout p:last-child { margin-bottom: 0; }
+      .callout.warn { background: var(--danger-soft); border: 1px solid var(--danger); }
+      .callout.tip { background: var(--teal-soft); border: 1px solid var(--teal); }
+      .callout.gold { background: var(--gold-soft); border: 1px solid var(--gold); }
+      .callout .ttl { font-weight: 700; display: block; margin-bottom: 4px; }
+
+      /* ---------- interactive panels ---------- */
+      .tool-panel {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px;
+        margin: 18px 0;
+      }
+      .tool-panel h3 { margin-top: 0; }
+      .controls { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 26px; margin: 14px 0; }
+      .ctl label { display: flex; justify-content: space-between; font-size: .92rem; font-weight: 600; margin-bottom: 6px; }
+      .ctl label output { font-family: var(--mono); color: var(--ember); }
+      .ctl input[type="range"] { width: 100%; accent-color: var(--ember); min-height: 2.25rem; }
+      .ctl select, .ctl input[type="number"] {
+        width: 100%; font: inherit; padding: 8px 10px; border-radius: 8px;
+        border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+      }
+      .result {
+        background: var(--surface-2); border-radius: 10px; padding: 14px 16px; font-size: .97rem;
+      }
+      .result .big { font-family: var(--mono); font-size: 1.7rem; font-weight: 600; color: var(--ember); line-height: 1.15; }
+      .result p { margin: 6px 0 0; max-width: none; }
+      .seg { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+      .seg button {
+        font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer;
+        padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line);
+        background: var(--bg); color: var(--ink); min-height: 2.5rem;
+      }
+      .seg button[aria-pressed="true"] { background: var(--ember); border-color: var(--ember); color: #fff; }
+      @media (prefers-color-scheme: dark) { .seg button[aria-pressed="true"] { color: #17100a; } }
+
+      .fee-rows { display: grid; gap: 8px; margin-top: 12px; }
+      .fee-row {
+        display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; align-items: baseline;
+        background: var(--surface-2); border-radius: 10px; padding: 12px 16px;
+      }
+      .fee-row.best { outline: 2px solid var(--teal); }
+      .fee-row .plat { font-weight: 700; }
+      .fee-row .fee { font-size: .85rem; color: var(--muted); }
+      .fee-row .net { font-family: var(--mono); font-weight: 600; font-size: 1.15rem; text-align: right; }
+      .fee-row .net small { display: block; font-size: .72rem; color: var(--muted); font-weight: 400; }
+      .price-in { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+      .price-in label { font-weight: 600; }
+      .price-in .doll { font-family: var(--mono); font-size: 1.2rem; color: var(--muted); }
+      .price-in input { width: 120px; font: inherit; font-family: var(--mono); font-size: 1.15rem; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+
+      /* ---------- tables that stack ---------- */
+      .rows { display: grid; gap: 10px; margin: 14px 0; }
+      .row-item {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+        display: grid; grid-template-columns: 220px 1fr; gap: 4px 20px;
+      }
+      .row-item .k { font-weight: 700; }
+      .row-item .k .sub { display: block; font-weight: 400; font-size: .83rem; color: var(--muted); margin-top: 2px; }
+      .row-item .v { color: var(--muted); font-size: .95rem; }
+      .row-item .v strong { color: var(--ink); }
+
+      /* ---------- checklist ---------- */
+      ul.check { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 10px; }
+      ul.check li {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+        padding: 13px 16px 13px 46px; position: relative; font-size: .97rem;
+      }
+      ul.check li::before {
+        content: "✓"; position: absolute; left: 14px; top: 11px;
+        width: 22px; height: 22px; border-radius: 50%; background: var(--teal); color: #fff;
+        font-size: .8rem; font-weight: 700; display: flex; align-items: center; justify-content: center;
+      }
+      ul.check li strong { display: block; }
+      ul.check li span { color: var(--muted); font-size: .92rem; }
+
+      /* ---------- workflow ---------- */
+      ol.steps { list-style: none; margin: 16px 0; padding: 0; counter-reset: step; display: grid; gap: 0; }
+      ol.steps li {
+        counter-increment: step; position: relative; padding: 0 0 22px 58px;
+      }
+      ol.steps li::before {
+        content: counter(step); position: absolute; left: 0; top: 0;
+        width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--ember);
+        color: var(--ember); font-family: var(--mono); font-weight: 600;
+        display: flex; align-items: center; justify-content: center; background: var(--surface);
+      }
+      ol.steps li::after {
+        content: ""; position: absolute; left: 19px; top: 44px; bottom: 2px; width: 2px; background: var(--line);
+      }
+      ol.steps li:last-child::after { display: none; }
+      ol.steps li strong { font-family: var(--serif); font-size: 1.08rem; display: block; margin-bottom: 3px; }
+      ol.steps li p { margin: 0; color: var(--muted); font-size: .95rem; }
+      ol.steps li p b { color: var(--ink); font-weight: 600; }
+      .spend { font-family: var(--mono); font-size: .78rem; font-weight: 600; padding: 2px 8px; border-radius: 20px; background: var(--ember-soft); color: var(--ember); white-space: nowrap; }
+      .spend.free { background: var(--teal-soft); color: var(--teal); }
+
+      footer { border-top: 2px solid var(--ink); margin-top: 46px; padding: 22px 0 40px; }
+      footer h2 { font-family: var(--serif); font-size: 1.3rem; margin: 0 0 10px; }
+      footer ul { columns: 2; column-gap: 34px; padding-left: 18px; font-size: .88rem; color: var(--muted); }
+      footer ul li { margin-bottom: 6px; break-inside: avoid; }
+      footer p { font-size: .88rem; color: var(--muted); }
+
+      @media (max-width: 860px) {
+        .spend { white-space: normal; }
+        .stat-strip { grid-template-columns: repeat(2, 1fr); }
+        .grid.c3, .grid.c2 { grid-template-columns: 1fr; }
+        .controls { grid-template-columns: 1fr; }
+        .row-item { grid-template-columns: 1fr; }
+        footer ul { columns: 1; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+
+      <!-- ================= LEAD ================= -->
+      <header class="lead">
+        <h1>Maak Stone Inn voor <em>$0 per maand</em> — zonder kwaliteit in te leveren</h1>
+        <p class="lede">
+          Je hebt al het duurste ingrediënt in huis: een grote voorraad <strong>AI Horde-kudos</strong>.
+          De rest van de maak-stack — beeld, tekst, testen, afwerking en verkoop — kan volledig gratis,
+          als je de kudos spendeert aan een paar generaties die ertoe doen in plaats van aan bulk.
+          <strong>Kwaliteit boven kwantiteit: kosten minder, verdienen meer.</strong>
+          Alle cijfers komen uit het onderzoek van 10 december 2026; wat snel verandert, is als momentopname gemarkeerd.
+        </p>
+        <div class="stat-strip">
+          <div class="stat"><div class="num">$0</div><div class="lbl">vaste maandkosten voor de volledige stack hieronder</div></div>
+          <div class="stat"><div class="num">∞</div><div class="lbl">kudos vervallen nooit — je saldo ís je wachtrij-prioriteit</div></div>
+          <div class="stat"><div class="num">12–20</div><div class="lbl">generaties volstaan voor één character van hoge kwaliteit</div></div>
+          <div class="stat"><div class="num">50/dag</div><div class="lbl">gratis OpenRouter-requests om cards mee te testen</div></div>
+        </div>
+        <div class="legend">
+          <span>Zo lees je de labels:</span>
+          <span><span class="tag v">Geverifieerd</span> officiële docs, gelezen 10 dec 2026</span>
+          <span><span class="tag s">Secundair</span> reviews/indexen, okt–dec 2026 — check live vóór je uitgeeft</span>
+          <span><span class="tag i">Afleiding</span> conclusie uit de geciteerde feiten</span>
+          <span><span class="tag g">Open vraag</span> niet verifieerbaar in dit onderzoek</span>
+        </div>
+        <nav class="toc" aria-label="Inhoud">
+          <a href="#stack">De $0-stack</a>
+          <a href="#kudos">Kudos slim besteden</a>
+          <a href="#beeld">Beeld &amp; consistentie</a>
+          <a href="#tekst">Tekst &amp; schrijven</a>
+          <a href="#testen">Testen in SillyTavern</a>
+          <a href="#stem">Stem, video &amp; design</a>
+          <a href="#verkopen">Verkopen tegen ~0%</a>
+          <a href="#workflow">Workflow: één character</a>
+          <a href="#open">Open vragen</a>
+        </nav>
+      </header>
+
+      <!-- ================= 1. STACK ================= -->
+      <section id="stack">
+        <div class="sec-head">
+          <span class="no">01</span>
+          <h2>De $0-stack in één oogopslag</h2>
+          <p>Zes gratis gereedschappen dekken de hele keten van concept tot verkoop. Het enige dat je niet kunt vermijden is betaalverwerking bij een verkoop (≈2,9% + $0,30 per kaartbetaling) — en stroom, als je lokaal rendert.</p>
+        </div>
+        <div class="grid c3">
+          <div class="card">
+            <h4>Beeld — AI Horde + ArtBot <span class="price">$0</span></h4>
+            <p>Hero-portretten zonder eigen hardware, via <strong>163 modellen</strong> (ArtBot-momentopname, ±9 dec 2026). ArtBot is gratis, zonder account, met txt2img, img2img, inpainting, ControlNet, tot 5 LoRA's, face-fix (GFPGAN/CodeFormer) en RealESRGAN-upscale ingebouwd. <span class="tag s">Secundair</span></p>
+          </div>
+          <div class="card">
+            <h4>Lokaal beeld — ComfyUI / Forge <span class="price">$0</span></h4>
+            <p>De enige route die wachtrijen volledig wegneemt: node-workflows met LoRA, ControlNet, IP-Adapter en PuLID in één graph. Vereist wel een echte GPU — zie de VRAM-adviseur bij <a href="#beeld">Beeld</a>.</p>
+          </div>
+          <div class="card">
+            <h4>Tekst — KoboldCpp / Ollama / LM Studio <span class="price">$0</span></h4>
+            <p>Lokale modellen voor greetings, personality, lorebooks en rulebooks — offline, zonder API-kosten. Of Horde-tekst (Scribes) als je geen GPU hebt. KoboldAI Lite is de gratis editor zonder installatie.</p>
+          </div>
+          <div class="card">
+            <h4>Testen — SillyTavern <span class="price">$0</span></h4>
+            <p>Gratis en open source (AGPL-3.0), draait lokaal — precies wat je al hebt. Volledige V2/V3-cards, World Info, group chats en de grootste extensie-ecosysteem. Je levert zelf de backend aan; de software kost niets.</p>
+          </div>
+          <div class="card">
+            <h4>Afwerking — Upscayl + GIMP <span class="price">$0</span></h4>
+            <p>Upscayl schaalt de winnende generatie 2–4× op met Real-ESRGAN, offline en in batch. GIMP doet retouche, crop en kleur. Betaalde upscalers voegen volgens een geteste vergelijking maar ~10–15% kwaliteit toe. <span class="tag s">Secundair</span></p>
+          </div>
+          <div class="card">
+            <h4>Verkopen — itch.io / Ko-fi <span class="price">0–5%</span></h4>
+            <p>itch.io laat je het platformdeel zelf kiezen — tot <strong>0%</strong>. Ko-fi rekent 0% op tips en 5% op shop/memberships. Patreon (10%) alleen als je terugkerende members wilt. Reken het zelf na in de <a href="#verkopen">fee-calculator</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 2. KUDOS ================= -->
+      <section id="kudos">
+        <div class="sec-head">
+          <span class="no">02</span>
+          <h2>Kudos: je echte valuta — en je wachtrij-pas</h2>
+          <p>Het bijzondere aan kudos: je saldo bepaalt niet alleen wat je kunt genereren, maar ook hoe snel. Wie zijn saldo leegspendeert aan bulk, verliest daarna ook nog zijn prioriteit.</p>
+        </div>
+        <div class="grid c2">
+          <div class="card">
+            <h4>Hoe kudos werken <span class="tag v">Geverifieerd</span></h4>
+            <ul>
+              <li><strong>Kudos vervallen nooit.</strong> Een job wordt geprijsd naar moeilijkheid (een getraind netwerk schat de generatietijd); de worker die hem afrondt, krijgt hetzelfde aantal.</li>
+              <li><strong>Saldo = startpositie in de wachtrij.</strong> Geregistreerde users starten met minstens 25 kudos, anonieme met 0. Zelfde saldo op hetzelfde moment ≈ dezelfde wachttijd.</li>
+              <li><strong>Kopen of verkopen van kudos is tegen de Terms of Service</strong> — accounts kunnen op nul worden gezet. Weggeven voor niet-geldelijke redenen mag wel; donaties leveren bedank-kudos op, maar kopen géén wachtrijpositie.</li>
+              <li>Requests kunnen <strong>time-outen</strong> als geen worker ze op tijd oppakt — probeer dan opnieuw, met een ander model of lichtere instellingen.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Meer kudos verdienen <span class="tag v">Geverifieerd</span></h4>
+            <ul>
+              <li>Laat een <strong>worker 's nachts of idle draaien</strong> op hardware die je al hebt: kudos per afgeronde job + een nominaal bedrag per 10 minuten online. Bij nieuwe workers wordt uptime-kudos eerst in escrow gehouden tot je automatisch "trusted" bent.</li>
+              <li>Worker-types: <strong>Dreamers</strong> (beeld), <strong>Scribes</strong> (tekst), <strong>Alchemisten</strong> (upscale/captioning). Tekst en Alchemist-werk draait ook op zwakke GPU's of CPU — geen krachtige kaart nodig.</li>
+              <li>Je eigen worker bedient <strong>je eigen requests eerst</strong>. <span class="tag s">Secundair</span></li>
+              <li><strong>Koop geen GPU om kudos te farmen</strong> — alleen rendabel op hardware die je al bezit. <span class="tag i">Afleiding</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>De zes bestedingsregels <span class="tag i">Afleiding uit geverifieerde mechaniek</span></h3>
+        <div class="rows">
+          <div class="row-item"><div class="k">1. Klein genereren<span class="sub">1024×1024 of 832×1216</span></div><div class="v">20–30 steps, n = 1–4. <strong>Upscale de winnaar gratis lokaal</strong> in plaats van groot te genereren — 3072×3072 op 500 steps is de duurste manier om hetzelfde beeld te krijgen.</div></div>
+          <div class="row-item"><div class="k">2. Alleen de hero telt<span class="sub">avatar + 2–3 varianten</span></div><div class="v">Spendeer aan het hero-portret en 2–3 extra poses/expressies. Al het andere — achtergronden, thumbnails, varianten — kan via img2img van de hero, lokaal, of helemaal niet.</div></div>
+          <div class="row-item"><div class="k">3. Kies op workers, niet op naam<span class="sub">check live vóór elke sessie</span></div><div class="v">Een model met meer workers geeft de scheduler meer opties. Een populair model met een lange queue kan trager zijn dan een rustig model met 2 workers — en een model met <strong>0 workers komt nooit terug</strong>.</div></div>
+          <div class="row-item"><div class="k">4. Herstel, niet opnieuw rollen<span class="sub">img2img / inpainting</span></div><div class="v">Een bijna-raak beeld fix je met img2img of inpainting op lage denoise. Dat kost een fractie van een verse generatie en behoudt wat al goed was.</div></div>
+          <div class="row-item"><div class="k">5. Sla de snelheidsopslag over<span class="sub">"fast workers only"</span></div><div class="v">Een secundaire bron meldt een "horde tax": 1 kudo per request + 1 per job, +20% voor fast-workers-only, +10% voor een worker-blacklist. <strong>Niet bevestigd op de officiële kudos-pagina</strong> — gebruik die opties alleen als een deadline het waard is. <span class="tag s">Secundair</span></div></div>
+          <div class="row-item"><div class="k">6. Houd een reserve aan<span class="sub">prioriteit = saldo</span></div><div class="v">Omdat je <strong>saldo</strong> je wachtrijpositie zet, daalt je prioriteit mee als je tot bijna nul spendeert. De waarde van een grote voorraad zit in voorrang op de paar generaties die tellen — niet in volume.</div></div>
+        </div>
+
+        <div class="tool-panel" id="kudos-planner">
+          <h3>Kudos-budgetplanner — één character</h3>
+          <p class="muted" style="margin-top:0">Stel je generaties samen en zie of je binnen het kwaliteitsbudget van <strong>12–20 generaties per character</strong> blijft (schatting uit het onderzoek). De exacte kudos-prijs per job varieert met model, resolutie en steps — dit telt generaties, geen kudos.</p>
+          <div class="controls">
+            <div class="ctl">
+              <label for="kp-hero">Hero-portret — generaties <output id="kp-hero-o">4</output></label>
+              <input type="range" id="kp-hero" min="1" max="16" step="1" value="4" />
+            </div>
+            <div class="ctl">
+              <label for="kp-cons">Consistentie-beelden (poses/expressies) <output id="kp-cons-o">2</output></label>
+              <input type="range" id="kp-cons" min="0" max="6" step="1" value="2" />
+            </div>
+            <div class="ctl">
+              <label for="kp-per">Generaties per consistentie-beeld <output id="kp-per-o">3</output></label>
+              <input type="range" id="kp-per" min="1" max="8" step="1" value="3" />
+            </div>
+            <div class="ctl">
+              <label for="kp-fix">img2img / inpaint-fixes <output id="kp-fix-o">4</output></label>
+              <input type="range" id="kp-fix" min="0" max="12" step="1" value="4" />
+            </div>
+            <div class="ctl">
+              <label for="kp-res">Resolutie van de generaties</label>
+              <select id="kp-res">
+                <option value="s" selected>1024×1024 / 832×1216 — aanbevolen</option>
+                <option value="m">2048px — duurder, zelden nodig vóór upscale</option>
+                <option value="l">3072px — kudos-vreter, overslaan</option>
+              </select>
+            </div>
+            <div class="ctl">
+              <label for="kp-steps">Steps</label>
+              <select id="kp-steps">
+                <option value="s" selected>20–30 steps — aanbevolen</option>
+                <option value="m">40–60 steps — alleen voor een hardnekkige hero</option>
+                <option value="l">100+ steps — vrijwel nooit de moeite waard</option>
+              </select>
+            </div>
+          </div>
+          <div class="result">
+            <div class="big"><span id="kp-total">14</span> generaties</div>
+            <p id="kp-verdict">Binnen het kwaliteitsbudget. Upscale de winnaars gratis met Upscayl — zo blijft dit je hele kudos-besteding voor dit character.</p>
+          </div>
+        </div>
+
+        <div class="callout warn">
+          <span class="ttl">Privacy — lees dit vóór je prompts verstuurt</span>
+          <p>Requests worden verwerkt op <strong>vrijwilligersmachines; operators kunnen in principe meekijken met prompts en beelden</strong>. Afgewerkte beelden staan in je eigen browser; downloadlinks op de server zijn tijdelijk — download je keepers direct. <span class="tag v">Geverifieerd</span></p>
+          <p>NSFW mag, maar alleen via workers die ervoor kiezen. Markeer NSFW correct: een SFW-worker kan anders een zwart gecensureerd beeld teruggeven. Alleen CSAM is netwerkbreed geblokkeerd. NSFW-wachtrijen zijn langer (minder geschikte workers) — genereer eerst het SFW-hero-portret. <span class="tag v">Geverifieerd</span> <span class="tag i">Afleiding</span></p>
+        </div>
+      </section>
+
+      <!-- ================= 3. BEELD ================= -->
+      <section id="beeld">
+        <div class="sec-head">
+          <span class="no">03</span>
+          <h2>Beeld: modellen kiezen op de dag zelf, consistentie zonder te betalen</h2>
+          <p>De grootste kwaliteitshefboom is niet méér generaties, maar: (1) een Horde-model dat die dag echt workers online heeft, (2) één vast hero-portret + een korte, vaste identiteitsprompt die je woordelijk hergebruikt, en (3) gratis upscalen achteraf.</p>
+        </div>
+
+        <h3>Horde-modellen voor portretten — momentopname ±9 dec 2026 <span class="tag s">Secundair, volatiel</span></h3>
+        <div class="rows">
+          <div class="row-item"><div class="k">WAI-NSFW-Illustrious SDXL<span class="sub">anime · 8 workers — drukste model die dag</span></div><div class="v">Voor anime/2.5D-personages. Meeste workers = meeste scheduler-opties, maar de queue kan ook het drukst zijn.</div></div>
+          <div class="row-item"><div class="k">Juggernaut XL<span class="sub">realistisch SDXL · 4 workers · 99 in queue</span></div><div class="v">De fotorealistische keuze voor een menselijk portret zoals Mara of Elias Thorn — maar let op: 4 workers met 99 jobs in de rij kan trager zijn dan een rustiger model.</div></div>
+          <div class="row-item"><div class="k">Nova Anime XL / Pony Diffusion XL v6<span class="sub">anime · 4 resp. 3 workers</span></div><div class="v">Alternatieven voor gestileerde characters; Pony v6 heeft een groot LoRA-ecosysteem.</div></div>
+          <div class="row-item"><div class="k">Flux.1-Schnell fp8<span class="sub">2 workers op de officiële modellenpagina</span></div><div class="v">Sterk in prompt-trouw en gezichten, maar dun bezet op de Horde. Andere fotorealistische SDXL-merges uit het onderzoek: CyberRealistic Pony, AlbedoBase XL, ICBINP.</div></div>
+        </div>
+        <p class="small muted">Check vóór elke sessie de live lijst op <a href="https://www.aihorde.net/details/models/">aihorde.net/details/models</a> of <a href="https://artbot.site/info/models">ArtBot's modellenpagina</a> — beschikbaarheid is nooit gegarandeerd, en de commerciële rechten hangen af van de licentie van het individuele checkpoint, niet van het feit dat de Horde gratis is.</p>
+
+        <div class="tool-panel" id="vram-panel">
+          <h3>VRAM-adviseur — loont lokaal genereren voor jou?</h3>
+          <p class="muted" style="margin-top:0">Kies de videokaart die je nu hebt. Conclusies uit secundaire bronnen die elkaar bevestigen (dec 2026); koop geen hardware voor één character.</p>
+          <div class="seg" role="group" aria-label="VRAM kiezen" id="vram-seg">
+            <button type="button" data-vram="none">Geen GPU / laptop</button>
+            <button type="button" data-vram="4">4 GB VRAM</button>
+            <button type="button" data-vram="8">6–8 GB VRAM</button>
+            <button type="button" data-vram="12" aria-pressed="true">12 GB VRAM</button>
+            <button type="button" data-vram="24">16–24 GB VRAM</button>
+          </div>
+          <div class="result"><p id="vram-out" style="margin:0"></p></div>
+        </div>
+
+        <h3>Consistentie: dezelfde persoon, elk beeld weer</h3>
+        <p class="muted" style="margin-top:0">Vuistregel uit de 2026-gidsen: <strong>referentie-adapter voor snelheid, LoRA voor schaal, ControlNet voor structuur</strong> — en combineer pas als elk afzonderlijk werkt. Let op: tools zijn gebonden aan hun modelfamilie; SDXL-tools laden niet op Flux en omgekeerd. <strong>Leg dus eerst je basismodel vast.</strong> <span class="tag s">Secundair</span></p>
+        <div class="grid c2">
+          <div class="card">
+            <h4>IP-Adapter <span class="price">snelst</span></h4>
+            <p>Eén goedgekeurd referentiebeeld → varianten, <strong>zonder training</strong>. Identiteit verzwakt bij grote veranderingen in pose, stijl of camera. Ideaal voor je eerste consistentie-set.</p>
+          </div>
+          <div class="card">
+            <h4>PuLID / InstantID <span class="price">gezichtsvast</span></h4>
+            <p>Gezichts-lock zonder training. PuLID-FLUX vraagt ~17 GB met FP8 + offload, gewicht ~0,7. Risico: een "opgeplakt" gezicht op gestileerde art — demp met lage sterkte of een LoRA ≤ 0,6 erbij.</p>
+          </div>
+          <div class="card">
+            <h4>Character LoRA <span class="price">gouden standaard</span></h4>
+            <p>Voor een character dat in veel scènes terugkomt: train op 10–30 gevarieerde beelden van hetzelfde gezicht (SDXL: 10–20 beelden; Flux: 1.500–3.000 steps, rank 16–32). <strong>Sla dit over voor een eenmalig character</strong> — dataset + traintijd wegen niet op tegen het voordeel.</p>
+          </div>
+          <div class="card">
+            <h4>ControlNet <span class="price">structuur</span></h4>
+            <p>Stuurt pose, diepte en compositie (OpenPose/Depth) — <strong>geen identiteit op zichzelf</strong>. Gebruik het om een pose uit je character sheet af te dwingen, niet om het gezicht vast te houden.</p>
+          </div>
+        </div>
+        <div class="callout tip">
+          <span class="ttl">Geen lokale GPU? Het kan ook op de Horde alleen</span>
+          <p>ArtBot geeft je img2img, inpainting, ControlNet en tot 5 LoRA's. De "poor man's consistency": hero → img2img op lage denoise + dezelfde LoRA + de identiteitsprompt <strong>woordelijk identiek</strong> in elke prompt (zelfde gezicht/haar/kleding). <span class="tag i">Afleiding</span> En sla betaalde upscalers over: Upscayl / Real-ESRGAN halen ~85–90% van de betaalde kwaliteit (geteste vergelijking, 2026). <span class="tag s">Secundair</span></p>
+        </div>
+      </section>
+
+      <!-- ================= 4. TEKST ================= -->
+      <section id="tekst">
+        <div class="sec-head">
+          <span class="no">04</span>
+          <h2>Tekst: greetings, personality, lorebooks en rulebooks voor $0</h2>
+          <p>Schrijven en testen kan volledig zonder commerciële API: lokaal als je een GPU/RAM hebt, via de Horde als je die niet hebt, en via OpenRouter's gratis modellen als tweede paar ogen.</p>
+        </div>
+        <div class="rows">
+          <div class="row-item"><div class="k">KoboldAI Lite<span class="sub">gratis · AGPL · geen installatie</span></div><div class="v"><strong>Snelste start.</strong> Browser-editor met Story/Chat/Instruct/Adventure, memory, author's note en World Info; importeert Tavern-cards. De gehoste versie host zelf geen modellen — Horde is de eerste provider op het connect-scherm.</div></div>
+          <div class="row-item"><div class="k">KoboldCpp<span class="sub">gratis · AGPL · één executable</span></div><div class="v">Lokale GGUF-modellen voor roleplay/schrijven, offline, met OpenAI-compatibele API — plugt zo in SillyTavern. Beste keuze voor wie echt schrijft.</div></div>
+          <div class="row-item"><div class="k">Ollama<span class="sub">gratis · MIT · API op :11434</span></div><div class="v">Eén commando per model, voedt SillyTavern/Open WebUI. Vuistregel (Q4): ~0,6–0,7 GB per miljard parameters — 7–8B ≈ 4–6 GB, 13B ≈ 8–10 GB, 30B ≈ 16–24 GB.</div></div>
+          <div class="row-item"><div class="k">LM Studio<span class="sub">gratis lokaal · API op :1234</span></div><div class="v">Makkelijkste desktop-start, met ingebouwde Hugging Face-modelbrowser, volledig offline. Advies: 16 GB RAM (8 GB volstaat voor kleine modellen).</div></div>
+          <div class="row-item"><div class="k">AI Horde-tekst (Scribes)<span class="sub">$0 · kudos geven prioriteit</span></div><div class="v">Community-RP-modellen van 70–123B worden via de Horde gemeld. Queue en roterende modellen zijn de prijs; dezelfde privacy-waarschuwing als bij beeld geldt. <span class="tag s">Secundair</span></div></div>
+          <div class="row-item"><div class="k">OpenRouter <span style="font-family:var(--mono);font-size:.85em">:free</span><span class="sub">$0 per token</span></div><div class="v">Test je card tegen een sterk gehost model zonder lokale GPU; SillyTavern en RisuAI koppelen direct. <strong>Limieten: 20 requests/minuut; 50 per dag zolang je ooit minder dan $10 tegoed kocht; 1.000 per dag na een eenmalige aankoop van $10</strong> (5,5% fee, min. $0,80). <span class="tag s">Secundair</span></div></div>
+        </div>
+        <div class="callout gold">
+          <span class="ttl">Het gratis roster roteert snel — pin geen modelnamen vast</span>
+          <p>Van 19 gratis tekstmodellen op 11 sep 2026 waren er op 10 dec 2026 nog maar 5 gratis. DeepSeek R1, Qwen3 Coder en Llama 3.3 70B waren in het voorjaar van 2026 gratis en tegen de herfst betaald. Check de live lijst op de dag dat je test. <span class="tag s">Secundair</span></p>
+          <p><strong>Testtruc:</strong> 50 gratis requests/dag volstaat voor ~5–10 testchats van 5–10 beurten. Bewaar de eenmalige $10-unlock voor een launchweek, niet voor het schrijfwerk. En test altijd op twee backends: houdt je card stand op een zwak lokaal model, dan schittert hij op een sterke; werkt hij alléén op een frontier-model, dan is hij te fragiel voor SpicyChat/Tipsy-gebruikers. <span class="tag i">Afleiding</span></p>
+        </div>
+      </section>
+
+      <!-- ================= 5. TESTEN ================= -->
+      <section id="testen">
+        <div class="sec-head">
+          <span class="no">05</span>
+          <h2>Testen vóór publicatie: SillyTavern als gratis QA-lab</h2>
+          <p>Je draait SillyTavern al lokaal — dat is precies het gereedschap. Gratis, open source (AGPL-3.0), volledige V2/V3-ondersteuning, World Info, group chats en extensies voor TTS en beeld. De software is gratis; de inferentie lever je zelf aan (Horde, lokaal of OpenRouter-free).</p>
+        </div>
+        <ul class="check">
+          <li><strong>Importeer exact de PNG die je gaat publiceren</strong><span>Controleer dat de avatar de data nog draagt na elke resize; exporteer bij twijfel opnieuw vanuit SillyTavern.</span></li>
+          <li><strong>Draai drie chats</strong><span>(a) een antwoord op de greeting, (b) een lorebook-probe met een keyword ("Stone Inn", een NPC, een plaats, een regel), (c) een off-script / jailbreak-achtige beurt — blijft het character in stem, lekt er geen systeemtekst, herhaalt de greeting zich niet?</span></li>
+          <li><strong>Trigger-test de World Info in LoreWeaver</strong><span>Gratis, in-browser, zonder account en zonder upload: plak een passage en controleer dat de juiste entries vuren — en ongerelateerde niet. Over-firing vreet context en veroorzaakt bleed.</span></li>
+          <li><strong>Test met twee backends én een alternate greeting</strong><span>Lokaal model + Horde of OpenRouter-free. Een card die maar op één backend werkt, is niet klaar.</span></li>
+          <li><strong>Group-chat-test als het character in groepen gebruikt wordt</strong><span>Kan in SillyTavern zelf, of in RisuAI (gratis, GPL-3.0, web + desktop + Android, ~85% van SillyTaverns kracht zonder lokale server).</span></li>
+          <li><strong>Pas dan publiceren — en test de import op élk platform</strong><span>Dezelfde PNG/JSON, maar verifieer naam, greeting, personality, tags en zichtbaarheid na import; neem nooit aan dat alles is overgekomen.</span></li>
+        </ul>
+        <div class="callout warn">
+          <span class="ttl">Bewaar je master-card als ruwe PNG of JSON — nooit als screenshot</span>
+          <p>Een V2-card leeft in het <span style="font-family:var(--mono)">tEXt</span>-chunk <span style="font-family:var(--mono)">chara</span> van de PNG (V3: <span style="font-family:var(--mono)">ccv3</span>); het lorebook reist mee als <span style="font-family:var(--mono)">character_book</span>. <strong>Messengers, social uploads en image-optimizers strippen die chunks bij hercodering naar JPEG/WebP</strong> — een doorgestuurde card is een lege afbeelding. SillyTavern schrijft V2 als canonieke vorm; dat blijft het dominante uitwisselingsformaat. <span class="tag s">Secundair, uit spec-analyse</span></p>
+        </div>
+        <div class="grid c3">
+          <div class="card">
+            <h4>RisuAI <span class="price">$0</span></h4>
+            <p>Gratis (GPL-3.0), web + Windows/macOS/Linux/Android. Volledige V2/V3, lorebooks, HypaMemory dat oude chats comprimeert, group chats, emotie-sprites. Makkelijkste mobiele check.</p>
+          </div>
+          <div class="card">
+            <h4>Agnaistic <span class="price">$0</span></h4>
+            <p>Gratis (AGPL-3.0), in de browser op agnai.chat of zelf gehost. Character cards + Memory Books, meerdere mensen én bots in één chat, en <strong>AI Horde als backend</strong> — past dus direct op je kudos.</p>
+          </div>
+          <div class="card">
+            <h4>Chub AI <span class="price">let op</span></h4>
+            <p>Grootste distributiebibliotheek voor V2-cards en lorebooks — maar als QA-tool <strong>niet gratis</strong>: Mars kost $20/mnd (alleen crypto, volgens reviewers) en trial credits dekken "een paar dozijn berichten". Met een eigen API-key ontwijk je die fee. <span class="tag s">Secundair</span></p>
+          </div>
+        </div>
+        <h3>Publiceren: wat wél en niet geverifieerd is</h3>
+        <div class="rows">
+          <div class="row-item"><div class="k">SpicyChat<span class="sub">import gratis</span></div><div class="v">Character creation → Import bij de avatar; accepteert compatibele JSON of een PNG-card met metadata. Zichtbaarheid: public / unlisted / private. Exacte abonnementsprijzen zijn in dit onderzoek <strong>niet</strong> op SpicyChats eigen prijspagina geverifieerd (secundaire bronnen spreken elkaar tegen; prijsstijging gemeld op 8 sep 2026). <span class="tag s">Secundair</span></div></div>
+          <div class="row-item"><div class="k">CaiChat<span class="sub">import geverifieerd</span></div><div class="v">Officiële help: importeer via link (alleen publieke characters van spicychat.ai / juicychat.ai, voorlopig) of via bestand — <strong>JSON, PNG of JPG tot 10 MB</strong>; het bestand moet een character card mét profiel zijn, een kale avatar kan niet. CaiChat vult naam, beschrijving, personality, scenario, greetings, voorbeelden, tags en avatar in ter controle. <span class="tag v">Geverifieerd</span></div></div>
+          <div class="row-item"><div class="k">Tipsy &amp; CharTale<span class="sub">import niet geverifieerd</span></div><div class="v"><strong>Neem niet aan dat ze V2-PNG's accepteren.</strong> In dit onderzoek is geen citeerbare bron gevonden voor hun importformaat, publicatieregels of prijzen. Check hun eigen create/import-pagina vóór je compatibiliteit belooft. <span class="tag g">Open vraag</span></div></div>
+        </div>
+      </section>
+
+      <!-- ================= 6. STEM / VIDEO / DESIGN ================= -->
+      <section id="stem">
+        <div class="sec-head">
+          <span class="no">06</span>
+          <h2>Stem, video &amp; design: alleen geverifieerde gratis tiers</h2>
+          <p>Alleen tools met een aantoonbare gratis tier staan hier. Eén waarschuwing vooraf: de bekendste stem-tool mag je gratis niet commercieel gebruiken.</p>
+        </div>
+        <div class="callout warn">
+          <span class="ttl">ElevenLabs Free: geen commerciële licentie</span>
+          <p>Gratis tier: <strong>10.000 credits/maand ≈ 10 minuten</strong> spraak op v3/v4 (±18–21 min op Flash v2.5 / Turbo tegen halve kosten), 3 custom voice slots, max. 2.500 tekens per generatie, geen rollover, en extra credits bijkopen kan niet op Free. Maar: <strong>alleen persoonlijk gebruik, attributie vereist</strong> — stop ElevenLabs-Free-audio dus nooit in een betaald product. Gebruik het hooguit voor één greeting-read van 30–60 seconden (~750–1.500 tekens) als niet-commerciële teaser. <span class="tag s">Secundair</span></p>
+        </div>
+        <div class="grid c2">
+          <div class="card">
+            <h4>AllTalk TTS V2 <span class="price">$0 lokaal</span></h4>
+            <p>Beste gratis lokale stem voor SillyTavern: XTTS / Piper / F5-TTS / VITS, <strong>voice cloning uit korte samples</strong>, eigen SillyTavern-extensie. Wil idealiter 4 GB+ VRAM; CPU-modus is veel trager. Onbeperkt, geen maandcap — dit is je in-chat TTS.</p>
+          </div>
+          <div class="card">
+            <h4>Kokoro / Edge TTS / Piper <span class="price">$0</span></h4>
+            <p><strong>Kokoro</strong> draait volledig in de browser (kokoro.js), geen server. <strong>Edge TTS</strong> gebruikt Microsofts neurale stemmen via een kleine plugin — verrassend goed voor $0, wel cloud-gerouteerd. <strong>Piper</strong> is CPU-vriendelijk maar robotischer; Coqui klinkt beter, trager op CPU.</p>
+          </div>
+          <div class="card">
+            <h4>DaVinci Resolve (gratis) <span class="price">$0</span></h4>
+            <p>Volledige editor met kleur, Fusion en Fairlight: <strong>tot 4K 60 fps 8-bit, geen watermerk, geen tijdslimiet</strong>. Studio ($295 eenmalig) voegt 10-bit/120fps+ en enkele effecten toe — voor een teaser van 15–30 sec heb je dat niet nodig.</p>
+          </div>
+          <div class="card">
+            <h4>CapCut / Canva / GIMP / Photopea <span class="price">$0</span></h4>
+            <p><strong>CapCut free:</strong> 1080p, watermerkvrij bij schone handmatige edits (Pro-assets/templates kunnen wel watermerken of paywallen; Pro ±$19,99/mnd — bronnen verschillen €/$, check live). <strong>Canva Free:</strong> templates + basisbewerking; achtergrond verwijderen zit achter Pro. <strong>GIMP:</strong> gratis en open source voor retouche. <strong>Photopea:</strong> gratis browser-editor met advertenties, opent PSD.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. VERKOPEN ================= -->
+      <section id="verkopen">
+        <div class="sec-head">
+          <span class="no">07</span>
+          <h2>Verkopen tegen bijna 0%: verkoop het pakket, niet de losse card</h2>
+          <p>Cards worden op Chub en SpicyChat gratis verwacht — het betaalde artefact is het <strong>pakket</strong>: PNG-card + lorebook-JSON + rulebook-PDF + avatar-set. Waar je dat pakket verkoopt, scheelt bij een verkoop van $19 tot ruim $6 aan fees. Tarieven: secundaire bronnen, okt–nov 2026 — verifieer live vóór je publiceert.</p>
+        </div>
+        <div class="tool-panel" id="fee-calc">
+          <h3>Fee-calculator — wat houd je over?</h3>
+          <div class="price-in">
+            <label for="fee-price">Verkoopprijs van het pakket</label>
+            <span class="doll">$</span>
+            <input type="number" id="fee-price" min="1" max="500" step="1" value="19" />
+          </div>
+          <div class="fee-rows" id="fee-rows"></div>
+          <p class="small muted" style="margin-bottom:0">Betaalverwerking (±2,9% + $0,30) is overal meegerekend — die betaal je altijd. Patreon kan via iOS in-app memberships nog eens 30% Apple-fee erbovenop krijgen (15% na jaar 1); dat zit niet in deze berekening. Gumroad Discover (30%) alleen als je echt geen eigen publiek hebt — link altijd zelf.</p>
+        </div>
+        <div class="rows">
+          <div class="row-item"><div class="k">itch.io<span class="sub">zelf te kiezen, standaard 10%</span></div><div class="v"><strong>Zet het platformdeel op 0%</strong> en je betaalt alleen verwerking. Adult toegestaan mits getagd. Een store, geen memberships — geen ingebouwde terugkerende abonnementen.</div></div>
+          <div class="row-item"><div class="k">Ko-fi<span class="sub">0% tips · 5% shop/memberships</span></div><div class="v">Tips tegen 0% zijn de goedkoopste donatie-route; Gold ($12/mnd) schrapt de 5% op shop/memberships. Geld gaat direct naar je eigen PayPal/Stripe.</div></div>
+          <div class="row-item"><div class="k">Gumroad<span class="sub">10% + $0,50 direct · 30% Discover</span></div><div class="v">Effectief ±12,9% + $0,80 op een directe verkoop. Zakt naar 5% + $0,50 zodra betaalde verkopen boven $20.000/mnd uitkomen.</div></div>
+          <div class="row-item"><div class="k">Patreon<span class="sub">10% voor pagina's na 4 aug 2025</span></div><div class="v">Alleen zinvol bij terugkerende kopers die maandelijkse lorebook/rulebook-drops willen. Voor eenmalige pakketten is dit de duurste route. Adult/18+-pagina's zijn toegestaan.</div></div>
+          <div class="row-item"><div class="k">SubscribeStar.adult<span class="sub">10% + 3–10% verwerking</span></div><div class="v">Gebouwd voor adult creators, als NSFW-memberships nodig zijn en Patreon niet past.</div></div>
+        </div>
+        <div class="callout warn">
+          <span class="ttl">De NSFW-valkuil bij shopkeuze</span>
+          <p>Is je pakket expliciet, dan zijn <strong>Gumroad en Ko-fi de verkeerde winkels</strong> — expliciet werk is daar volgens de geraadpleegde bronnen niet toegestaan. Gebruik dan itch.io (getagd), Patreon (18+) of SubscribeStar.adult, en verifieer het actuele adult-beleid van elk platform vóór je publiceert; die regels veranderden in 2025–2026. Ko-fi staat volgens secundaire bronnen alleen milde NSFW toe. <span class="tag s">Secundair</span></p>
+        </div>
+      </section>
+
+      <!-- ================= 8. WORKFLOW ================= -->
+      <section id="workflow">
+        <div class="sec-head">
+          <span class="no">08</span>
+          <h2>Workflow: één character van hoge kwaliteit, van bible tot verkoop</h2>
+          <p>Volgorde is alles: <strong>leg het character eerst vast in tekst, dan pas het gezicht</strong>, dan het lorebook, dan testen, dan publiceren. Art opnieuw rollen omdat de personality nog schoof, is dé kudos-val. Uitgewerkt voor Mara / Elias Thorn (Stone Inn).</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <strong>Concept + bible (30–60 min)</strong>
+            <p>Tool: notities + KoboldAI Lite met Horde-tekst om te brainstormen. Eén pagina: naam, rol in de Stone Inn, 3 trekken, 1 gebrek, spraak-tics, wat het character wil en vreest, 3 feiten die alleen dit character kent. Schrijf de beschrijving in de stem van de card, niet als wiki-artikel. <span class="spend free">kudos: ~0</span></p>
+          </li>
+          <li>
+            <strong>Hero-portret</strong>
+            <p>Tool: <b>ArtBot + Horde</b>, populair realistisch SDXL-model (Juggernaut XL / CyberRealistic Pony — check live workers) op 1024×1024, 20–30 steps, max. n=4. Kies de beste, face-fix + upscale in ArtBot, daarna <b>Upscayl 2–4×</b> lokaal en retouche in GIMP. <span class="spend">kudos: dit is je hoofdbesteding</span></p>
+          </li>
+          <li>
+            <strong>Consistentie-set (2–3 beelden)</strong>
+            <p>Zelfde model + img2img op lage denoise vanaf de hero, identiteitsprompt woordelijk hergebruikt. Lokaal met ≥12 GB VRAM: ComfyUI met IP-Adapter/PuLID. Eén alternatieve expressie + een full-body of Stone Inn-achtergrond volstaat. <span class="spend">kudos: alleen kleine img2img</span></p>
+          </li>
+          <li>
+            <strong>Greeting + personality</strong>
+            <p>Tool: KoboldAI Lite / lokaal KoboldCpp of Ollama; uitwerken in SillyTavern. Eén hoofd-greeting van 150–300 woorden die eindigt op een hook/vraag en de Inn laat zien, + 2 alternate greetings, + 5–8 voorbeeld-dialogen in de stem van het character. Personality als <b>gedrag</b>, niet als rijtje bijvoeglijke naamwoorden. <span class="spend free">kudos: 0 — OpenRouter-free als tweede lezer</span></p>
+          </li>
+          <li>
+            <strong>Lorebook + rulebook</strong>
+            <p>Tool: SillyTavern World Info + <b>LoreWeaver</b> als trigger-tester. Max. 8–15 entries voor één character: de Stone Inn (plaats), 2–3 NPC's, 1–2 regels/gewoontes, 1 geheim. Per entry 3–6 keywords en 50–150 woorden kale feiten, geen paarse proza. Rulebook = dezelfde entries + "hoe dit character reageert als X", als aparte sectie/PDF. Zet token budget en scan depth conservatief. <span class="spend free">kudos: 0 — dit is mensenwerk</span></p>
+          </li>
+          <li>
+            <strong>Card assembleren</strong>
+            <p>Tool: SillyTaverns ingebouwde editor → exporteer een <b>V2-PNG</b> (canoniek <span style="font-family:var(--mono)">chara</span>-chunk) en bewaar een <b>.json-backup</b>. Vul name/<wbr>description/<wbr>personality/<wbr>scenario/<wbr>first_mes/<wbr>alternate_greetings/<wbr>mes_example en embed het lorebook als <span style="font-family:var(--mono)">character_book</span>. Archiveer master-PNG + JSON; verstuur nooit via een messenger die hercodeert. <span class="spend free">kudos: 0</span></p>
+          </li>
+          <li>
+            <strong>Testen / QA</strong>
+            <p>Tool: SillyTavern met een lokaal model én Horde/OpenRouter-free; RisuAI voor een mobiele check. De drie chats + LoreWeaver-trigger-test + twee backends uit de <a href="#testen">checklist</a>. Fix greeting, lorebook-keys en stem-drift; hertest na élke wijziging. <span class="spend free">kudos: 0 — tel alleen je OpenRouter-requests</span></p>
+          </li>
+          <li>
+            <strong>Optioneel: stem / video</strong>
+            <p>Tool: AllTalk/Kokoro/Edge TTS in SillyTavern voor in-chat stem; ElevenLabs Free alleen voor één greeting-read van 30–60 sec (niet-commercieel!). Een teaser van 15–30 sec snijd je in DaVinci Resolve Free of CapCut free. <span class="spend free">kudos: 0</span></p>
+          </li>
+          <li>
+            <strong>Publiceren</strong>
+            <p>SpicyChat (PNG/JSON-import, gratis) + Chub AI (distributie; eigen key of trial credits) + CaiChat (import via bestand/link). Test de import op elk platform, publiceer met tags en een duidelijke SFW/NSFW-markering, en vermeld dat het lorebook is ingebed. Houd overal dezelfde PNG aan, zo blijft de card draagbaar. <span class="spend free">kudos: 0</span></p>
+          </li>
+          <li>
+            <strong>Verkopen (optioneel)</strong>
+            <p>Het pakket — card-PNG + lorebook-JSON + rulebook-PDF + avatar-set — op <b>itch.io tegen 0% share</b> of Ko-fi Shop (5%). Link ernaartoe vanuit de beschrijving van de gratis card. <span class="spend free">terugkerende kosten: 0</span></p>
+          </li>
+        </ol>
+        <div class="callout tip">
+          <span class="ttl">Het hele kudos-budget voor één character</span>
+          <p>Hero-portret (4 generaties) + 2 consistentie-beelden (2–4 generaties elk) + een paar img2img-fixes ≈ <strong>12–20 generaties op bescheiden formaat en steps</strong>. Met een grote bestaande voorraad is dat een klein deel van je saldo — en dat is precies de bedoeling: de waarde van de voorraad zit in de prioriteit op die paar generaties. Time-out een generatie, probeer dan één keer opnieuw met een makkelijker model of lichtere parameters, in plaats van de steps te verdubbelen. <span class="tag i">Afleiding, illustratief</span></p>
+        </div>
+      </section>
+
+      <!-- ================= 9. OPEN VRAGEN ================= -->
+      <section id="open">
+        <div class="sec-head">
+          <span class="no">09</span>
+          <h2>Niet geverifieerd — check dit live vóór je erop bouwt</h2>
+          <p>Eerlijk is eerlijk: deze punten kon het onderzoek van 10 december 2026 niet met citeerbare bronnen vaststellen. Ze staan hier als open vragen, niet als feiten.</p>
+        </div>
+        <div class="rows">
+          <div class="row-item"><div class="k">Tipsy &amp; CharTale-import <span class="tag g">Open vraag</span></div><div class="v">Geen bron gevonden voor hun importformaat (V2-PNG? JSON?), publicatieregels of prijzen. Check hun eigen create/import-pagina's vóór je daar publiceert.</div></div>
+          <div class="row-item"><div class="k">SpicyChat-prijzen <span class="tag g">Open vraag</span></div><div class="v">Secundaire bronnen spreken elkaar tegen over tier-namen en prijzen en melden een verhoging op 8 sep 2026. Dat import gratis is, wordt consistent gemeld; exacte abonnementsprijzen zijn niet op de eigen prijspagina geverifieerd.</div></div>
+          <div class="row-item"><div class="k">Horde-tekstmodellen <span class="tag g">Open vraag</span></div><div class="v">Welke RP-modellen Scribes op een gegeven dag hosten, roteert — er bestaat geen stabiele "beste Horde-tekstmodel"-lijst voor 2026. Check de live modellenpagina op het testmoment.</div></div>
+          <div class="row-item"><div class="k">"Horde tax" <span class="tag s">Alleen secundair</span></div><div class="v">De 1 kudo/request + 1/job en de +20%/+10%-opslagen komen uit één secundaire bron en zijn niet bevestigd op de officiële kudos-pagina.</div></div>
+          <div class="row-item"><div class="k">Worker-minimum VRAM <span class="tag s">Alleen secundair</span></div><div class="v">De tabel 6 GB (SD 1.5) / 12 GB (SDXL) / 16 GB (Flux) voor het draaien van een image worker komt uit secundaire bronnen; de officiële worker-docs zijn in dit onderzoek niet geopend.</div></div>
+          <div class="row-item"><div class="k">Exacte prijzen ElevenLabs / CapCut / Canva <span class="tag s">Alleen secundair</span></div><div class="v">Bronnen verschillen per valuta en datum. Het bestaan van de gratis tiers en het ElevenLabs-cijfer van 10.000 credits zijn consistent; verifieer exacte prijzen op de prijspagina van de leverancier vóór je ze aan een koper quote.</div></div>
+          <div class="row-item"><div class="k">Google Gemini / Groq gratis tiers <span class="tag g">Open vraag</span></div><div class="v">Als alternatieve gratis test-backends genoemd in secundaire bronnen, maar in dit onderzoek niet op primaire pagina's geverifieerd.</div></div>
+        </div>
+      </section>
+
+      <!-- ================= FOOTER / SOURCES ================= -->
+      <footer>
+        <h2>Bronnen</h2>
+        <p>Onderzoek uitgevoerd op 10 december 2026 (CET). "Geverifieerd" = officiële docs/site gelezen op die datum; model-lijsten, gratis rosters en fees veranderen snel — de gelinkte live pagina's gaan altijd voor op deze momentopname.</p>
+        <ul>
+          <li><a href="https://github.com/haidra-org/haidra-assets/blob/HEAD/docs/kudos.md">AI Horde — kudos-documentatie (officieel)</a> — mechaniek, prioriteit, vervallen, ToS, escrow, verdienroutes</li>
+          <li><a href="https://aihorde.net/docs/image/learn/concepts_horde/">AI Horde — hoe de Horde werkt (officieel)</a> — workers, NSFW-instellingen, wachttijd, privacy</li>
+          <li><a href="https://www.aihorde.net/details/models/">AI Horde — live modellen/workers</a> — momentopname 10 dec 2026</li>
+          <li><a href="https://artbot.site/info/models">ArtBot — modellenlijst</a> — 163 modellen, workers/queues ±9 dec 2026</li>
+          <li><a href="https://docs.caichat.ai/en/characters/import/">CaiChat — character import (officiële help)</a> — link/bestand, 10 MB, JSON/PNG/JPG</li>
+          <li><a href="https://koboldai.com/KoboldAILite/">KoboldAI Lite</a> — gratis editor, World Info, Tavern-import</li>
+          <li><a href="https://dev.to/lightningdev123/openrouters-free-model-apis-in-2026-working-with-request-limits-instead-of-token-caps-413f">OpenRouter free tier in 2026 (dev.to)</a> en <a href="https://klymentiev.com/blog/openrouter-free-tier">roster-rotatie (klymentiev.com, 10 dec 2026)</a></li>
+          <li><a href="https://www.loreweaverai.com/lorebook-editor">LoreWeaver — lorebook-editor &amp; trigger-tester</a> (bijgewerkt 30 okt 2026)</li>
+          <li><a href="https://github.com/delfianto/the-bannered-mare/blob/HEAD/docs/sillytavern/analysis/character-cards.md">SillyTavern card-spec-analyse</a> — V2/V3 PNG-chunks, character_book (SillyTavern v1.17.0)</li>
+          <li><a href="https://www.media.io/image-tips/comfyui-consistent-characters.html">ComfyUI consistent characters (media.io)</a> — IP-Adapter / PuLID / LoRA / ControlNet</li>
+          <li><a href="https://www.modemguides.com/blogs/ai-infrastructure/best-local-ai-upscaler">Beste lokale AI-upscalers (30 nov 2026)</a> — Upscayl / Real-ESRGAN</li>
+          <li><a href="https://ranthis.com/guides/elevenlabs-free-plan">ElevenLabs Free plan (API-getest 15 nov 2026)</a> — 10.000 credits, geen commerciële licentie</li>
+          <li><a href="https://tavernsprite.com/blog/best-tts-for-sillytavern/">Beste TTS voor SillyTavern (17 aug 2026)</a> — AllTalk V2 / Kokoro / Edge TTS</li>
+          <li><a href="https://narwhalthepong.github.io/gumroad-license-check/seller-fee-comparison-calculator">Seller fee comparison (tarieven per 20 okt 2026)</a> — Gumroad / itch.io / Ko-fi / Patreon</li>
+          <li><a href="https://veilwrightstudio.com/journal/patreon-alternatives-nsfw-creators/">Patreon-alternatieven voor NSFW-creators (18 okt 2026)</a> — fees en adult-regels uit de platforms' eigen pagina's</li>
+          <li><a href="https://aimojo.io/import-character-ai-spicychat-ai/">Characters importeren naar SpicyChat (27 nov 2026)</a> — JSON/PNG-import, zichtbaarheid</li>
+        </ul>
+        <p>Stone Inn is de werknaam voor de wereld van Mara en Elias Thorn. SillyTavern staat los daarvan: dat is de gratis, open-source frontend die je lokaal draait om cards te testen — met AI Horde als een van de mogelijke backends.</p>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* ---------- Kudos planner ---------- */
+        var hero = document.getElementById("kp-hero"),
+            cons = document.getElementById("kp-cons"),
+            per  = document.getElementById("kp-per"),
+            fix  = document.getElementById("kp-fix"),
+            res  = document.getElementById("kp-res"),
+            stp  = document.getElementById("kp-steps");
+        function kpUpdate() {
+          var h = +hero.value, c = +cons.value, p = +per.value, f = +fix.value;
+          document.getElementById("kp-hero-o").textContent = h;
+          document.getElementById("kp-cons-o").textContent = c;
+          document.getElementById("kp-per-o").textContent = p;
+          document.getElementById("kp-fix-o").textContent = f;
+          var total = h + c * p + f;
+          document.getElementById("kp-total").textContent = total;
+          var v = document.getElementById("kp-verdict");
+          var notes = [];
+          if (total <= 20) {
+            notes.push("Binnen het kwaliteitsbudget van 12–20 generaties. Upscale de winnaars gratis met Upscayl — zo blijft dit je hele kudos-besteding voor dit character.");
+          } else if (total <= 30) {
+            notes.push("Boven het budget van 12–20 generaties. Snoei eerst in de hero-rolls: herstel bijna-rakers met img2img in plaats van opnieuw te rollen, en genereer varianten vanaf de goedgekeurde hero.");
+          } else {
+            notes.push("Dit is bulk, geen kwaliteitsbudget meer. Ga terug naar: hero kiezen uit maximaal 4, consistentie alleen via img2img vanaf die hero, en fixes op lage denoise. Je saldo is je wachtrij-prioriteit — verspil het niet aan volume.");
+          }
+          if (res.value === "m") notes.push("2048px vóór selectie verdubbelt je kosten per generatie voor niets: selecteer op 1024 en upscale de winnaar gratis.");
+          if (res.value === "l") notes.push("3072px is de duurste route naar hetzelfde eindbeeld — genereer klein en upscale lokaal met Upscayl.");
+          if (stp.value === "m") notes.push("40–60 steps alleen als een specifiek artefact daarom vraagt; voor portretten voegt het boven ~30 steps zelden zichtbare kwaliteit toe.");
+          if (stp.value === "l") notes.push("100+ steps koopt vrijwel nooit extra kwaliteit bij portretten — zet dit terug naar 20–30 en besteed het verschil aan niets.");
+          v.textContent = notes.join(" ");
+        }
+        [hero, cons, per, fix, res, stp].forEach(function (el) {
+          el.addEventListener("input", kpUpdate);
+          el.addEventListener("change", kpUpdate);
+        });
+        kpUpdate();
+
+        /* ---------- VRAM advisor ---------- */
+        var vramText = {
+          none: "<strong>Blijf op de Horde.</strong> Zonder GPU is AI Horde + ArtBot je beeldmachine: geen wachtrij-oplossing lokaal, maar $0 en 150+ modellen. Spendeer je kudos aan de hero + 2–3 varianten en upscale met Upscayl (heeft wel een Vulkan-capabele GPU nodig — lukt dat niet, gebruik dan ArtBots ingebouwde RealESRGAN-upscale). Koop geen hardware voor één character.",
+          "4": "<strong>Horde blijft je hoofdmachine.</strong> Met 4 GB VRAM draait lokaal alleen SD 1.5 op 512×512 (traag); ComfyUI kan via weight streaming zelfs grote modellen laden op 4 GB + 8 GB RAM, maar langzaam. Gebruik lokaal hooguit voor drafts en laat de Horde de hero's doen.",
+          "8": "<strong>Hybride wordt interessant.</strong> 6–8 GB VRAM draait SDXL op 1024×1024 comfortabel (Forge/A1111 met medvram) en Flux Schnell gekwantiseerd (GGUF Q4 ~6,8 GB, Q5 ~8,3 GB) — krap. Lokaal is nu de plek voor consistentie-werk met SDXL + IP-Adapter; de Horde blijft back-up voor modellen die je niet hebt.",
+          "12": "<strong>Dit is de eerlijke vloer voor serieus lokaal werk.</strong> 12 GB dekt SD 3.5 Medium en Flux.1 Dev FP8 (~12–16 GB) en alle SDXL-consistentietools zonder wachtrij. Een gebruikte RTX 3060 12 GB wordt herhaaldelijk genoemd als de goedkoopste serieuze kaart. ComfyUI + SDXL/Flux lokaal is vanaf hier de kwaliteitswinnaar.",
+          "24": "<strong>Volledig lokaal, volledige kwaliteit.</strong> 16–24 GB draait Flux Dev op goede snelheid en kwaliteit; het FP16-bestand alleen is al 23,8 GB, dus 24 GB is het Flux-op-volledige-kwaliteit-doel. De Horde heb je dan alleen nog nodig voor exotische checkpoints of als je eigen worker kudos moet verdienen."
+        };
+        var seg = document.getElementById("vram-seg");
+        var vout = document.getElementById("vram-out");
+        function vramSet(key) {
+          var btns = seg.querySelectorAll("button");
+          for (var i = 0; i < btns.length; i++) {
+            btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-vram") === key ? "true" : "false");
+          }
+          vout.innerHTML = vramText[key];
+        }
+        seg.addEventListener("click", function (e) {
+          var b = e.target.closest("button");
+          if (b) vramSet(b.getAttribute("data-vram"));
+        });
+        vramSet("12");
+
+        /* ---------- Fee calculator ---------- */
+        var platforms = [
+          { name: "itch.io — share op 0%", fee: "0% platform + verwerking", pct: 0, fixed: 0 },
+          { name: "Ko-fi — tips", fee: "0% platform + verwerking", pct: 0, fixed: 0 },
+          { name: "Ko-fi — Shop / memberships", fee: "5% platform + verwerking", pct: 0.05, fixed: 0 },
+          { name: "Patreon", fee: "10% platform + verwerking", pct: 0.10, fixed: 0 },
+          { name: "Gumroad — eigen link", fee: "10% + $0,50 + verwerking", pct: 0.10, fixed: 0.50 },
+          { name: "Gumroad — Discover", fee: "30% platform + verwerking", pct: 0.30, fixed: 0 }
+        ];
+        var priceEl = document.getElementById("fee-price");
+        var rowsEl = document.getElementById("fee-rows");
+        function money(n) { return "$" + n.toFixed(2); }
+        function feeUpdate() {
+          var price = parseFloat(priceEl.value);
+          if (isNaN(price) || price < 1) price = 1;
+          if (price > 500) price = 500;
+          var proc = price * 0.029 + 0.30;
+          var computed = platforms.map(function (p) {
+            var cost = price * p.pct + p.fixed + proc;
+            return { name: p.name, fee: p.fee, cost: cost, net: price - cost };
+          });
+          computed.sort(function (a, b) { return b.net - a.net; });
+          rowsEl.innerHTML = "";
+          computed.forEach(function (r, i) {
+            var row = document.createElement("div");
+            row.className = "fee-row" + (i === 0 ? " best" : "");
+            var left = document.createElement("div");
+            var nm = document.createElement("div");
+            nm.className = "plat";
+            nm.textContent = r.name + (i === 0 ? " — voordeligst" : "");
+            var fe = document.createElement("div");
+            fe.className = "fee";
+            fe.textContent = r.fee + " · totale kosten " + money(r.cost);
+            left.appendChild(nm); left.appendChild(fe);
+            var net = document.createElement("div");
+            net.className = "net";
+            net.textContent = money(r.net);
+            var sm = document.createElement("small");
+            sm.textContent = "je houdt over";
+            net.appendChild(sm);
+            row.appendChild(left); row.appendChild(net);
+            rowsEl.appendChild(row);
+          });
+        }
+        priceEl.addEventListener("input", feeUpdate);
+        priceEl.addEventListener("change", feeUpdate);
+        feeUpdate();
+      })();
+    </script>
+  </body>
+</html>

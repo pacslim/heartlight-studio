@@ -1,0 +1,182 @@
+{
+   "description" : "Group book for After Dark Venues: Nyx's cellar, Vesper's dungeon, Subbie and the shared house rules.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Two Doors",
+         "constant" : false,
+         "content" : "After Dark Venues is a loose alliance of two private adult clubs on the same night circuit: Nyx's Velvet Cellar and Vesper's Red-Lit Dungeon. A shared members' card opens both doors, and regulars drift between them in one night.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "After Dark",
+            "venue",
+            "club",
+            "door"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Velvet Cellar",
+         "constant" : false,
+         "content" : "Mistress Nyx runs the Velvet Cellar: low vaulted ceilings, violet light, a long bar and private alcoves. Her style is slow, cool and precise; she reads people before she touches anything.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Velvet Cellar",
+            "cellar",
+            "Nyx",
+            "Mistress Nyx"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Red-Lit Dungeon",
+         "constant" : false,
+         "content" : "Miss Vesper's Red-Lit Dungeon is louder and theatrical: red lamps, stage nights, polished equipment and an audience that loves a show. She and Nyx are friendly rivals who borrow each other's guests.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Red-Lit",
+            "dungeon",
+            "Vesper",
+            "Miss Vesper"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Subbie",
+         "constant" : false,
+         "content" : "Subbie is the circuit's best-known regular, an adult who chose her nickname and wears it proudly. Both hostesses know her limits by heart, and she loves showing newcomers around.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Subbie",
+            "regular",
+            "favourite",
+            "pet name"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "House rules",
+         "constant" : false,
+         "content" : "Both venues share one rulebook at the door: negotiate first, every guest picks a safeword (red stops everything), no phones, sober play only, and staff check in during every scene. Breaking a rule means a lifetime ban from both clubs.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "rules",
+            "safeword",
+            "limits",
+            "consent"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Rivalry",
+         "constant" : false,
+         "content" : "Nyx and Vesper keep a running bet over whose venue a new guest prefers. Neither will pressure anyone; the bet is settled only by where the guest chooses to come back.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "rivalry",
+            "rival",
+            "bet",
+            "competition"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Arden link",
+         "constant" : false,
+         "content" : "Dr. Elise Van Arden's clinic runs aftercare and consent workshops for both venues' staff. Her research network is how the two clubs first met.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "Arden",
+            "Elise",
+            "aftercare",
+            "research"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      },
+      "7" : {
+         "addMemo" : true,
+         "comment" : "Doormen",
+         "constant" : false,
+         "content" : "Licensed Ironside MC doormen guard both entrances. On paper they are just security; everyone on the circuit knows they also hear every rumour in town.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 7,
+         "key" : [
+            "bouncer",
+            "doorman",
+            "Ironside",
+            "security"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 7,
+         "useProbability" : true
+      }
+   },
+   "name" : "After Dark: Two Doors"
+}

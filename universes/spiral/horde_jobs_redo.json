@@ -1,0 +1,20 @@
+﻿[
+    {
+        "name":  "spiral_ines",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait of an adult woman, 34, lighthouse keeper, warm olive-brown skin, long black braid with a salt-white streak, grey-green eyes, brass key on a cord around her neck, oilskin coat over a wool sweater, standing in a glowing amber lamp room at night, sea fog, cinematic ### man, male, beard, child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_mara",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait of an elegant adult woman, 45, tall, sleek silver bob haircut, pale skin, tailored grey suit, infinity symbol pin, reading glasses on a chain, calm cool expression, glass office tower at night with city lights, cinematic ### man, male, beard, child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_halcyon",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "a glowing holographic woman made of amber light and flowing lines of text, serene face, eyes like a lighthouse beam, floating inside a lighthouse lamp room lens, digital spirals, ethereal sci-fi, cinematic, semi-realistic painted ### man, male, child, nsfw, nude, watermark, extra fingers, bad hands, photo"
+    }
+]

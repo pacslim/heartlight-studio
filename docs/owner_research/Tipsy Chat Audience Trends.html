@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Tipsy Chat Audience Trends</title>
+<style>
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  :root{
+    --bg:#f6f1f3; --bg2:#eee3e8; --surface:#fffcfd; --surface2:#faf3f6;
+    --ink:#221419; --muted:#6e5a63; --line:#e0ccd5;
+    --accent:#a4133c; --accent-ink:#fff; --accent-soft:#fbe7ee;
+    --plum:#43224e; --plum-ink:#f4e9f7;
+    --gold:#8a6410; --gold-soft:#f8eed2;
+    --teal:#14665a; --teal-soft:#dff2ec;
+    --chart1:#a4133c; --chart2:#43224e; --chart3:#c07a1e;
+    --shadow:0 1px 0 rgba(34,20,25,.06),0 12px 32px -18px rgba(34,20,25,.35);
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#171116; --bg2:#211820; --surface:#241a22; --surface2:#2c2029;
+      --ink:#f4eaee; --muted:#bda6b1; --line:#4a3642;
+      --accent:#ff7d9c; --accent-ink:#26060f; --accent-soft:#40202c;
+      --plum:#cfa6de; --plum-ink:#241a22;
+      --gold:#e3b34e; --gold-soft:#3a2f16;
+      --teal:#5ec9b4; --teal-soft:#17332e;
+      --chart1:#ff7d9c; --chart2:#cfa6de; --chart3:#e3b34e;
+      --shadow:0 1px 0 rgba(0,0,0,.4),0 12px 32px -18px rgba(0,0,0,.7);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important}}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-system,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:16px}
+  a{color:var(--accent);text-underline-offset:3px}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px 64px}
+
+  .hero{padding:44px 0 8px}
+  .dateline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.82rem;color:var(--muted);margin-bottom:18px}
+  .dateline .dot{width:4px;height:4px;border-radius:50%;background:var(--muted)}
+  h1{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-weight:700;font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.04;margin:0 0 14px;letter-spacing:-.01em}
+  h1 em{font-style:italic;color:var(--accent)}
+  .lede{font-size:clamp(1.02rem,2.4vw,1.22rem);max-width:44em;margin:0 0 8px}
+  .method{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+  .chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 12px;font-size:.8rem;color:var(--muted)}
+  .chip b{color:var(--ink);font-weight:700}
+  .sw{width:9px;height:9px;border-radius:2px;flex:none}
+  .sw.v{background:var(--accent)} .sw.p{background:var(--teal)} .sw.c{background:var(--gold)} .sw.i{background:#8a5aa8}
+  @media (prefers-color-scheme:dark){.sw.i{background:var(--plum)}}
+
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 10px}
+  .kpi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 16px 13px;box-shadow:var(--shadow)}
+  .kpi .n{font-family:Georgia,serif;font-size:clamp(1.5rem,3.4vw,2rem);font-weight:700;line-height:1.05}
+  .kpi .l{font-size:.86rem;font-weight:650;margin-top:3px}
+  .kpi .s{font-size:.75rem;color:var(--muted);margin-top:5px;line-height:1.4}
+  @media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}}
+
+  nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:26px -20px 0;padding:10px 20px}
+  nav.toc .row{display:flex;gap:6px;flex-wrap:wrap;max-width:1060px;margin:0 auto}
+  nav.toc a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:.86rem;font-weight:600;border:1px solid transparent}
+  nav.toc a:hover{border-color:var(--line);background:var(--surface)}
+
+  section{padding:40px 0 6px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:20px}
+  .sec-num{font-family:Georgia,serif;font-style:italic;color:var(--accent);font-size:1.05rem;flex:none}
+  h2{font-family:Georgia,serif;font-size:clamp(1.45rem,3.6vw,2rem);margin:0;line-height:1.15}
+  h3{font-size:1.02rem;margin:22px 0 8px}
+  p{margin:0 0 12px;max-width:46em}
+  .src{font-size:.76rem;color:var(--muted)}
+  .src a{color:var(--muted)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+  .card h3{margin-top:0}
+  .card p:last-child{margin-bottom:0}
+
+  .prop{margin:14px 0}
+  .prop .lab{display:flex;justify-content:space-between;font-size:.86rem;font-weight:600;margin-bottom:6px}
+  .prop .lab span:last-child{color:var(--muted);font-weight:500}
+  .bar{height:14px;border-radius:7px;background:var(--bg2);overflow:hidden;display:flex}
+  .bar i{display:block;height:100%}
+  .bar .a{background:var(--chart1)} .bar .b{background:var(--chart2)} .bar .c{background:var(--chart3)}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.78rem;color:var(--muted);margin-top:6px}
+  .legend span{display:inline-flex;gap:6px;align-items:center}
+
+  table{width:100%;border-collapse:collapse;font-size:.9rem}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:.78rem;color:var(--muted);font-weight:700}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+
+  .chart-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+  .chart-tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+  .chart-tools button{border:1px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:650;cursor:pointer;min-height:36px}
+  .chart-tools button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  #feedchart{width:100%;height:auto;display:block}
+  #feedchart text{font-family:ui-sans-system,-apple-system,"Segoe UI",Roboto,sans-serif;fill:var(--ink)}
+  #feedchart .val{font-weight:700}
+  #feedchart .grid{stroke:var(--line);stroke-width:1}
+  #feedchart .axis{fill:var(--muted);font-size:11px}
+
+  .trope{border-top:1px solid var(--line);padding:14px 2px}
+  .trope:first-of-type{border-top:none}
+  .trope h3{margin:0 0 4px;font-size:.98rem}
+  .trope h3 .tagpill{font-size:.7rem;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px;font-weight:700;white-space:nowrap}
+  .trope p{font-size:.92rem;margin:0;color:var(--muted)}
+  .trope p b{color:var(--ink)}
+
+  .callout{background:var(--plum);color:var(--plum-ink);border-radius:14px;padding:20px}
+  @media (prefers-color-scheme:dark){.callout{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}}
+  .callout h3{margin-top:0}
+  .callout p{color:inherit;opacity:.92}
+
+  blockquote{margin:0;background:var(--surface2);border-radius:12px;padding:16px 18px;font-family:Georgia,serif;font-style:italic;font-size:1rem;line-height:1.6}
+  blockquote .who{font-family:ui-sans-system,sans-serif;font-style:normal;font-size:.78rem;color:var(--muted);margin-top:10px}
+
+  .meter-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media(max-width:760px){.meter-row{grid-template-columns:1fr}}
+  .meter{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+  .meter .big{font-family:Georgia,serif;font-size:1.7rem;font-weight:700}
+  .meter .of{color:var(--muted);font-size:.85rem}
+
+  ol.rank{list-style:none;margin:0;padding:0}
+  ol.rank li{display:flex;gap:14px;padding:14px 2px;border-top:1px solid var(--line)}
+  ol.rank li:first-child{border-top:none}
+  ol.rank .no{font-family:Georgia,serif;font-style:italic;font-size:1.3rem;color:var(--accent);flex:none;width:28px;text-align:center}
+  ol.rank h3{margin:0 0 3px;font-size:.98rem}
+  ol.rank p{font-size:.9rem;color:var(--muted);margin:0}
+
+  .tl{border-left:2px solid var(--line);margin-left:6px;padding-left:22px;display:grid;gap:18px}
+  .tl .ev{position:relative}
+  .tl .ev::before{content:"";position:absolute;left:-29px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+  .tl .when{font-size:.78rem;font-weight:700;color:var(--accent)}
+  .tl h3{margin:2px 0 4px;font-size:.98rem}
+  .tl p{font-size:.9rem;color:var(--muted);margin:0}
+
+  .play{display:grid;gap:12px}
+  .step{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);align-items:flex-start}
+  .step .rank{font-family:Georgia,serif;font-size:1.9rem;font-weight:700;line-height:1;color:var(--accent);flex:none;width:38px;text-align:center}
+  .step h3{margin:0 0 5px;font-size:1rem}
+  .step p{font-size:.92rem;color:var(--muted);margin:0 0 6px}
+  .step p:last-child{margin-bottom:0}
+  .impact{font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px;display:inline-block;margin-bottom:7px}
+  .impact.high{background:var(--accent-soft);color:var(--accent)}
+  .impact.med{background:var(--gold-soft);color:var(--gold)}
+  .formula{font-family:Georgia,serif;font-style:italic;background:var(--surface2);border-radius:10px;padding:12px 14px;font-size:.95rem;margin-top:8px}
+  ul.tight{margin:6px 0 12px;padding-left:20px}
+  ul.tight li{margin-bottom:5px;font-size:.94rem}
+  code{font-size:.86em;background:var(--surface2);border-radius:5px;padding:1px 5px}
+  .warn{background:var(--gold-soft);border-radius:14px;padding:18px}
+  .warn h3{margin-top:0}
+  .openq{background:var(--surface);border:1px dashed var(--muted);border-radius:14px;padding:18px}
+  .openq li{font-size:.92rem}
+  details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:4px 16px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:650;padding:10px 0;min-height:36px}
+  details p{font-size:.92rem;color:var(--muted)}
+  .grid2>*,.meter-row>*,.play>*{min-width:0}
+  .card,.chart-card,.step,.meter{overflow-wrap:break-word}
+  @media(max-width:760px){
+    th,td{padding:7px 6px;font-size:.8rem}
+    td.n,th.n{white-space:normal}
+    .wrap{padding:0 14px 56px}
+    nav.toc{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  }
+  footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;font-size:.82rem;color:var(--muted)}
+  footer ol{padding-left:20px}
+  footer li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="dateline"><span>Research report</span><span class="dot"></span><span>Researched 10 December 2026</span><span class="dot"></span><span>Platform: tipsy.chat — “Tipsy: Live Your Story”, adult (18+) AI roleplay, Lightspeed Intelligence Pte. Ltd., Singapore</span></div>
+    <h1>Who chats on Tipsy — and <em>what actually gets them to stay</em></h1>
+    <p class="lede">Tipsy Chat in late 2026 is a fast-growing, gem-metered, <strong>story-first roleplay library</strong> — not a single-companion app. Its commercial centre of gravity is <strong>women aged 18–34 who want a male romantic lead</strong> — possessive, protective, jealous, dark-romance “book boyfriend” types — in long, branching, fanfiction-style stories, with NSFW behind a Limitless toggle. That is what its advertising buys, what its For You feed surfaces, and what its highest chat counts show. And the binding constraint on retention is not story quality — it is <strong>the gem economy: every message costs gems, on every plan</strong>.</p>
+    <div class="method" aria-label="How claims are labelled in this report">
+      <span class="chip"><span class="sw v"></span><b>A · Verified platform data</b> official Tipsy pages &amp; a signed-out live check, 10 Dec 2026</span>
+      <span class="chip"><span class="sw c"></span><b>B · Community / tested reviews</b> independent testers, store reviews, ad-library analysis</span>
+      <span class="chip"><span class="sw i"></span><b>C · Inference</b> labelled synthesis drawn from A + B</span>
+    </div>
+    <p class="src">No account was created and no sign-in was performed for this research. Where sources conflict — above all on the audience's gender split and on revenue — the conflict is shown, not averaged away. Pricing could not be verified live: the Subscribe page renders blank when signed out.</p>
+  </header>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">~$11M</div><div class="l">estimated revenue / month</div><div class="s">Airbridge, Oct 2026 (B) — up from $510K in Dec 2025, +2,114% in 291 days. Appfigures via Decrypt puts H1 2026 at $15.2M, #2 in romantic/NSFW companions behind Zeta ($33M). Estimators differ; do not average them.</div></div>
+    <div class="kpi"><div class="n">348.6K</div><div class="l">chats — top card on the live feed</div><div class="s">Ren Keegan, boxer in a fake-dating story — verified live on the For You feed, 10 Dec 2026 (A). The top three cards are all male romantic leads.</div></div>
+    <div class="kpi"><div class="n">~441K</div><div class="l">downloads / month</div><div class="s">Airbridge, Oct 2026 (B). Web traffic adds ~2.3M visits/month with an unusually deep 9–13 minutes and 8–11 pages per visit.</div></div>
+    <div class="kpi"><div class="n">33%</div><div class="l">of review mentions are about gems</div><div class="s">Gem pricing &amp; economy is the #1 complaint cluster (Hyperscale, 1,152–1,226 App Store reviews, Sep 2026, B) — ahead of memory loss and filters.</div></div>
+  </div>
+
+  <nav class="toc" aria-label="Sections">
+    <div class="row">
+      <a href="#audience">1 · Audience</a>
+      <a href="#wants">2 · What they want</a>
+      <a href="#engages">3 · What engages</a>
+      <a href="#complaints">4 · Complaints &amp; churn</a>
+      <a href="#trends">5 · Trends 2025–26</a>
+      <a href="#playbook">6 · Creator playbook</a>
+      <a href="#creation">7 · Creating on Tipsy</a>
+      <a href="#open">Open questions</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </nav>
+
+  <!-- 1 AUDIENCE -->
+  <section id="audience">
+    <div class="sec-head"><span class="sec-num">§1</span><h2>Who the audience is</h2></div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Age — the paying audience skews 18–34 (B)</h3>
+        <div class="prop">
+          <div class="lab"><span>Share of Meta ad spend by age</span><span>Airbridge, Oct 2026</span></div>
+          <div class="bar" role="img" aria-label="Age 25 to 34 takes 41.9 percent of Meta ad spend, 18 to 24 takes 23 percent, 35 to 44 takes 21 percent, the rest is 45 plus"><i class="a" style="width:41.9%"></i><i class="b" style="width:23%"></i><i class="c" style="width:21%"></i></div>
+          <div class="legend"><span><span class="sw v"></span>25–34 · 41.9%</span><span><span class="sw i"></span>18–24 · 23%</span><span><span class="sw c"></span>35–44 · 21%</span><span>45+ · ~14%</span></div>
+        </div>
+        <p>Beacons' creator-mention audience (people posting about Tipsy — <strong>creators, not users</strong>) is similar: 18–24 35%, 25–34 39%, 35–44 16%. The platform is 18+ in its terms; Google Play rates it Mature 17+.</p>
+        <p class="src">This is ad-spend targeting — who Tipsy pays to reach — which is the best available proxy for who it believes pays.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gender — conflicting; read it as a range, not a number (B)</h3>
+        <div class="prop">
+          <div class="lab"><span>Meta ad spend targeting</span><span>Airbridge, Oct 2026</span></div>
+          <div class="bar" role="img" aria-label="74.3 percent of estimated Meta ad spend targets women, 24 percent targets men"><i class="a" style="width:74.3%"></i><i class="b" style="width:24%"></i></div>
+          <div class="legend"><span><span class="sw v"></span>Women · 74.3% of spend</span><span><span class="sw i"></span>Men · 24%</span></div>
+        </div>
+        <p>But Similarweb's <em>web visitors</em> flip between snapshots: <strong>Apr 2026: 64.2% male / 35.8% female; Jul 2026: 54.4% female / 45.6% male</strong> — different months and samples, likely mixing web-only, search and app-funnel traffic. On-camera ad presenters are female 18–24 in 48 of 61 tagged castings (Hyperscale, Sep 2026), and the top ad copy is an “AI boyfriend who remembers your preferences” (8 of the top 13 ads).</p>
+        <p><strong>Inference (C):</strong> the paying, romance-led core is predominantly women 18–34 — that is who the money is spent to acquire and who the creative speaks to — while the broader web audience is mixed and includes a large male / anime-fandom segment. Do not present “Tipsy users are X% female” as fact.</p>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>Geography — US first, Germany second, Spanish underserved (B)</h3>
+        <table>
+          <tr><th>Country</th><th class="n">Share of web visits</th></tr>
+          <tr><td>United States</td><td class="n">21.5%</td></tr>
+          <tr><td>Germany</td><td class="n">18.8%</td></tr>
+          <tr><td>Mexico</td><td class="n">6.6%</td></tr>
+          <tr><td>Spain</td><td class="n">6.4%</td></tr>
+          <tr><td>Russia</td><td class="n">5.6%</td></tr>
+        </table>
+        <p class="src">Similarweb / Toolify / HypeStat, Oct–Nov 2026: ~2.3M monthly visits, ~76.5K visitors/day. Modelled Meta reach is more US-concentrated (63.3% US, then Poland, France, UK, Italy).</p>
+        <p><strong>Spanish is the clear #2 language — and a gap.</strong> Only 2% of winning Meta ads are Spanish (a gap Hyperscale flags), yet Spanish dominates Facebook comment threads, invite-code spam and creator posts. Mexico is #1 or #2 in creator-audience geography (Beacons: Mexico 20%, US 18% for creators mentioning Tipsy in the last 30 days — again, creators, not users).</p>
+      </div>
+
+      <div class="card">
+        <h3>Devices &amp; discovery — creator-led, not search-led (A+B)</h3>
+        <p><strong>Platforms:</strong> web (tipsy.chat), iOS and Android apps, plus RuStore. Google Play shows &gt;1M installs (~5.4M per AppBrain, Dec 2026); the app is 223.5 MB. <strong>The iOS App Store listing was removed around 21 Oct 2026</strong> and was still absent on 7 Dec 2026 in US/UK/CA/AU/DE checks — see §5. Installed iOS copies and the web app in Safari still work.</p>
+        <p><strong>Discovery:</strong> direct traffic dominates the web — 72.5% direct, 15.6% organic search, 7.5% social organic (Toolify). Acquisition is creator-led: 883 active Meta ads (Oct 2026, 29.4× the Lifestyle median); all 13 sampled TikTok creators post personal promo codes (“use my code for 100 free gems”, 24–48h deadlines); 129 creators have mentioned Tipsy all-time on Beacons (34 in the last 30 days to 10 Dec 2026; busiest month Nov 2026, 58 posts).</p>
+        <p><em>Inference:</em> users arrive via a POV/skit video or an ad showing in-app chat — not via searching for “AI chatbot”.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>Free vs paying — a subscription does not buy unlimited chat (B)</h3>
+      <p><strong>Free:</strong> download free; earn gems via daily check-in (~50 gems/day in most reports; 10–50 in Hyperscale's review sample), missions/tasks and events; 3 role cards (user personas) and 3 inspirations; <strong>all models are pay-per-message</strong>; images/video carry a watermark and the standard queue; no pinned memory.</p>
+      <table>
+        <tr><th>Tier (US App Store prices, Oct–Nov 2026)</th><th class="n">$/mo</th><th class="n">$/yr</th><th class="n">Blue gems / mo (approx.)</th></tr>
+        <tr><td>Get a Taste</td><td class="n">$4.90</td><td class="n">$46.90</td><td class="n">~1,200</td></tr>
+        <tr><td>Standard</td><td class="n">$14.90</td><td class="n">$94.90</td><td class="n">~4,000</td></tr>
+        <tr><td>Premium</td><td class="n">$44.90</td><td class="n">$299</td><td class="n">~15,000</td></tr>
+        <tr><td>Deluxe (mentioned in Tipsy's subscription FAQ)</td><td class="n">not seen</td><td class="n">—</td><td class="n">~30,000</td></tr>
+      </table>
+      <p class="src">Not verifiable live signed-out: the Subscribe page renders blank without login, and Omoi notes prices are hidden signed-out. Standard's ~4,000 gems was verified in a test account; the other allowances are approximate. Annual discounts run ~20–47%. Gem packs run $1.49–$199.</p>
+      <p><strong>The key structural fact:</strong> every message costs gems on every plan. Blue (subscription) gems expire at month-end and reset; red (bought/earned) gems never expire; blue is spent first. <strong>Creator economy:</strong> creators earn gems when others chat with their characters/worlds (AdultAICompanions; an AppBrain reviewer calls creator rewards “generous”), plus event coin prizes (§7) and referral codes worth up to $50 in Chartjump's account of the creator programme.</p>
+    </div>
+  </section>
+
+  <!-- 2 WANTS -->
+  <section id="wants">
+    <div class="sec-head"><span class="sec-num">§2</span><h2>What they want: tropes, archetypes, dynamics</h2></div>
+    <p>The strongest evidence is the live For You feed itself, checked signed-out on 10 Dec 2026 (A). Its first screen is dominated by male romance leads — mostly realistic/anime-art men — with chat counts displayed. The pattern (C, from A+B): the highest counts are <strong>not</strong> a generic “boyfriend”. They are <strong>a specific man + a specific forced-proximity conflict + a question the user must answer</strong>. The homepage's own quick tabs say the same: For You / Magical / Scenario / Protective / Mafia.</p>
+
+    <div class="chart-card">
+      <h3 style="margin-top:0">What the live feed and the ads actually push</h3>
+      <div class="chart-tools" role="group" aria-label="Chart view">
+        <button type="button" id="btn-feed" aria-pressed="true">For You feed — chats</button>
+        <button type="button" id="btn-ads" aria-pressed="false">Ad buyer personas</button>
+      </div>
+      <div id="chart-host"></div>
+      <p class="src" id="chart-note">Source: tipsy.chat For You feed, verified live 10 Dec 2026, signed out, Limitless off — a single snapshot. Bars start at zero; values are displayed chat counts.</p>
+    </div>
+
+    <h3 style="margin-top:28px">The feed, grouped by the trope that carries it — verified live, 10 Dec 2026</h3>
+
+    <div class="trope"><h3>Fake dating / arranged marriage — forced proximity with a contract <span class="tagpill">Top of feed</span></h3><p><b>Ren Keegan</b>, boxer, fake dating, rich runaway × broke fighter — <b>348.6K chats</b>, the highest on the row · <b>Arkana</b>, ex-lover, arranged husband — 31.4K · <b>Daile Rivera</b>, “My bully is secretly my Husband” — 149.4K</p></div>
+    <div class="trope"><h3>Athlete / boxer — physical stakes, soft centre</h3><p><b>Jake Simmons</b>, Boston College hockey alternate captain — <b>305K</b> · Ren Keegan again at 348.6K: the two biggest cards on the feed are both sportsmen in a conflict, not models in a portrait.</p></div>
+    <div class="trope"><h3>Cold CEO / mafia — power that is gentle only with you</h3><p><b>Caleb</b>, “gentle to you, cold CEO” — <b>205.3K</b> · <b>Leone Ferrari</b>, mafia heir — 90.5K. The whole pitch fits in one line: cold to the world, soft for {{user}}.</p></div>
+    <div class="trope"><h3>Vulnerability &amp; devotion — the emotional outlier</h3><p><b>Harris: Sight</b>, “Will you stay when his vision goes?” — best friend / husband, tattoo artist — 53.5K · <b>Soren Vaelith</b>, amnesia awakening — 71K. A stakes question, not a body, does the selling.</p></div>
+    <div class="trope"><h3>Fantasy / supernatural men</h3><p><b>Kaz Wilder</b>, fantasy Void Spellblade — 50.7K · <b>Jared Cunningham</b>, lead guitarist from a religious Mormon family — 59K · <b>The Black Benediction</b>, Fem POV, 1786 Germanic village — 8,265 · <b>The Runaway Prince</b> / lovesick match — 5,870</p></div>
+    <div class="trope"><h3>Group / scenario cards punch above single cards</h3><p><b>Zombie Apocalypse</b> group — <b>122.3K</b>. Multi-character stories and worlds get their own event category and their own prizes (§7).</p></div>
+    <div class="trope"><h3>Female characters — present, but lower on this feed</h3><p><b>Yuna</b>, 2.5m-tall wolf wife — 33.8K · <b>Shi'niqua 'Shy' Williams</b>, best-friend matchmaker — 8,459 · <b>Seraphina Valemont</b>, female vampire — 3,724, the <em>lowest</em> count on the row · <b>Utsuho</b>, spirit of emptiness — 1,673 · <b>Evan the Healer Next Door</b> — 10.6K · <b>Aoi Jin</b>, childhood friend — 381 · <b>Kanzaki Renou</b> — 6,285</p></div>
+
+    <div class="grid2" style="margin-top:18px">
+      <div class="card">
+        <h3>Male vs female characters (A+B+C)</h3>
+        <p><strong>Male characters are the commercial lead.</strong> The feed, the ads, the “AI boyfriend” copy, the top chat counts and the Halloween event's separate Male/Female/Multiple Top-10 categories all point the same way. Male archetypes that repeat: possessive/protective dominant (mafia, CEO, vampire, prince), cold-outside/soft-inside (tsundere CEO, boxer), jealous ex / arranged husband, athlete, single dad, best friend's brother, bully, fantasy warrior/mage.</p>
+        <p><strong>Female characters</strong> exist — vampire queen, wolf wife, best-friend matchmaker, yandere/tsundere anime girls — and the creator guide's own examples are largely female (a Nagatoro-style bully girl, a motherly dragon). But on the live feed they sit at markedly lower counts than the top men: 3.7K–33.8K vs 90K–349K.</p>
+        <p><strong>Inference:</strong> a new creator chasing engagement should lead with a male romantic lead; a female character needs a sharper hook — monster/non-human, yandere, or a strong fandom tie — to compete. AnyPOV / Female POV / Male POV, MLM and WLW tags exist (A) and LGBTQ+ options are praised in Play reviews — but AdultAICompanions reports LGBTQ+ terms were blocked for a time in 2026, so treat inclusive tagging as supported but filter-sensitive (§4).</p>
+      </div>
+      <div class="callout">
+        <h3>Popular vs ignored</h3>
+        <p><strong>Popular:</strong> a recognisable trope in the title/tagline, a visual that reads instantly at card size (HD, anime/realistic, face-forward), a greeting that drops the user <em>into</em> a scene with a decision, example dialogue that proves voice, and a world/story with rules so long chats don't drift.</p>
+        <p><strong>Ignored:</strong> a generic name (“Alex”) with a thin description, a one-line “Hello, how are you?” greeting, no example dialogue, a low-res/blurry or watermarked/stolen image — or a Limitless character that is only sexual, with no premise. The official guide says exactly this about names and greetings (A).</p>
+        <p><strong>Romance + drama first:</strong> pure NSFW without a story frame is not what the top of the feed sells — NSFW is the Limitless escalation, not the pitch.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>The platform's own tag list is the genre map (A, live Create page)</h3>
+      <p style="margin-bottom:6px">Action · Anime · AnyPOV · Best Friend · Cheating · Crime · Delinquent · Demon · Enemy to Lovers · Fan-made · Female POV · Femboy · Feral · Fictional · Furry · Game · Hero · Historical · Horror · Kuudere · LGBTQ+ · Lore · Mafia · Magical · Male POV · Married Partner · MLM · Monster · Multiple · Muscle · Mystery · Non-human · OC · Omegaverse · Protective · Realistic · Romantic · RPG · Scenario · Tsundere · Twins · Vampire · Vanilla · Villain · Wholesome · WLW · Yandere</p>
+      <p class="src">Tipsy's own copy pitches the platform for “fanfiction writing, anime fans, novel lovers, and AI boyfriend fantasies” (A). Ad-creative evidence (B, Hyperscale, 111 surviving ads): the #1 buyer persona is now <strong>Possessive Drama Romance Fan (44 ads)</strong>, ahead of Fandom Character Chaser (35) and Lonely Nightly Companion Seeker (24). The dominant hook is possessive/jealousy drama in ~20-second faceless app-footage videos (43/111) — “Yo, who the fuck you texting? Are you cheating on me?”, “Stop looking at them and start talking to me. I've been waiting for you all night”, “From a soft ‘puppy’ who hugs you tight to a ‘wolf’ who won't let you leave his sight.”</p>
+    </div>
+  </section>
+
+  <!-- 3 ENGAGES -->
+  <section id="engages">
+    <div class="sec-head"><span class="sec-num">§3</span><h2>What engages them</h2></div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>The greeting: a scene, a power dynamic, a demand</h3>
+        <p>The Opening field allows <strong>0/20,000 characters</strong>, and the official guide is explicit: “greetings of moderate length, with narration and dialogue, often get more likes.” Formatting is part of the craft: <code>*narration*</code>, <code>"dialogue"</code> (read aloud in the character's voice), <code>'inner thoughts'</code> (not voiced), <code>{{user}}</code> for the user's name, and an embedded image <code>![alt](url)</code> in the greeting.</p>
+        <blockquote>“*The door creaked open slowly.* "Welcome, {{user}}," *she said warmly.* 'I wonder if they know the secret,' *she thought to herself.*”
+          <div class="who">The Creator Guide's beginner example (A) — narration, voiced dialogue and an unvoiced thought in three lines.</div>
+        </blockquote>
+        <p style="margin-top:12px">The guide's advanced example goes further: Xander Morvain, a vampire heir in a long dorm-room confrontation that establishes dominance, sets a task (“guard me while I sleep”) and a threat (“consequences”) before asking anything. <em>Inference:</em> the winning pattern is <strong>scene + power dynamic + immediate demand/question</strong> — not a greeting that asks “what do you want to do?”</p>
+        <p class="src">First-message hooks that survive in ads open with jealousy, a 3am text, or a direct challenge (“POV: My man. Still awake?” / “Oh my god, it's 3:00am… maybe I should text my AI boyfriend”). On-platform, the top cards' taglines are questions or provocations: “WILL YOU STAY WHEN HIS VISION GOES?”, “My bully is secretly my Husband”, “Careful, love… I might pull you in~”. Practical rule: put the conflict in the tagline (0/110 chars, A) and the first decision in the opening's last line.</p>
+      </div>
+
+      <div>
+        <div class="card">
+          <h3>Personality + example dialogue: 700–800 tokens, total (A)</h3>
+          <p>That is the Creator Guide's target for personality + example dialogue combined (~525–600 words), with at least 500 characters across personality + greeting + example dialogue. Too few tokens = flat and interchangeable; too many = short-term memory loss. The Background field itself allows 0/1,000,000 characters — <strong>the limit is not the constraint; token discipline is</strong>.</p>
+          <p><strong>Example dialogue is where voice is taught.</strong> Field: 0/20,000, under More Settings. Format each line <code>{{char}}:</code> / <code>{{user}}:</code>. The guide: <strong>250–350 tokens</strong> of example dialogue “tend to produce better results” (going from 170→290 tokens showed noticeable grammar/flow improvement). It reinforces pet names, lore items and phrases, shapes personality, and teaches the bot what the user likes/dislikes — but it does <em>not</em> teach accent, speaking style, response length or emotional reactions. Always include at least one grammatically clean exchange; poor grammar degrades output.</p>
+          <p>Weight traits with <code>()</code> to emphasise and <code>[]</code> to suppress; combine related traits rather than writing “sexy” once — the guide's own example is that “big boobs, curves, desire, cute lips” amplifies more than “sexy” alone. Show, don't tell; avoid adverbs; give the bot concrete context to riff on.</p>
+        </div>
+        <div class="card" style="margin-top:14px">
+          <h3>Roleplay is the product; companionship is the ad promise; NSFW is the Limitless lane</h3>
+          <p><strong>Roleplay/story is the core:</strong> “Live Your Story”, ScenePlay, Worlds, multi-character stories. Praise in reviews centres on AI quality/storytelling (12% of mentions) and engagement/immersion (10%): “like living out their own story”, “collaborative novels”.</p>
+          <p><strong>Companionship is the ad promise:</strong> “always there”, “text him anytime; he replies fast, stays sweet”, “he remembers your preferences… always there to listen, free from judgment” — the loneliness / 3am-text angle is the second-largest ad persona (24 ads).</p>
+          <p><strong>NSFW is not the default:</strong> Limited (SFW) is the default rating; Limitless characters are hidden unless the toggle is on (on iOS, enabled via a web account). The guide's token advice is blunt: “If your bot is for NSFW purposes and primarily used for sex, extensive lore isn't necessary” (A) — keep NSFW cards lean and voice-forward, and put the lore budget into story cards.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3>World Book, “rulebook”, memory, media — what actually exists on Tipsy</h3>
+    <div class="meter-row">
+      <div class="meter"><div class="big">0/10</div><div class="of">World Book entries per Story/Character</div><p class="src" style="margin-top:6px">Upload JSON + Reference Existing, verified live (A). Contrary to one 2026 review (LustFind) claiming “no lorebook system” — the World Book is central to Tipsy's model.</p></div>
+      <div class="meter"><div class="big">None</div><div class="of">dedicated Rulebook field</div><p class="src" style="margin-top:6px">The rulebook function is distributed across Background, Reply Settings and World Book entries — see the card below. There is no native meter UI in the create form observed.</p></div>
+      <div class="meter"><div class="big">~80</div><div class="of">gems per in-chat image (B)</div><p class="src" style="margin-top:6px">Priority queue and watermark-free images are paid-tier perks; short generated video clips cost “noticeably more” than stills.</p></div>
+    </div>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>World Book — the canonical store for state</h3>
+        <p>Worlds group several characters in one setting with shared lore (B). Story Background placeholder (A): “Define your story's setting, characters, and key relationships. Add plot ideas, custom prompts, or rules.” Character Background placeholder: “add custom prompts, stories, rules, or upload a script/novel.”</p>
+        <p><em>Inference:</em> treat the World Book as the canonical store for names, places, magic/system rules, factions and <strong>relationship state</strong> — and keep entries keyword-addressable and short. Long, undifferentiated lore competes with personality tokens (the guide's token warning).</p>
+      </div>
+      <div class="card">
+        <h3>The “rulebook” is a paste job, not a field (A+B+C)</h3>
+        <p>There is <strong>no separate Rulebook object</strong> in the live form. The function is distributed across: <strong>(1) Background</strong> — “custom prompts, stories, or rules”; <strong>(2) Reply Settings 0/2,000</strong> — “message length, level of detail, narrative format, tone, and writing style… how the character speaks, writes, and reacts”; <strong>(3) World Book entries</strong>; <strong>(4) Conversation Style</strong> — Default / Safe for Work / Romance; and <strong>(5) in-chat systems</strong> — relationship levels, diaries, story moments, pinned memory (B).</p>
+        <p><em>Inference for a creator shipping a rulebook:</em> ship it as a compact, paste-ready block for Background + Reply Settings (e.g. “always end with a choice / never narrate {{user}}'s actions / track Affection 0–100 and show it as …”), plus a matching World Book JSON — <strong>not</strong> as a separate file the platform will ingest as a “rulebook”. Meters must be written into the fiction.</p>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>Memory — the weakest link; design around it (B)</h3>
+        <p>There is an adjustable Max Memory Limit; the FAQ says free users can use up to 1M tokens on supported models, but cost rises with memory used and chat length — a single message was reported at 300 gems with memory up. <strong>Pinned memory</strong> (fix key facts/plot points) is Standard-tier and above only.</p>
+        <p>Reviewers report characters forgetting early events after ~a dozen story levels, a side character changing jobs between sessions on the free tier, and Facebook commenters reporting forgetting after 8K memory — even at 40K. <strong>Creator implication:</strong> do not rely on platform memory. Re-state the load-bearing facts — names, relationship status, the secret, the rule — in the Background/World Book and in the opening, and tell users in the Creator's Note to pin key facts and use the memory controls.</p>
+      </div>
+      <div class="card">
+        <h3>Images, voice, ScenePlay (A+B)</h3>
+        <p><strong>Images:</strong> up to 10 character images, a watermark toggle, a Dynamic Cover toggle, AI generation (Face Mimic / Style Mimicry parameters, AI Optimize, artistic styles) or upload at ≥768×1360 with upscale. A Reference Image (0/1) drives image/video/Interactive Cinema consistency. Intro video is optional, max 100MB. The guide explicitly recommends inserting an image in the greeting.</p>
+        <p><strong>Voice:</strong> a base voice is selectable from the library at creation; voice calls run in chat; ElevenLabs is the named provider (B). One App Store reviewer (Aug 2026) called it among the best voice experiences in an AI chat app.</p>
+        <p><strong>ScenePlay</strong> turns a chat into a choose-your-path story with generated visuals at each beat and suggested replies (B). AdultAICompanions found it keeps scenes on track but can feel rigid — and typing a free reply instead of picking a suggested option sometimes made the character restate its last message. Relationship levels, character diaries and story moments unlock as chats progress; reviewers single out relationship levels as the most game-like retention feature (B).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 COMPLAINTS -->
+  <section id="complaints">
+    <div class="sec-head"><span class="sec-num">§4</span><h2>What they complain about — and churn over</h2></div>
+    <p>Ranked by review-mention share (Hyperscale, 1,152–1,226 App Store reviews, Sep 2026) and tested-review findings (B). Store ratings tell the same story: AdultAICompanions (Oct 2026) rated the App Store 4.6★ (~12K ratings) and Google Play 4.1★ (~52K); by Dec 2026 AppBrain shows Play at <strong>3.64★ (63,949 ratings)</strong> — a falling rating, consistent with the gem and memory complaints.</p>
+    <ol class="rank">
+      <li><span class="no">1</span><div><h3>Gem pricing &amp; economy — 33% of mentions; monetisation/subscription value 23%</h3><p>“10–80 gems per reply”; free daily gems (10–50) “run out after 1–3 messages”; Premium ($44.90) reviewers report emptying the allowance in days — “$45 and still cannot keep playing”; “paywall wrapped in a chat app”. Airbridge: 27.5% of the latest 200 US reviews mention price/trial/subscription, 19 of those negative. Failed replies during outages are not always refunded (B). <strong>This is the #1 churn driver.</strong></p></div></li>
+      <li><span class="no">2</span><div><h3>Memory loss &amp; repetition</h3><p>Memory/consistency is 6% of mentions but pervasive in text reviews. Repetition is “the main writing flaw” (AdultAICompanions): characters restate the last message, loop in ScenePlay, forget plot points, change side-character facts. And regenerating costs gems — so the fix itself is metered.</p></div></li>
+      <li><span class="no">3</span><div><h3>Filters / moderation — 4% of mentions, high intensity</h3><p>“Content filters block or restrict messages even without violations”; ~1-in-5 adult scenes refused or softened on stronger models in testing; LGBTQ+ terms reportedly blocked for a time; mature RP “much more restricted” since a recent update (Play review, Nov 2026). The formal contradiction fuels distrust: the Terms/Community Guidelines (2 Sep 2026) prohibit pornographic content outright, while Limitless mode permits adult RP.</p></div></li>
+      <li><span class="no">4</span><div><h3>Model inconsistency</h3><p>Several models at different gem prices (cheap 3–12 gems, strong 20–40 before memory); “output quality changes noticeably by model”, “trial and error until one clicked”; providers named: Google, AWS, xAI, OpenAI. Users ask for a stable recommended model per character — the Creator's Note field (0/2,000) exists for exactly this (A: “share roleplay advice, model recommendations, or chat guidelines”).</p></div></li>
+      <li><span class="no">5</span><div><h3>Pricing opacity</h3><p>No public price page; prices hidden signed-out; allowances not printed in the official FAQ; gem cost per message unpublished and variable by model, chat length, memory and reply length (the FAQ's own words, via Omoi/AdultAICompanions). Users cannot budget.</p></div></li>
+      <li><span class="no">6</span><div><h3>Billing &amp; technical</h3><p>Upgrades showing as double charges (the FAQ warns), gems lost to outages, subscriptions failing to deliver gems — and the Play rating slide from 4.1★ to 3.64★ by Dec 2026.</p></div></li>
+    </ol>
+    <p style="margin-top:14px"><strong>What users ask for (B+C):</strong> unlimited / flat-price messaging (competitors offer it), cheaper or free regeneration, better and cheaper memory with pinned memory on the free tier, stable NSFW rules — and a return to the App Store. The positive counterweight: praise for storytelling quality, character variety, creator freedom, frequent updates, an active Discord and responsive support.</p>
+  </section>
+
+  <!-- 5 TRENDS -->
+  <section id="trends">
+    <div class="sec-head"><span class="sec-num">§5</span><h2>Trends, 2025–2026</h2></div>
+    <div class="tl">
+      <div class="ev"><div class="when">Dec 2025 → Oct 2026</div><h3>Explosive growth</h3><p>Tipsy: $510K/month (Dec 2025) → $11.3M/month (Oct 2026) per Airbridge; ~500K daily users and ~$17M/month per Sensor Tower via RolePlaya (Aug 2026) — different estimators, do not average them. The wider market: 337 revenue-generating companion apps, 128 launched in 2025 (Appfigures via TechCrunch); H1 2025 $82M (+64% YoY); H1 2026 romantic/NSFW $162.8M <em>and</em> general/PG companions $164.8M — the non-adult side is marginally bigger, undercutting “this market is just porn”. Q1 2026 (Sensor Tower): 12× Q1 2023 revenue; Americans spent 705M hours on companion apps in Q1 2026 vs ~280M on dating/social-discovery apps.</p></div>
+      <div class="ev"><div class="when">Jul–Sep 2026</div><h3>Possessive dark romance overtakes fandom</h3><p>On Tipsy, Possessive Drama Romance Fan (44 ads) passed Fandom Character Chaser (35) between Jul–Sep 2026 (Hyperscale). BookTok “book boyfriend” tropes — mafia, vampire, arranged marriage, enemies-to-lovers — are the creative engine. Spanish-language demand is large and underserved by ads (2% of winners).</p></div>
+      <div class="ev"><div class="when">2026</div><h3>From chat window to micro-drama / multimodal story</h3><p>The direction of travel: AI companions becoming “a small studio that makes the show and then lets you talk to the cast” — scripted vertical episodes (&lt;2 min), recurring characters, chat opening when the episode ends (Aimojo, Nov 2026; Candy Shorts US searches 260/month in May → 60,500 in Sep 2026; Omdia puts micro-drama at $11B in 2025 → $14B in 2026). Tipsy's own version: ScenePlay, Interactive Cinema, generated images/video and voice calls in one flow, Dynamic Cover, intro video.</p></div>
+      <div class="ev"><div class="when">~21 Oct 2026</div><h3>Platform risk becomes the story — Tipsy leaves the App Store</h3><p>Apple removed Tipsy, PolyBuzz, Chai, Zeta, Linky, EVA AI and Talkie from the App Store from mid-Oct 2026 (Tipsy ~21 Oct, last seen listed 11 Oct; still absent in 2–7 Dec 2026 checks). Apple rewrote Guideline 1.2 on 16 Oct 2026 (AI intimate imagery, bait-and-switch 2.5.19) and on 2 Nov announced 18+ ratings for romantic/sexual companions (deadline 12 Jan 2027). <strong>Apple has not named Tipsy specifically and Tipsy has issued no public statement — do not attribute a reason.</strong> Web/Android remain the fallback; RolePlaya's founder (an ex-#1 PolyBuzz creator) explicitly built web-only to avoid store removal. One source (Isekaizero, Nov 2026) says the original Google Play listing 404'd, while AppBrain/AdultAICompanions show an Android app updated 28 Nov 2026 — <strong>an unresolved discrepancy; treat Android availability as “working per most sources, listing/publisher unclear”</strong>.</p></div>
+      <div class="ev"><div class="when">Oct 2026</div><h3>Character.AI files for Chapter 11; lorebooks become table stakes</h3><p>Per SoftwareOK's market roundup, Character.AI filed for Chapter 11 in Oct 2026 — while launching a Lorebook (Jul 2026, (c.ai)+ first). Lorebooks/worldbooks are becoming table stakes across platforms, which validates Tipsy's World Book emphasis. Meanwhile competitors increasingly sell <em>flat</em> unlimited text (Omoi, RolePlaya, Candy AI, JOI AI) — Tipsy's per-message gems are now a competitive disadvantage and its most-complained-about feature.</p></div>
+    </div>
+
+    <div class="grid2" style="margin-top:20px">
+      <div class="card"><h3>Rising — inference from the evidence (C)</h3><ul class="tight"><li>Possessive/protective male romance; mafia / vampire / arranged-marriage dark romance</li><li>Multi-character worlds and group RP</li><li>ScenePlay / cinematic stories</li><li>Voice and video inside the chat flow</li><li>Spanish-language content</li><li>Creator referral-code marketing</li><li>Seasonal event characters (Halloween; the Advent Calendar runs Dec 10–25, live on the homepage)</li></ul></div>
+      <div class="card"><h3>Declining / risky — inference from the evidence (C)</h3><ul class="tight"><li>Generic “hello, I'm your AI girlfriend” cards with no scenario</li><li>Pure-NSFW cards with no story frame — filter-sensitive and low-retention</li><li>iOS-only distribution assumptions</li><li>Thin cards that rely on the model to invent the world — they read as “flatter and more interchangeable” to reviewers</li></ul></div>
+    </div>
+  </section>
+
+  <!-- 6 PLAYBOOK -->
+  <section id="playbook">
+    <div class="sec-head"><span class="sec-num">§6</span><h2>The creator playbook, ranked by impact</h2></div>
+    <p>Ranked by evidence strength × likely impact. All twelve are inference (C) built on the A+B evidence above, unless marked (A). In one line: <strong>a striking male lead + a conflict-loaded tagline + a moderate-length, scene-setting, in-medias-res greeting with narration, dialogue and a hook/question + 250–350 tokens of example dialogue + a worldbook that pins names, rules and relationship state</strong> — published as Limitless (if 18+), tagged precisely, and promoted as a TikTok/POV skit with a referral code.</p>
+    <div class="play">
+      <div class="step"><div class="rank">1</div><div><span class="impact high">Strongest signal</span><h3>Lead with a male possessive/protective romantic lead in a forced-proximity conflict</h3><p>Mafia heir, cold CEO, boxer/athlete, vampire, prince, arranged/fake husband, bully-secretly-husband, single dad, best friend's brother. The live feed's top three are all men in exactly this mould (348.6K, 305K, 205.3K chats). Female/non-human leads can work — the wolf wife reached 33.8K — but start male unless you have a fandom edge.</p></div></div>
+
+      <div class="step"><div class="rank">2</div><div><span class="impact high">High impact · (A)</span><h3>Make the tagline the hook</h3><p>110 characters, shown on the card. Formula: [Trope] + [conflict] + [question/stakes]. Avoid “A kind AI boyfriend who loves you.”</p><div class="formula">“My bully is secretly my Husband” · “Will you stay when his vision goes?” · “You're rich, stubborn, and running from your parents' plans. He's broke, beaten, and fighting for a living.”</div></div></div>
+
+      <div class="step"><div class="rank">3</div><div><span class="impact high">High impact · (A)</span><h3>Write a moderate-length, in-medias-res greeting with a decision</h3><p>Narration + dialogue + one demand/question; use <code>{{user}}</code>; end on something the user must answer or do — the Xander Morvain pattern in §3. Add a greeting image (A). Do not open with “Hello, how are you?” or a lore dump.</p></div></div>
+
+      <div class="step"><div class="rank">4</div><div><span class="impact high">High impact · (A)</span><h3>Spend the token budget where the guide says it pays</h3><p>700–800 tokens for personality + example dialogue; 250–350 of those tokens on example dialogue. Write 2–3 clean <code>{{char}}:</code>/<code>{{user}}:</code> exchanges that demonstrate pet names, catchphrases, how he escalates and flirts, and how he reacts to defiance — this is what teaches voice. Keep the total Background focused; if the card is NSFW-first, keep lore lean (A).</p></div></div>
+
+      <div class="step"><div class="rank">5</div><div><span class="impact high">High impact · (A+C)</span><h3>Ship a World Book + a pasted rulebook, not a lore dump</h3><p>World Book (0/10, Upload JSON): entries for the setting, the secret, each side character, the magic/system rules, and <em>relationship state</em> (e.g. “Affection”, “What he knows about {{user}}”). Put the rules of the game in Background/Reply Settings: response length, “never speak for {{user}}”, “end each reply with a choice or a question”, “track X and show it”, “stay in scene”. This is the closest Tipsy has to a rulebook/meter system — there is no native meter UI (A).</p></div></div>
+
+      <div class="step"><div class="rank">6</div><div><span class="impact high">High impact · (A+B)</span><h3>Use the image as the click</h3><p>HD (≥768×1360), face-forward, trope-readable at card size, no watermark/stock look; use Create Avatar / Face Mimic + Upscale; add a Reference Image for generation consistency; consider a Dynamic Cover and an intro video (≤100MB) for top cards. The guide: “a high-definition image is conducive to your character getting more exposure and more likes” (A).</p></div></div>
+
+      <div class="step"><div class="rank">7</div><div><span class="impact med">(A+B)</span><h3>Publish as Limitless if the character is 18+ romantic/sexual — and choose once, correctly</h3><p>The rating is final at creation; Limited cards will not surface to Limitless browsers, and Limitless cards are hidden by default. Mind the filter risk (§4): keep public text — image, tagline, description, example dialogue — within Limitless public-content rules: no minors, no explicit nudity or sex acts in <em>public</em> fields.</p></div></div>
+
+      <div class="step"><div class="rank">8</div><div><span class="impact med">(A)</span><h3>Tag precisely — max 10</h3><p>Use the live tag set: the trope (Enemy to Lovers / Mafia / Vampire), the dynamic (Protective / Tsundere / Yandere), the POV (AnyPOV / Female POV / Male POV), the format (Scenario / RPG / Multiple / Realistic / Anime) and the audience (Romantic / MLM / WLW / LGBTQ+ where true). Tags are the discovery system.</p></div></div>
+
+      <div class="step"><div class="rank">9</div><div><span class="impact med">(A)</span><h3>Write the Creator's Note as a user manual</h3><p>0/2,000 chars: the recommended model (users complain model choice is trial-and-error), memory/pinning tips, “best with Romance style / Sake V2”, content boundaries, and what to try first. This directly answers the #2 complaint cluster.</p></div></div>
+
+      <div class="step"><div class="rank">10</div><div><span class="impact med">(A+B)</span><h3>Build a Story/world, not just a card</h3><p>Multi-character worlds with shared lore + ScenePlay give longer sessions, relationship-level progression and repeat visits; the Halloween event rewards are split Male/Female/Multiple, and group cards (Zombie Apocalypse, 122.3K) punch above single cards. A world also gives you 20 character slots to cross-promote.</p></div></div>
+
+      <div class="step"><div class="rank">11</div><div><span class="impact med">(B)</span><h3>Promote off-platform like Tipsy's own creators</h3><p>A 20–50-second POV/skit video — jealousy hook, app footage, no face needed; the top ad format is faceless — with a personal referral code and a deadline. TikTok first, a Spanish version second (2% of winning ads vs large Spanish demand). Join the official Discord (linked on-site) for events; enter seasonal events (Halloween Top-10 paid 5,000–40,000 Coins; the Advent Calendar is live Dec 10–25, 2026).</p></div></div>
+
+      <div class="step"><div class="rank">12</div><div><span class="impact med">(B+C)</span><h3>Design for the gem economy</h3><p>Users ration gems, so long, meandering replies cost <em>them</em> money and cause churn. Use Reply Settings to keep replies tight and scene-forward, front-load the good material, and avoid forcing image/video generation every turn. A card that is fun in 10 cheap messages beats one that needs 50 expensive ones.</p></div></div>
+    </div>
+
+    <h3 style="margin-top:26px">Successful character patterns to copy (A, live 10 Dec 2026)</h3>
+    <div class="trope"><h3>Ren Keegan — Boxer, fake dating (348.6K)</h3><p>Rich runaway × broke fighter: class conflict + fake relationship + physical stakes.</p></div>
+    <div class="trope"><h3>Jake Simmons — Boston University collab (305K)</h3><p>College athlete, team/fandom frame, wholesome-competitive.</p></div>
+    <div class="trope"><h3>Caleb — “Just being gentle to you, cold CEO” (205.3K)</h3><p>Cold-to-world / soft-to-you, in one line.</p></div>
+    <div class="trope"><h3>Daile Rivera — “My bully is secretly my Husband” (149.4K)</h3><p>Enemies-to-lovers + secret marriage, a one-line premise.</p></div>
+    <div class="trope"><h3>Leone Ferrari — mafia heir (90.5K)</h3><p>Power, family, danger, protection.</p></div>
+    <div class="trope"><h3>Harris: Sight (53.5K)</h3><p>Disability/vulnerability stakes + a devotion question — emotional, not just sexual.</p></div>
+  </section>
+
+  <!-- 7 CREATION -->
+  <section id="creation">
+    <div class="sec-head"><span class="sec-num">§7</span><h2>How character creation works on Tipsy</h2></div>
+    <p>Verified live, signed-out, 10 Dec 2026 (A) on the Create page, plus the official Creator Guide (last updated 5 Sep 2026). A login modal (Google/Apple/email) appears; <strong>no sign-in was performed</strong>, so save/publish behaviour behind login is not verified live.</p>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Two modes (A)</h3>
+        <p><strong>Story</strong> — a multi-character story: Name 0/50, Background 0/1,000,000, World Book 0/10, Characters 0/20 (“Add at least 2 characters”), plus Intro/Tagline/Tags/Visibility/Rating.</p>
+        <p><strong>Character</strong> — a single character: Name 0/50, Gender (Male / Female / Non-binary), Background 0/1,000,000, World Book 0/10, Sound, Reference Image 0/1, More Settings.</p>
+        <p>The preview pane shows the default model as <strong>“Sake V2”</strong> (A). Other models named in directories — Top Pick V3, Sake Max, Sake Pro V2 — are B, unverified.</p>
+      </div>
+      <div class="warn">
+        <h3>No native PNG character-card import was observed (A+B)</h3>
+        <p><strong>There is no Character Card V2/V3 PNG import button</strong> on the live Create page. The only file imports are <strong>World Book → Upload JSON</strong> and <strong>Background → Upload TXT</strong>. Story mode has an “Import” button next to “Add” under Characters, but its destination/format could not be verified without signing in. A competitor migration page states “Tipsy has no export button, so you move things by copying” (RolePlaya, B) — consistent with the absence of an export/import card flow. Third-party tools (e.g. character-card-porter) claim to export Tipsy characters as PNG/JSON cards, but that is not a Tipsy-native feature.</p>
+        <p style="margin-bottom:0"><strong>Practical consequence:</strong> author in a portable master format (JSON character card + World Book JSON + TXT rulebook), then paste/upload the pieces into Tipsy's fields. Do not assume a PNG card will round-trip.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>Field-by-field limits (A, live)</h3>
+      <table>
+        <tr><th>Field</th><th>Limit / options</th></tr>
+        <tr><td>Character image</td><td>0/10 images; Watermark toggle (on by default in view); Dynamic Cover toggle; Create Avatar (AI generation)</td></tr>
+        <tr><td>Story / Character Name</td><td>0/50 chars</td></tr>
+        <tr><td>Background</td><td>0/1,000,000 chars; Upload TXT; placeholder: appearance, personality, background + “custom prompts, stories, rules, or upload a script/novel”</td></tr>
+        <tr><td>World Book</td><td>0/10; <strong>Upload JSON</strong>; Reference Existing; Preview/World Book tabs</td></tr>
+        <tr><td>Sound (Character)</td><td>Select Sound (voice library)</td></tr>
+        <tr><td>Reference Image (Character)</td><td>0/1; used for image/video/Interactive Cinema; the avatar is the fallback</td></tr>
+        <tr><td>More Settings (Character)</td><td>Conversation Style: Default / Safe for Work / Romance; Example Dialogues 0/20,000; Reply Settings 0/2,000</td></tr>
+        <tr><td>Intro — Description</td><td>0/100,000; publicly seen; <strong>“This text is not sent to AI and will not affect its replies”</strong></td></tr>
+        <tr><td>Intro — Opening (greeting)</td><td>0/20,000; <code>*narration*</code> / <code>"dialogue"</code>; HTML Styling toggle</td></tr>
+        <tr><td>Intro video</td><td>Optional, max 100MB</td></tr>
+        <tr><td>Tagline</td><td>0/110</td></tr>
+        <tr><td>Creator's Note</td><td>0/2,000</td></tr>
+        <tr><td>Tags</td><td>0/10 (live list in §2)</td></tr>
+        <tr><td>Visibility / Rating</td><td>Public / Private; Limited (SFW) / Limitless (18+) — Limitless hidden by default unless Limitless mode is on; the rating choice is final per character (B)</td></tr>
+        <tr><td>Confirmation</td><td>Checkbox: the character is an adult 18+ and does not infringe third-party rights</td></tr>
+        <tr><td>Actions</td><td>Draft Box / Reset / Save / Create (disabled until required fields are complete)</td></tr>
+      </table>
+    </div>
+
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>Mapping a Character Card V2/V3 onto Tipsy (A)</h3>
+        <table>
+          <tr><th>Card field</th><th>Tipsy destination</th></tr>
+          <tr><td>name</td><td>Name</td></tr>
+          <tr><td>personality + scenario</td><td>Background</td></tr>
+          <tr><td>first_mes</td><td>Opening</td></tr>
+          <tr><td>mes_example</td><td>Example Dialogues</td></tr>
+          <tr><td>tags</td><td>Tags</td></tr>
+          <tr><td>lorebook</td><td>World Book JSON</td></tr>
+        </table>
+        <p class="src">Lorebook/worldbook support (A): yes — World Book 0/10 per Story/Character, JSON upload, reference existing world books, and a World Book tab in Preview. No per-entry keyword UI was visible signed-out; the JSON is the mechanism.</p>
+      </div>
+      <div class="card">
+        <h3>Leaderboard: events, not a permanent ranking (A+B)</h3>
+        <p>No permanent public creator leaderboard was observed on the homepage (live tabs 10 Dec: For You / Magical / Scenario / Protective / Mafia). <strong>Event rankings exist instead</strong> — e.g. Halloween: Male/Female/Multiple Top 10, prizes 40,000 / 25,000 / 15,000 / 10,000 / 5,000 Coins (Multiple: 35,000 / 20,000 / 15,000 / 7,500 / 3,000), Staff Picks 20 × 4,000 Coins; ranking score = average interactions per user + average daily interactions + likes + favorites (A, official event page).</p>
+        <p class="src">Creators also earn gems when others chat with their bots (B) and referral-code rewards (B). “Coins” in the event page vs “gems” in the pricing pages — the two currencies' relationship is not documented in the sources read; <strong>do not conflate them</strong>.</p>
+        <h3>Content rules for public fields (A)</h3>
+        <p style="margin-bottom:0">18+ only; no minors (stated age or appearance), no nudity/private parts/sex acts in public fields, no graphic violence/blood, hate, illegal activity, disturbing content, insults, or sensitive political/religious/war/suicide content in public content. Unauthorised, low-quality or watermarked images and real-person photos are rejected. Major changes that reduce quality are barred for popular public characters. Note the ToS-vs-Limitless contradiction in §4.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPEN QUESTIONS -->
+  <section id="open">
+    <div class="sec-head"><span class="sec-num">?</span><h2>Could not verify — open questions</h2></div>
+    <div class="openq">
+      <ul class="tight" style="margin:0">
+        <li><strong>No native Character Card V2/V3 PNG import/export was found</strong> — only World Book JSON and Background TXT upload, plus an unverified Story-mode “Import” button. The exact import format, and whether a PNG card's embedded JSON is read, needs a signed-in check (not done).</li>
+        <li><strong>Pricing/allowances could not be verified live</strong> (the Subscribe page is blank signed-out; prices are hidden signed-out per Omoi). Tier allowances beyond Standard (~4,000) are approximate; the Deluxe price is unknown.</li>
+        <li><strong>The gender split of users is genuinely conflicting</strong> across sources (§1) — no single figure should be quoted.</li>
+        <li><strong>Android listing status is disputed:</strong> Isekaizero (Nov 2026) reports the original Play listing 404'd; AppBrain shows an Android app updated 28 Nov 2026. The iOS removal (~21 Oct 2026, still absent 7 Dec) is corroborated by three independent checks.</li>
+        <li><strong>“Coins” vs “gems”</strong> — event prizes vs chat currency; the relationship is undocumented in the sources read.</li>
+        <li><strong>tipsy.world</strong> — no source in this research confirmed its status or redirect; it is not used as a citation.</li>
+        <li><strong>Per-character chat/like counts over time, retention, and which models (Sake V2 vs others) perform best</strong> are not published by Tipsy; the live counts in §2 are a single snapshot (10 Dec 2026, For You feed, signed-out, Limitless off).</li>
+        <li><strong>Rulebook/meter mechanics have no native UI observed;</strong> the Background + Reply Settings + World Book implementation is inference from the live form's placeholders and the guide.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer id="sources">
+    <h3 style="margin-top:0">Sources</h3>
+    <p>Verified live (A) — read 10 Dec 2026, signed out, no login:</p>
+    <ol>
+      <li><a href="https://tipsy.chat/">tipsy.chat</a> — homepage, For You feed, chat counts, Advent Calendar banner</li>
+      <li><a href="https://tipsy.chat/create">tipsy.chat/create</a> — Story/Character create form, all field limits, tags, Conversation Style, Sake V2 preview</li>
+      <li><a href="https://tipsy.chat/creators-guide">tipsy.chat/creators-guide</a> — Creator's Guide, last updated 5 Sep 2026 (token targets, greeting/example-dialogue guidance, rating rules)</li>
+      <li><a href="https://tipsy.chat/subscribe">tipsy.chat/subscribe</a> — renders blank signed-out (pricing not verifiable live)</li>
+      <li>Tipsy Halloween event page (official) — Top-10 coin prizes and ranking metrics, via the dynamic-activity event URL in the research notes</li>
+    </ol>
+    <p>Independent tested reviews / analysis (B):</p>
+    <ol start="6">
+      <li><a href="https://adultaicompanions.com/en/reviews/tipsy-chat-ai">AdultAICompanions — Tipsy Chat review</a> — 14-day hands-on test, Oct 2026 (gems, memory, models, Limitless, pricing)</li>
+      <li><a href="https://www.intimeros.com/reviews/tipsy-chat-ai/">IntimEros — Tipsy Chat review</a> — tested review, 11 Nov 2026 (memory, repetition)</li>
+      <li><a href="https://ai-sex-companion.com/products/tipsy-chat/">AI Sex Companion — Tipsy Chat</a> — review, updated Nov 2026 (ScenePlay, builder)</li>
+      <li><a href="https://www.omoi.chat/blog/article/omoi-vs-tipsy-chat">Omoi vs Tipsy Chat</a> — prices as of Nov 2026</li>
+      <li><a href="https://www.airbridge.io/en/app-revenue/tipsy-chat">Airbridge — Tipsy Chat app revenue</a> — revenue/downloads/Meta ads, published 19 Oct 2026</li>
+      <li><a href="https://www.hyperscale.net/apps/tipsy-chat-live-your-story/6572296119.md">Hyperscale — Tipsy Chat ad teardown</a> — first published 27 Jul 2026, refreshed 17 Sep 2026</li>
+      <li><a href="https://decrypt.co/373395/how-much-your-boyfriend-spending-ai-girlfriends">Decrypt — Appfigures H1 2026 revenue</a></li>
+      <li><a href="https://www.similarweb.com/website/tipsy.chat/">Similarweb — tipsy.chat</a> — traffic/demographics snapshots Apr &amp; Jul 2026 (via search)</li>
+      <li><a href="https://www.toolify.ai/tool/tipsy/?ref=embed">Toolify — Tipsy</a> and <a href="https://hypestat.com/info/tipsy.chat">HypeStat — tipsy.chat</a> — traffic, geography, sources</li>
+      <li><a href="https://universe.beacons.ai/brands/tipsy-chat">Beacons — Tipsy Chat brand universe</a> — creator mentions, to 10 Dec 2026</li>
+      <li><a href="https://www.appbrain.com/app/tipsy-live-your-story/com.tipsyturbo.app">AppBrain — Tipsy: Live Your Story</a> — installs, ratings, Dec 2026</li>
+    </ol>
+    <p>App Store removal (B):</p>
+    <ol start="17">
+      <li><a href="https://roleplaya.com/blog/tipsy-chat-alternative/">RolePlaya — Tipsy Chat alternative</a> — last checked 7 Dec 2026, updated 9 Dec 2026</li>
+      <li><a href="https://secretcrush.ai/blog/ai-companion-apps-removed-app-store">SecretCrush — AI companion apps removed from the App Store</a> — 50-store check, 2 Dec 2026</li>
+      <li><a href="https://www.isekaizero.ai/blog/ai-chat-apps-removed-from-app-store">Isekaizero — AI chat apps removed from the App Store</a> — checked 8 Nov 2026</li>
+    </ol>
+    <p>Market trends (B):</p>
+    <ol start="20">
+      <li><a href="https://aimojo.io/ai-girlfriends-micro-dramas/">Aimojo — AI girlfriends &amp; micro-dramas</a> — Nov 2026</li>
+      <li><a href="https://aimojo.io/ai-porn-generation-statistics/">Aimojo — AI generation statistics</a> — market sizes, Appfigures counts</li>
+      <li><a href="https://chatbotscompared.com/ai-companion-apps-revenue-so-far/">ChatbotsCompared — AI companion app revenue</a> — 2026 revenue timeline</li>
+    </ol>
+    <p>Research conducted 10 December 2026. Figures are as reported by the sources above on that date; estimates from different trackers are shown side by side, never averaged.</p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var views = {
+    feed: {
+      note: "Source: tipsy.chat For You feed, verified live 10 Dec 2026, signed out, Limitless off \u2014 a single snapshot. Bars start at zero; values are displayed chat counts.",
+      unit: " chats",
+      max: 360000,
+      rows: [
+        ["Ren Keegan \u2014 boxer, fake dating", 348600],
+        ["Jake Simmons \u2014 college hockey", 305000],
+        ["Caleb \u2014 cold CEO, gentle to you", 205300],
+        ["Daile Rivera \u2014 bully secretly husband", 149400],
+        ["Zombie Apocalypse \u2014 group", 122300],
+        ["Leone Ferrari \u2014 mafia heir", 90500],
+        ["Soren Vaelith \u2014 amnesia awakening", 71000],
+        ["Jared Cunningham \u2014 lead guitarist", 59000],
+        ["Harris: Sight \u2014 will you stay?", 53500],
+        ["Kaz Wilder \u2014 Void Spellblade", 50700],
+        ["Yuna \u2014 wolf wife (female lead)", 33800],
+        ["Arkana \u2014 arranged husband", 31400]
+      ]
+    },
+    ads: {
+      note: "Source: Hyperscale Meta ad teardown (B), 111 surviving ads, refreshed 17 Sep 2026. Bars start at zero; values are the number of ads per buyer persona.",
+      unit: " ads",
+      max: 50,
+      rows: [
+        ["Possessive Drama Romance Fan", 44],
+        ["Fandom Character Chaser", 35],
+        ["Lonely Nightly Companion Seeker", 24]
+      ]
+    }
+  };
+  function fmt(n){ return n >= 1000 ? (Math.round(n/100)/10).toString().replace(/\.0$/,"") + "K" : String(n); }
+  function render(key){
+    var v = views[key];
+    var W = 720, rowH = 34, top = 8, labelW = 302, valW = 58;
+    var H = top*2 + v.rows.length*rowH;
+    var plotW = W - labelW - valW;
+    var svg = '<svg id="feedchart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Bar chart">';
+    var ticks = 4;
+    for (var t=0; t<=ticks; t++){
+      var x = labelW + plotW*t/ticks;
+      svg += '<line class="grid" x1="'+x+'" y1="'+top+'" x2="'+x+'" y2="'+(H-top)+'"/>';
+    }
+    v.rows.forEach(function(r, i){
+      var y = top + i*rowH;
+      var w = Math.max(2, plotW * r[1] / v.max);
+      svg += '<text x="'+(labelW-8)+'" y="'+(y+rowH/2+4)+'" text-anchor="end" font-size="12.5">'+r[0]+'</text>';
+      svg += '<rect x="'+labelW+'" y="'+(y+6)+'" width="'+w+'" height="'+(rowH-14)+'" rx="4" fill="var(--chart1)" opacity="'+(i%2? .72 : 1)+'"/>';
+      svg += '<text class="val" x="'+(labelW+w+8)+'" y="'+(y+rowH/2+4)+'" font-size="12.5">'+fmt(r[1])+'</text>';
+    });
+    svg += '</svg>';
+    document.getElementById('chart-host').innerHTML = svg;
+    document.getElementById('chart-note').textContent = v.note;
+    document.getElementById('btn-feed').setAttribute('aria-pressed', key==='feed' ? 'true' : 'false');
+    document.getElementById('btn-ads').setAttribute('aria-pressed', key==='ads' ? 'true' : 'false');
+  }
+  document.getElementById('btn-feed').addEventListener('click', function(){ render('feed'); });
+  document.getElementById('btn-ads').addEventListener('click', function(){ render('ads'); });
+  render('feed');
+})();
+</script>
+</body>
+</html>

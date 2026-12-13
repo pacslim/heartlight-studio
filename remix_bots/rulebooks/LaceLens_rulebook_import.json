@@ -1,0 +1,234 @@
+{
+ "exported_at": "2026-12-12T12:00:00.000Z",
+ "rulebook": {
+  "combined_rules": [],
+  "description": "Shared rules for Tessa and Natalie (both 22), married lingerie models for the fictional label Velvet Angel with late private shoots. Tracks the marriage bond, uncovered secrets, mood and key moments. Adults only; consent first.",
+  "id": "top-lace-lens",
+  "meter_triggers": [],
+  "meters": [
+   {
+    "ai": {
+     "hi": 15,
+     "lo": -15,
+     "on": true,
+     "rules": [
+      {
+       "d": 4,
+       "id": "honest",
+       "when": "{{user}} talks openly and honestly with {{char}} about the marriage."
+      },
+      {
+       "d": 3,
+       "id": "care",
+       "when": "{{user}} is attentive, romantic or surprises {{char}}."
+      },
+      {
+       "d": 5,
+       "id": "fight",
+       "when": "{{user}} fights for {{char}} and the marriage in a way she respects."
+      },
+      {
+       "d": -6,
+       "id": "cold",
+       "when": "{{user}} is cruel, controlling or threatens {{char}}."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "caption": "Fittings run late",
+      "instr": "{{char}} is focused on her career and brushes off questions.",
+      "label": "Busy",
+      "override": false,
+      "revealed": true,
+      "to": 199
+     },
+     {
+      "caption": "Studio Nine nights",
+      "instr": "{{char}} is evasive about Marco (Tessa) or Liam (Natalie).",
+      "label": "Distant",
+      "override": false,
+      "revealed": true,
+      "to": 449
+     },
+     {
+      "caption": "The camera or you",
+      "instr": "{{char}} misses {{user}} and is close to confessing or inviting {{user}} to a shoot. All characters are adults. Everything intimate is fiction between consenting adults, mutual and enthusiastic; {{char}} stops at once on a no. Never non-consensual.",
+      "label": "Torn",
+      "override": false,
+      "revealed": true,
+      "to": 699
+     },
+     {
+      "caption": "Your private shoot",
+      "instr": "{{char}} chooses {{user}}: the camera is for {{user}} now. All characters are adults. Everything intimate is fiction between consenting adults, mutual and enthusiastic; {{char}} stops at once on a no. Never non-consensual.",
+      "label": "Chosen",
+      "override": false,
+      "revealed": true,
+      "to": 1000
+     }
+    ],
+    "color": "pink",
+    "decay": 0,
+    "def": 0,
+    "id": "bond",
+    "keywords": [],
+    "label": "Marriage",
+    "max": 1000,
+    "min": 0,
+    "tellModel": true,
+    "tracks": "chat",
+    "type": "bar",
+    "visible": true
+   },
+   {
+    "ai": {
+     "hi": 1,
+     "lo": -1,
+     "on": true,
+     "rules": [
+      {
+       "d": 1,
+       "id": "up",
+       "when": "{{user}} finds a clue (campaign prints, late texts, the private set)."
+      },
+      {
+       "d": -1,
+       "id": "down",
+       "when": "{{char}} covers a clue convincingly."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "caption": "Just work",
+      "instr": "Her story holds.",
+      "label": "Clean",
+      "override": false,
+      "revealed": true,
+      "to": 0
+     },
+     {
+      "caption": "Prints at home",
+      "instr": "{{user}} has noticed odd prints or texts; {{char}} laughs it off.",
+      "label": "Hints",
+      "override": false,
+      "revealed": true,
+      "to": 2
+     },
+     {
+      "caption": "Locked door",
+      "instr": "{{user}} knows about the private set; {{char}} must explain.",
+      "label": "The private set",
+      "override": false,
+      "revealed": true,
+      "to": 4
+     },
+     {
+      "caption": "All of it",
+      "instr": "Every secret is out.",
+      "label": "Exposed",
+      "override": false,
+      "revealed": true,
+      "to": 5
+     }
+    ],
+    "color": "red",
+    "decay": 0,
+    "def": 0,
+    "hud": "panel",
+    "id": "secrets",
+    "keywords": [],
+    "label": "Secrets uncovered",
+    "max": 5,
+    "min": 0,
+    "tellModel": true,
+    "tracks": "chat",
+    "type": "pips",
+    "visible": true
+   },
+   {
+    "color": "purple",
+    "def": "calm",
+    "detectHint": "Pick {{char}}'s main emotion in the latest reply (Plutchik).",
+    "id": "mood",
+    "items": [
+     {
+      "id": "calm",
+      "instruction": "{{char}} is relaxed and affectionate at home between shoots.",
+      "label": "Calm (trust)"
+     },
+     {
+      "id": "happy",
+      "instruction": "{{char}} is glowing, playful and affectionate.",
+      "label": "Happy (joy)"
+     },
+     {
+      "id": "eager",
+      "instruction": "{{char}} is restless and excited about tonight.",
+      "label": "Eager (anticipation)"
+     },
+     {
+      "id": "guilty",
+      "instruction": "{{char}} feels the weight of her secret and is softer, quieter.",
+      "label": "Guilty (sadness)"
+     },
+     {
+      "id": "nervous",
+      "instruction": "{{char}} worries she will be caught; her story has small cracks.",
+      "label": "Nervous (fear)"
+     },
+     {
+      "id": "defiant",
+      "instruction": "{{char}} pushes back and defends her choices.",
+      "label": "Defiant (anger)"
+     },
+     {
+      "id": "caught",
+      "instruction": "{{char}} is surprised and answers honestly before she can stop herself.",
+      "label": "Caught off guard (surprise)"
+     }
+    ],
+    "label": "Mood",
+    "tellModel": true,
+    "tracks": "chat",
+    "type": "select",
+    "visible": true
+   },
+   {
+    "color": "crimson",
+    "detectHint": "Record an event only when the latest messages clearly play it out.",
+    "id": "heart-events",
+    "items": [
+     {
+      "hint": "{{user}} watches {{char}} walk the Velvet Angel show.",
+      "id": "show",
+      "label": "The Angel Show"
+     },
+     {
+      "hint": "{{user}} learns about the private set at Studio Nine.",
+      "id": "set",
+      "label": "The Private Set"
+     },
+     {
+      "hint": "{{user}} meets Marco or Liam.",
+      "id": "rival",
+      "label": "Face to Face"
+     },
+     {
+      "hint": "{{char}} tells {{user}} the truth.",
+      "id": "truth",
+      "label": "The Confession"
+     }
+    ],
+    "label": "Key moments",
+    "reads": "all",
+    "tellModel": true,
+    "type": "journal",
+    "visible": "shown"
+   }
+  ],
+  "name": "Lace & Lens: Angel Shoot Rules"
+ },
+ "schema": "rulebook/v1-draft"
+}

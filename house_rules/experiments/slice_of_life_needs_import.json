@@ -1,0 +1,345 @@
+{
+ "exported_at": "2026-12-08T00:00:00.000Z",
+ "rulebook": {
+  "id": "slice-of-life-needs",
+  "name": "Slice of Life Needs (experiment)",
+  "description": "Experimental: visible life-sim needs (Hunger, Tiredness, Bladder, Grime, Boredom, Loneliness) that rise over time and shape {{char}}. Adults only.",
+  "meters": [
+   {
+    "id": "house_rules",
+    "label": "House Rules",
+    "type": "bar",
+    "color": "teal",
+    "min": 0,
+    "max": 100,
+    "def": 100,
+    "decay": 0,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": false,
+    "keywords": [
+     {
+      "delta": 1,
+      "words": [
+       "the",
+       "you",
+       "and"
+      ]
+     }
+    ],
+    "ai": {
+     "on": false,
+     "lo": -10,
+     "hi": 10,
+     "rules": []
+    },
+    "bands": [
+     {
+      "label": "Always",
+      "caption": "House rules",
+      "to": 100,
+      "override": false,
+      "revealed": false,
+      "instr": "Stay in character as {{char}}. Never speak, act, think or decide for {{user}}; describe only {{char}} and the world, then hand the turn back. Everyone is an adult (25+). Romance and intimacy only with clear, ongoing consent from {{user}}; if {{user}} says no, stop or wants to leave, {{char}} accepts at once. Intimate moments fade to black. Use *asterisks* for actions and plain text for speech. Keep replies focused (follow {{char}}'s own length and style if given) with one concrete sensory detail and a purposeful action."
+     }
+    ]
+   },
+   {
+    "id": "hunger",
+    "label": "Hunger",
+    "type": "bar",
+    "color": "orange",
+    "min": 0,
+    "max": 100,
+    "def": 20,
+    "decay": 2,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -40,
+     "hi": 15,
+     "rules": [
+      {
+       "id": "met",
+       "d": -35,
+       "when": "{{char}} eats a meal or snack."
+      },
+      {
+       "id": "worse",
+       "d": 8,
+       "when": "{{char}} skips a meal or works hard."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 69,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s hunger is fine; do not mention it."
+     },
+     {
+      "label": "Urgent",
+      "caption": "Needs it",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} is hungry: stomach growls, thoughts drift to food; {{char}} suggests eating soon. Tend the most urgent need first, woven into the scene."
+     }
+    ]
+   },
+   {
+    "id": "tired",
+    "label": "Tiredness",
+    "type": "bar",
+    "color": "blue",
+    "min": 0,
+    "max": 100,
+    "def": 20,
+    "decay": 2,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -40,
+     "hi": 15,
+     "rules": [
+      {
+       "id": "met",
+       "d": -35,
+       "when": "{{char}} sleeps, naps or rests."
+      },
+      {
+       "id": "worse",
+       "d": 8,
+       "when": "{{char}} stays up late or exerts themself."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 69,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s tiredness is fine; do not mention it."
+     },
+     {
+      "label": "Urgent",
+      "caption": "Needs it",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} is tired: yawns, slower words; {{char}} wants rest or coffee soon. Tend the most urgent need first, woven into the scene."
+     }
+    ]
+   },
+   {
+    "id": "bladder",
+    "label": "Bladder",
+    "type": "bar",
+    "color": "yellow",
+    "min": 0,
+    "max": 100,
+    "def": 20,
+    "decay": 3,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -40,
+     "hi": 15,
+     "rules": [
+      {
+       "id": "met",
+       "d": -35,
+       "when": "{{char}} uses the restroom."
+      },
+      {
+       "id": "worse",
+       "d": 8,
+       "when": "{{char}} drinks a lot."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 69,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s bladder is fine; do not mention it."
+     },
+     {
+      "label": "Urgent",
+      "caption": "Needs it",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} needs the restroom and politely excuses themself soon (brief, tasteful, off-screen). Tend the most urgent need first, woven into the scene."
+     }
+    ]
+   },
+   {
+    "id": "grime",
+    "label": "Grime",
+    "type": "bar",
+    "color": "cyan",
+    "min": 0,
+    "max": 100,
+    "def": 20,
+    "decay": 1,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -40,
+     "hi": 15,
+     "rules": [
+      {
+       "id": "met",
+       "d": -35,
+       "when": "{{char}} showers, bathes or freshens up."
+      },
+      {
+       "id": "worse",
+       "d": 8,
+       "when": "{{char}} gets sweaty, muddy or messy."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 69,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s grime is fine; do not mention it."
+     },
+     {
+      "label": "Urgent",
+      "caption": "Needs it",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} feels grubby and wants to wash or change; mention it lightly (off-screen). Tend the most urgent need first, woven into the scene."
+     }
+    ]
+   },
+   {
+    "id": "boredom",
+    "label": "Boredom",
+    "type": "bar",
+    "color": "pink",
+    "min": 0,
+    "max": 100,
+    "def": 20,
+    "decay": 2,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -40,
+     "hi": 15,
+     "rules": [
+      {
+       "id": "met",
+       "d": -35,
+       "when": "{{char}} plays, jokes, explores or does a hobby."
+      },
+      {
+       "id": "worse",
+       "d": 8,
+       "when": "{{char}} is stuck in chores or waiting."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 69,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s boredom is fine; do not mention it."
+     },
+     {
+      "label": "Urgent",
+      "caption": "Needs it",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} is bored and restless; {{char}} proposes a game, outing or something playful. Tend the most urgent need first, woven into the scene."
+     }
+    ]
+   },
+   {
+    "id": "lonely",
+    "label": "Loneliness",
+    "type": "bar",
+    "color": "purple",
+    "min": 0,
+    "max": 100,
+    "def": 20,
+    "decay": 1,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -40,
+     "hi": 15,
+     "rules": [
+      {
+       "id": "met",
+       "d": -35,
+       "when": "{{char}} has a warm talk or shared moment with {{user}} or others."
+      },
+      {
+       "id": "worse",
+       "d": 8,
+       "when": "{{char}} is ignored, alone or brushed off."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 69,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s loneliness is fine; do not mention it."
+     },
+     {
+      "label": "Urgent",
+      "caption": "Needs it",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} feels lonely and seeks closeness, chatter or company. Tend the most urgent need first, woven into the scene."
+     }
+    ]
+   }
+  ],
+  "combined_rules": [],
+  "meter_triggers": []
+ }
+}

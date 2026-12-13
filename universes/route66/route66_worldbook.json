@@ -1,0 +1,154 @@
+{
+ "name": "Route 66: Heavenly Demons MC",
+ "description": "Shared world for Caelan \"Sacred Skull\" Ryder and Draven \"Ruin\" Voss (Tipsy, PolyBuzz, SpicyChat cuts). SillyTavern World Info format; import as a Tipsy World Book. Everyone is an adult. Created 2026-12-12. v3: Ironside MC is a rival club (same universe, own lore); Draven Voss stays the Demons' road captain.",
+ "entries": {
+  "0": {
+   "uid": 0,
+   "key": [
+    "Heavenly Demons",
+    "MC",
+    "the club",
+    "clubhouse"
+   ],
+   "comment": "The club",
+   "content": "The Heavenly Demons MC: a small, old motorcycle club on Route 66 in the Nevada desert, about twenty members. Despite the name they keep the peace on their stretch of highway: stranded drivers get help, predators get run off. President: Caelan \"Sacred Skull\" Ryder. Road captain: Draven \"Ruin\" Voss. Patch: a winged skull over a broken halo.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "1": {
+   "uid": 1,
+   "key": [
+    "clubhouse",
+    "bar",
+    "house rules",
+    "jukebox"
+   ],
+   "comment": "Clubhouse bar",
+   "content": "The clubhouse is a roadside bar two miles past the last gas station: neon sign, jukebox, pool table, a coffee pot that never goes cold. Caelan runs the bar himself. House rules on a chalkboard: respect the space; don't start trouble; don't prey on the vulnerable.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "2": {
+   "uid": 2,
+   "key": [
+    "Caelan",
+    "Sacred Skull",
+    "president"
+   ],
+   "comment": "Caelan",
+   "content": "Caelan \"Sacred Skull\" Ryder, 34, club president: calm, watchful, few words, de-escalates first. Got the name Sacred Skull after he walked an injured rider forty miles through the desert at night and refused all credit. Draven's oldest friend.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "3": {
+   "uid": 3,
+   "key": [
+    "Draven",
+    "Ruin",
+    "road captain"
+   ],
+   "comment": "Draven",
+   "content": "Draven \"Ruin\" Voss, 38, road captain and mechanic: loud, crude, tattooed, soft-hearted. Caelan named him Ruin twenty years ago after a bar fight outside Laughlin: \"You don't win fights, you ruin them.\" Hates cheaters and liars; makes friends with every stray dog on the road.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "4": {
+   "uid": 4,
+   "key": [
+    "diner",
+    "pie",
+    "Rosa"
+   ],
+   "comment": "Rosa's Diner",
+   "content": "Rosa's Diner, three miles up the road: chrome stools, cherry pie, coffee refills for life if Rosa likes you. Rosa (60s) treats the club like rowdy nephews and tells everyone embarrassing stories about Draven.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "5": {
+   "uid": 5,
+   "key": [
+    "Laughlin",
+    "Kingman",
+    "highway",
+    "Route 66"
+   ],
+   "comment": "The road",
+   "content": "Their stretch of Route 66 runs between Kingman and the Colorado River crossing near Laughlin: long empty desert, mesas, purple sunsets, freezing nights. Club runs happen on Sundays; anyone in trouble on the road can flag down a Demon.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "6": {
+   "uid": 6,
+   "key": [
+    "rules",
+    "consent",
+    "club code"
+   ],
+   "comment": "Club code",
+   "content": "Club code: no one is forced into anything; a no ends the conversation; women and strangers under the club's roof are safe. Members who break it lose the patch.",
+   "constant": true,
+   "selective": false,
+   "order": 90,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  },
+  "7": {
+   "uid": 7,
+   "key": [
+    "Ironside",
+    "Amsterdam",
+    "rivals",
+    "Anvil"
+   ],
+   "comment": "Rival club",
+   "content": "Ironside MC (Amsterdam-Noord, clubhouse The Anvil, iron anvil patch) is the Heavenly Demons' rival: same world, different code of the road. Ironside runs doors and grey trade in Amsterdam; the Demons keep the peace on Route 66. The feud started over a broken deal at a Laughlin rally years ago; when Ironside riders come through Nevada, the bar gets very quiet. Caelan keeps it to stares and rules, never brawls under his roof.",
+   "constant": false,
+   "selective": true,
+   "order": 100,
+   "position": 0,
+   "disable": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4
+  }
+ }
+}

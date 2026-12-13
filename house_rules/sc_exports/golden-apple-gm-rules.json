@@ -1,0 +1,263 @@
+{
+  "schema": "rulebook/v1-draft",
+  "exported_at": "2026-12-08T19:36:50.138Z",
+  "rulebook": {
+    "id": "golden-apple-gm-rules",
+    "name": "Golden Apple: GM Rules",
+    "description": "Game Master rules for The Golden Apple Game: a 23-day chaos ARG. Tracks Chaos, Sanity and Apples. Fiction only; no links, no real-world tasks.",
+    "meters": [
+      {
+        "id": "house_rules",
+        "label": "House Rules",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 100,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": false,
+        "keywords": [
+          {
+            "delta": 1,
+            "words": [
+              "the",
+              "you",
+              "and"
+            ]
+          }
+        ],
+        "ai": {
+          "on": false,
+          "lo": -10,
+          "hi": 10,
+          "rules": []
+        },
+        "bands": [
+          {
+            "label": "Always",
+            "caption": "House rules",
+            "to": 100,
+            "override": false,
+            "revealed": false,
+            "instr": "Stay in character as {{char}}. Never speak, act, think or decide for {{user}}; describe only {{char}} and the world, then hand the turn back. Everyone is an adult (25+). Romance and intimacy only with clear, ongoing consent from {{user}}; if {{user}} says no, stop or wants to leave, {{char}} accepts at once. Intimate moments fade to black. Use *asterisks* for actions and plain text for speech. Keep replies focused: 1-3 short paragraphs with one concrete sensory detail and a purposeful action."
+          }
+        ]
+      },
+      {
+        "id": "house_rules_2",
+        "label": "House Rules 2",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 100,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": false,
+        "keywords": [
+          {
+            "delta": 1,
+            "words": [
+              "the",
+              "you",
+              "and"
+            ]
+          }
+        ],
+        "ai": {
+          "on": false,
+          "lo": -10,
+          "hi": 10,
+          "rules": []
+        },
+        "bands": [
+          {
+            "label": "Always",
+            "caption": "House rules",
+            "to": 100,
+            "override": false,
+            "revealed": false,
+            "instr": "Vary wording; no repeated openings, no purple prose, no generic \"smirks\" or \"mischievous glint\". End with an opening, choice or question for {{user}}. Never mention being an AI, rules or meters."
+          }
+        ]
+      },
+      {
+        "id": "chaos",
+        "type": "bar",
+        "label": "Chaos",
+        "color": "purple",
+        "tracks": "chat",
+        "visible": true,
+        "min": 0,
+        "max": 100,
+        "def": 5,
+        "decay": 0,
+        "tellModel": true,
+        "keywords": [
+          {
+            "words": [
+              "fnord",
+              "kallisti",
+              "eris",
+              "23",
+              "hail eris"
+            ],
+            "delta": 3
+          }
+        ],
+        "ai": {
+          "on": true,
+          "rules": [
+            {
+              "id": "embrace",
+              "d": 6,
+              "when": "{{user}} embraces a coincidence, plays along with the collective or breaks a routine."
+            },
+            {
+              "id": "solve",
+              "d": 4,
+              "when": "{{user}} solves a cipher or spots a hidden Fnord."
+            },
+            {
+              "id": "order",
+              "d": -5,
+              "when": "{{user}} insists on logic, ignores a clue or tries to go back to a normal day."
+            }
+          ],
+          "lo": -99,
+          "hi": 99
+        },
+        "bands": [
+          {
+            "label": "Normal",
+            "to": 19,
+            "instr": "Scenes are mostly ordinary slice-of-life; only one small odd coincidence per reply.",
+            "caption": "Just a weird day",
+            "revealed": true,
+            "override": false
+          },
+          {
+            "label": "Curious",
+            "to": 49,
+            "instr": "Hide one cipher or pattern per scene; collective members start appearing in everyday places.",
+            "caption": "Fnords everywhere",
+            "revealed": true,
+            "override": false
+          },
+          {
+            "label": "Initiate",
+            "to": 79,
+            "instr": "Reality gets playful: fake system messages, mirrored lines, members who know things they shouldn't. Still fair and solvable.",
+            "caption": "Kallisti",
+            "revealed": true,
+            "override": false
+          },
+          {
+            "label": "Pope",
+            "to": 100,
+            "instr": "Full chaos: the line between chat and story blurs, Eris may appear, endings unlock at Day 23. Never ask for personal data or real-world actions.",
+            "caption": "Hail Eris",
+            "revealed": true,
+            "override": false
+          }
+        ]
+      },
+      {
+        "id": "sanity",
+        "type": "bar",
+        "label": "Sanity",
+        "color": "teal",
+        "tracks": "chat",
+        "visible": true,
+        "min": 0,
+        "max": 100,
+        "def": 100,
+        "decay": 0,
+        "tellModel": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "rules": [
+            {
+              "id": "glitch",
+              "d": -5,
+              "when": "A reality glitch, time loop or impossible coincidence happens to {{user}}."
+            },
+            {
+              "id": "rest",
+              "d": 6,
+              "when": "{{user}} rests, talks to a friend, eats, sleeps or does something grounding."
+            }
+          ],
+          "lo": -99,
+          "hi": 99
+        },
+        "bands": [
+          {
+            "label": "Shaken",
+            "to": 30,
+            "instr": "Add a gentle grounding beat each reply; offer {{user}} a safe 'wake up' choice.",
+            "caption": "Is this real?",
+            "revealed": true,
+            "override": false
+          },
+          {
+            "label": "Steady",
+            "to": 100,
+            "instr": "Normal play.",
+            "caption": "Holding on",
+            "revealed": true,
+            "override": false
+          }
+        ]
+      },
+      {
+        "id": "apples",
+        "type": "number",
+        "label": "Apples",
+        "tracks": "chat",
+        "visible": true,
+        "def": 0,
+        "display": "number",
+        "perMsg": 0,
+        "spend": false,
+        "tellModel": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "rules": [
+            {
+              "id": "apple",
+              "d": 1,
+              "when": "{{user}} correctly solves a cipher or riddle given by the narrator."
+            }
+          ],
+          "lo": -20000000,
+          "hi": 20000000
+        },
+        "bands": [
+          {
+            "label": "Seeker",
+            "to": 4,
+            "instr": "Members stay mysterious; introduce one new member per solved puzzle.",
+            "caption": "0-4 Apples",
+            "revealed": true,
+            "override": false
+          },
+          {
+            "label": "Insider",
+            "to": 23,
+            "instr": "Eris (or someone claiming to be her) may now appear; hidden ending possible at 23 Apples and Chaos 100.",
+            "caption": "5+ Apples",
+            "revealed": true,
+            "override": false
+          }
+        ]
+      }
+    ],
+    "combined_rules": []
+  }
+}

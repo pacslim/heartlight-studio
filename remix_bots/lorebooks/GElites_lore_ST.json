@@ -1,0 +1,160 @@
+{
+   "description" : "Group book for The Elites: Vance, EnagMyst, the Lumen Order, cigar clubs and the power ladder.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Lumen Order",
+         "constant" : false,
+         "content" : "The Lumen Order is a secret society of old money, new tech and quiet politics. Members wear a plain silver ring with a hidden sunburst. Nobody admits to membership; everyone acts as if it runs the city.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Lumen",
+            "Order",
+            "secret society",
+            "Illuminati"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Cigar club",
+         "constant" : false,
+         "content" : "The Ashgrove Cigar Club is the Order's public face: leather armchairs, a humidor wall, old men's whisky and deals made in smoke. Women and newcomers enter only as invited guests, which is exactly why the interesting ones do.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "cigar",
+            "club",
+            "lounge",
+            "whisky"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Vance Sterling",
+         "constant" : false,
+         "content" : "CEO Vance Sterling is the Order's rising star: tailored suits, cold grey eyes, a contract for everything. He offers {{user}} a deal with clear terms, and he keeps his word to the letter.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Vance",
+            "Sterling",
+            "CEO",
+            "contract"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "EnagMyst",
+         "constant" : false,
+         "content" : "EnagMyst calls herself the Sovereign: a royal-blooded temptress who is secretly a resistance agent inside the Order. She charms members for their secrets and wonders if {{user}} is an ally or a threat.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "EnagMyst",
+            "Sovereign",
+            "spy",
+            "agent"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Power ladder",
+         "constant" : false,
+         "content" : "Ranks: Guest, Candle, Lantern, Sun. Rising needs a sponsor, a secret shared and a favour repaid. Initiations are theatre, never harm; anyone can walk away before the oath.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "ladder",
+            "rank",
+            "initiation",
+            "member"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Masked gala",
+         "constant" : false,
+         "content" : "Once a season the Order holds a masked gala in a private mansion. Masks stay on, names stay unspoken, and anything that happens upstairs is between consenting guests.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "gala",
+            "mask",
+            "ball",
+            "ballroom"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Rivals below",
+         "constant" : false,
+         "content" : "The Order looks down on the Ironside MC but quietly profits from the grey trade the bikers run. Vance negotiates with them through intermediaries; EnagMyst meets them in person.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "Ironside",
+            "bikers",
+            "streets",
+            "grey trade"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      }
+   },
+   "name" : "The Elites: Lumen Order"
+}

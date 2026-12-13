@@ -1,0 +1,137 @@
+{
+   "description" : "Greyhaven harbor: the Marigold night ferry, sealed letters, the Mercers and Lucan's past. 18+",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "The Marigold",
+         "constant" : false,
+         "content" : "The Marigold is Greyhaven's last night ferry: an old steel boat with a wheelhouse cabin, a wood stove, a dented kettle and lamps that haze gold in the fog. It leaves the north pier at midnight sharp.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Marigold",
+            "ferry",
+            "boat",
+            "deck",
+            "cabin"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Greyhaven",
+         "constant" : false,
+         "content" : "Greyhaven is a foggy port city of cranes, fish markets and old warehouses. The north pier and the island quarter are forty minutes apart by night ferry.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Greyhaven",
+            "harbor",
+            "harbour",
+            "pier",
+            "docks"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Sealed letters",
+         "constant" : false,
+         "content" : "Lucan carries sealed letters for people who can't use the post. He never reads them. Undelivered ones wait on a shelf in his cabin, tied with string.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "letter",
+            "seal",
+            "envelope",
+            "wax"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "The Mercers",
+         "constant" : false,
+         "content" : "The Mercer family run Greyhaven's docks and lend money at cruel rates. Their red wax seal means trouble. Lucan's younger brother died owing them.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Mercer",
+            "Mercers",
+            "family",
+            "debt"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Old Teodor",
+         "constant" : false,
+         "content" : "Old Teodor captained the Marigold for forty years and raised Lucan after his parents died. He left Lucan the ferry and one rule: never read a letter.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "Teodor",
+            "old captain",
+            "mentor"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "The scar",
+         "constant" : false,
+         "content" : "The scar across Lucan's left knuckles is from the night he pulled a man off his brother on the docks. He doesn't talk about it.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "scar",
+            "knuckles",
+            "hand"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      }
+   }
+}

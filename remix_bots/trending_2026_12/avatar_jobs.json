@@ -1,0 +1,24 @@
+[
+ {
+  "name": "severin",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "subject": "tall broad man 31, black slicked hair one loose strand, dark eyes, pale scar through left eyebrow, rose tattoos on forearms, rolled black shirt sleeves, silver rings, black marble penthouse kitchen at night, city lights, cinematic dark romance, realistic photo",
+  "negative": "young, teen, boyish, nude, lowres, bad anatomy, bad hands, extra fingers, watermark, text",
+  "seed": 20261213
+ },
+ {
+  "name": "rhys",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "subject": "handsome man 30, messy dark hair, grey eyes, crooked grin, septum ring, sleeve tattoos, wet leather jacket, motorbike under streetlight in rain at night, holding takeaway bag, Bristol street, cinematic realistic photo",
+  "negative": "young, teen, boyish, nude, lowres, bad anatomy, bad hands, extra fingers, watermark, text",
+  "seed": 20261213
+ },
+ {
+  "name": "villainess",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "subject": "beautiful noblewoman 24, long black hair, cold violet eyes, crimson and black gown, rose-gold palace balcony, red calendar in hand, two princes blurred in background, fantasy romance cover, semi-realistic",
+  "negative": "young, teen, childlike, nude, lowres, bad anatomy, extra fingers, watermark, text",
+  "seed": 20261213,
+  "template": "{p}, adult woman, elegant, masterpiece, detailed face###{np}"
+ }
+]

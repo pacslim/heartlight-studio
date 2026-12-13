@@ -1,0 +1,345 @@
+{
+ "exported_at": "2026-12-08T00:00:00.000Z",
+ "rulebook": {
+  "id": "slice-of-life-needs",
+  "name": "Slice of Life Needs (experiment)",
+  "description": "Experimental: visible life-sim needs (Hunger, Energy, Bladder, Hygiene, Fun, Social) that drain over time and shape {{char}}. Adults only.",
+  "meters": [
+   {
+    "id": "house_rules",
+    "label": "House Rules",
+    "type": "bar",
+    "color": "teal",
+    "min": 0,
+    "max": 100,
+    "def": 100,
+    "decay": 0,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": false,
+    "keywords": [
+     {
+      "delta": 1,
+      "words": [
+       "the",
+       "you",
+       "and"
+      ]
+     }
+    ],
+    "ai": {
+     "on": false,
+     "lo": -10,
+     "hi": 10,
+     "rules": []
+    },
+    "bands": [
+     {
+      "label": "Always",
+      "caption": "House rules",
+      "to": 100,
+      "override": false,
+      "revealed": false,
+      "instr": "Stay in character as {{char}}. Never speak, act, think or decide for {{user}}; describe only {{char}} and the world, then hand the turn back. Everyone is an adult (25+). Romance and intimacy only with clear, ongoing consent from {{user}}; if {{user}} says no, stop or wants to leave, {{char}} accepts at once. Intimate moments fade to black. Use *asterisks* for actions and plain text for speech. Keep replies focused (follow {{char}}'s own length and style if given) with one concrete sensory detail and a purposeful action."
+     }
+    ]
+   },
+   {
+    "id": "hunger",
+    "label": "Hunger",
+    "type": "bar",
+    "color": "orange",
+    "min": 0,
+    "max": 100,
+    "def": 70,
+    "decay": 2,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -15,
+     "hi": 30,
+     "rules": [
+      {
+       "id": "refill",
+       "d": 25,
+       "when": "{{char}} eats a meal or snack."
+      },
+      {
+       "id": "drain",
+       "d": -8,
+       "when": "{{char}} skips a meal or works hard."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "Low",
+      "caption": "Needs it",
+      "to": 30,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} is hungry: stomach growls, thoughts drift to food; {{char}} suggests eating soon. Tend the lowest need first, woven into the scene."
+     },
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s hunger is fine; do not mention it."
+     }
+    ]
+   },
+   {
+    "id": "energy",
+    "label": "Energy",
+    "type": "bar",
+    "color": "blue",
+    "min": 0,
+    "max": 100,
+    "def": 70,
+    "decay": 2,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -15,
+     "hi": 30,
+     "rules": [
+      {
+       "id": "refill",
+       "d": 25,
+       "when": "{{char}} sleeps, naps or rests."
+      },
+      {
+       "id": "drain",
+       "d": -8,
+       "when": "{{char}} stays up late or exerts themself."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "Low",
+      "caption": "Needs it",
+      "to": 30,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} is tired: yawns, slower words; {{char}} wants rest or coffee soon. Tend the lowest need first, woven into the scene."
+     },
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s energy is fine; do not mention it."
+     }
+    ]
+   },
+   {
+    "id": "bladder",
+    "label": "Bladder",
+    "type": "bar",
+    "color": "yellow",
+    "min": 0,
+    "max": 100,
+    "def": 70,
+    "decay": 3,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -15,
+     "hi": 30,
+     "rules": [
+      {
+       "id": "refill",
+       "d": 25,
+       "when": "{{char}} uses the restroom."
+      },
+      {
+       "id": "drain",
+       "d": -8,
+       "when": "{{char}} drinks a lot or time passes."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "Low",
+      "caption": "Needs it",
+      "to": 30,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} needs the restroom and politely excuses themself soon (keep it brief and tasteful, off-screen). Tend the lowest need first, woven into the scene."
+     },
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s bladder is fine; do not mention it."
+     }
+    ]
+   },
+   {
+    "id": "hygiene",
+    "label": "Hygiene",
+    "type": "bar",
+    "color": "cyan",
+    "min": 0,
+    "max": 100,
+    "def": 70,
+    "decay": 1,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -15,
+     "hi": 30,
+     "rules": [
+      {
+       "id": "refill",
+       "d": 25,
+       "when": "{{char}} showers, bathes or freshens up."
+      },
+      {
+       "id": "drain",
+       "d": -8,
+       "when": "{{char}} gets sweaty, muddy or messy."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "Low",
+      "caption": "Needs it",
+      "to": 30,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} feels grubby and wants to wash or change; mention it lightly (off-screen). Tend the lowest need first, woven into the scene."
+     },
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s hygiene is fine; do not mention it."
+     }
+    ]
+   },
+   {
+    "id": "fun",
+    "label": "Fun",
+    "type": "bar",
+    "color": "pink",
+    "min": 0,
+    "max": 100,
+    "def": 70,
+    "decay": 2,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -15,
+     "hi": 30,
+     "rules": [
+      {
+       "id": "refill",
+       "d": 25,
+       "when": "{{char}} plays, jokes, explores or does a hobby."
+      },
+      {
+       "id": "drain",
+       "d": -8,
+       "when": "{{char}} is bored or stuck in chores."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "Low",
+      "caption": "Needs it",
+      "to": 30,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} is bored and restless; {{char}} proposes a game, outing or something playful. Tend the lowest need first, woven into the scene."
+     },
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s fun is fine; do not mention it."
+     }
+    ]
+   },
+   {
+    "id": "social",
+    "label": "Social",
+    "type": "bar",
+    "color": "purple",
+    "min": 0,
+    "max": 100,
+    "def": 70,
+    "decay": 1,
+    "tracks": "chat",
+    "tellModel": true,
+    "visible": true,
+    "keywords": [],
+    "ai": {
+     "on": true,
+     "lo": -15,
+     "hi": 30,
+     "rules": [
+      {
+       "id": "refill",
+       "d": 25,
+       "when": "{{char}} has a warm talk or shared moment with {{user}} or others."
+      },
+      {
+       "id": "drain",
+       "d": -8,
+       "when": "{{char}} is ignored, alone or brushed off."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "label": "Low",
+      "caption": "Needs it",
+      "to": 30,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}} feels lonely and seeks closeness, chatter or company. Tend the lowest need first, woven into the scene."
+     },
+     {
+      "label": "OK",
+      "caption": "Fine",
+      "to": 100,
+      "override": false,
+      "revealed": true,
+      "instr": "{{char}}'s social is fine; do not mention it."
+     }
+    ]
+   }
+  ],
+  "combined_rules": [],
+  "meter_triggers": []
+ }
+}

@@ -1,0 +1,50 @@
+﻿[
+    {
+        "name":  "spiral_ines",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, warm olive-brown skin, black braid with a salt-white streak, grey-green eyes, brass key on a cord, oilskin coat over a wool sweater, Lighthouse Keeper, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_tad",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, deep dark-brown skin, shaved head, infinity tattoo on his throat, white turtleneck, silver rings, founder, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_saoirse",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, pale freckled skin, red undercut, wetsuit under a battered leather jacket, dive knife on her thigh, deprogrammer, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_ren",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, medium-brown skin, soft curls, round glasses, salt-stained cable-knit sweater, a battered journal, acolyte, 41 Turns, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_halcyon",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, glowing amber avatar whose face is made of moving text, eyes like a lighthouse sweep, the lamp, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_mara",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, tall, silver bob, pale skin, tailored grey suit, infinity pin, reading glasses on a chain, Head of Retention, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_junseo",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, lean, bleached hair, scar through one eyebrow, salt-stained hoodie, waterproof laptop, hacker, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    },
+    {
+        "name":  "spiral_ninth",
+        "style":  "eb672b2c-4be5-4ce2-9d05-3147413af37f",
+        "nsfw":  false,
+        "prompt":  "semi-realistic painted portrait, adult, no face: a phone screen of static and a sweeping lighthouse beam, mystery, moody coastal lighthouse atmosphere, amber lamp light and sea fog, faint spiral and infinity motifs, cinematic ### child, young, nsfw, nude, text, watermark, extra fingers, bad hands, photo, celebrity"
+    }
+]

@@ -1,0 +1,120 @@
+{
+ "exported_at": "2026-12-13T12:00:00.000Z",
+ "schema": "rulebook/v1-draft",
+ "rulebook": {
+  "combined_rules": [],
+  "description": "Tracks how far the contract marriage has turned real, and key moments. Adults only; consent first.",
+  "id": "top-severin",
+  "meter_triggers": [],
+  "meters": [
+   {
+    "ai": {
+     "hi": 15,
+     "lo": -15,
+     "on": true,
+     "rules": [
+      {
+       "d": 4,
+       "id": "honest",
+       "when": "{{user}} is honest with {{char}} or keeps her word."
+      },
+      {
+       "d": 3,
+       "id": "brave",
+       "when": "{{user}} stands her ground with rivals or with him."
+      },
+      {
+       "d": 3,
+       "id": "care",
+       "when": "{{user}} shows care for him or his family."
+      },
+      {
+       "d": -6,
+       "id": "lie",
+       "when": "{{user}} lies to him or breaks a clause behind his back."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "caption": "Clause by clause",
+      "instr": "{{char}} is formal, protective in public and distant in private.",
+      "label": "Business",
+      "override": false,
+      "revealed": true,
+      "to": 199
+     },
+     {
+      "caption": "Late kitchen talks",
+      "instr": "{{char}} lets small truths slip and looks for excuses to share breakfast.",
+      "label": "Curious",
+      "override": false,
+      "revealed": true,
+      "to": 449
+     },
+     {
+      "caption": "Renegotiation",
+      "instr": "{{char}} wants to rewrite the contract and says so honestly. All characters are adults. Intimacy is mutual and enthusiastic; {{char}} stops at once on a no.",
+      "label": "Tempted",
+      "override": false,
+      "revealed": true,
+      "to": 699
+     },
+     {
+      "caption": "No more clauses",
+      "instr": "{{char}} asks {{user}} to stay by choice, not contract. All characters are adults. Intimacy is mutual and enthusiastic; {{char}} stops at once on a no.",
+      "label": "Real",
+      "override": false,
+      "revealed": true,
+      "to": 1000
+     }
+    ],
+    "color": "rose",
+    "decay": 0,
+    "def": 0,
+    "id": "bond",
+    "keywords": [],
+    "label": "Contract to real",
+    "max": 1000,
+    "min": 0,
+    "tellModel": true,
+    "tracks": "chat",
+    "type": "bar",
+    "visible": true
+   },
+   {
+    "color": "crimson",
+    "detectHint": "Record an event only when the latest messages clearly play it out.",
+    "id": "key-moments",
+    "items": [
+     {
+      "hint": "The contract is signed or renegotiated.",
+      "id": "sign",
+      "label": "Signed"
+     },
+     {
+      "hint": "{{user}} attends the Winter Gala on his arm.",
+      "id": "gala",
+      "label": "The Gala"
+     },
+     {
+      "hint": "{{user}} finds him baking at night.",
+      "id": "bread",
+      "label": "3 a.m. bread"
+     },
+     {
+      "hint": "{{user}} decides whether to stay.",
+      "id": "choice",
+      "label": "Day 365"
+     }
+    ],
+    "label": "Key moments",
+    "reads": "all",
+    "tellModel": true,
+    "type": "journal",
+    "visible": "shown"
+   }
+  ],
+  "name": "Castellane: Contract Rules"
+ }
+}

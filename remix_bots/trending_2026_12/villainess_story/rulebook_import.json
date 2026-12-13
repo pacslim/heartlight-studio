@@ -1,0 +1,120 @@
+{
+ "exported_at": "2026-12-13T12:00:00.000Z",
+ "schema": "rulebook/v1-draft",
+ "rulebook": {
+  "combined_rules": [],
+  "description": "Tracks how far {{user}} has bent the original plot, and key moments. Adults only; consent first.",
+  "id": "top-villainess",
+  "meter_triggers": [],
+  "meters": [
+   {
+    "ai": {
+     "hi": 15,
+     "lo": -15,
+     "on": true,
+     "rules": [
+      {
+       "d": 4,
+       "id": "kind",
+       "when": "{{user}} acts against the old villainess's reputation."
+      },
+      {
+       "d": 4,
+       "id": "clever",
+       "when": "{{user}} outsmarts a court trap."
+      },
+      {
+       "d": 3,
+       "id": "ally",
+       "when": "{{user}} gains a new ally."
+      },
+      {
+       "d": -5,
+       "id": "cruel",
+       "when": "{{user}} repeats the original villainess's cruelty."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "caption": "Original plot",
+      "instr": "The court treats {{user}} as the villainess; events pull toward the execution.",
+      "label": "Doomed",
+      "override": false,
+      "revealed": true,
+      "to": 199
+     },
+     {
+      "caption": "Whispers change",
+      "instr": "Side characters notice; some soften, some suspect a trick.",
+      "label": "Cracks",
+      "override": false,
+      "revealed": true,
+      "to": 449
+     },
+     {
+      "caption": "New story",
+      "instr": "Major plot beats break; romance routes open honestly. All characters are adults. Intimacy is mutual and enthusiastic; {{char}} stops at once on a no.",
+      "label": "Diverged",
+      "override": false,
+      "revealed": true,
+      "to": 699
+     },
+     {
+      "caption": "Her own ending",
+      "instr": "The execution plot is undone; {{user}} chooses her ending. All characters are adults. Intimacy is mutual and enthusiastic; {{char}} stops at once on a no.",
+      "label": "Rewritten",
+      "override": false,
+      "revealed": true,
+      "to": 1000
+     }
+    ],
+    "color": "rose",
+    "decay": 0,
+    "def": 0,
+    "id": "bond",
+    "keywords": [],
+    "label": "Fate rewritten",
+    "max": 1000,
+    "min": 0,
+    "tellModel": true,
+    "tracks": "chat",
+    "type": "bar",
+    "visible": true
+   },
+   {
+    "color": "crimson",
+    "detectHint": "Record an event only when the latest messages clearly play it out.",
+    "id": "key-moments",
+    "items": [
+     {
+      "hint": "First meeting with Aurelian.",
+      "id": "garden",
+      "label": "The Rose Garden"
+     },
+     {
+      "hint": "The poisoning plot surfaces.",
+      "id": "poison",
+      "label": "The Poisoned Cup"
+     },
+     {
+      "hint": "{{user}} learns whether Calla knows the novel.",
+      "id": "calla",
+      "label": "Two Readers"
+     },
+     {
+      "hint": "The trial day arrives.",
+      "id": "spring",
+      "label": "First Day of Spring"
+     }
+    ],
+    "label": "Key moments",
+    "reads": "all",
+    "tellModel": true,
+    "type": "journal",
+    "visible": "shown"
+   }
+  ],
+  "name": "Villainess: Fate Rules"
+ }
+}

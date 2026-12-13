@@ -1,0 +1,257 @@
+ 
+ Gratis tools voor character creators — Stone Inn maak-stack 
+ Maak Stone Inn voor $0 per maand — zonder kwaliteit in te leveren
+ Je hebt al het duurste ingrediënt in huis: een grote voorraad AI Horde-kudos .
+ De rest van de maak-stack — beeld, tekst, testen, afwerking en verkoop — kan volledig gratis,
+ als je de kudos spendeert aan een paar generaties die ertoe doen in plaats van aan bulk.
+ Kwaliteit boven kwantiteit: kosten minder, verdienen meer. 
+ Alle cijfers komen uit het onderzoek van 10 december 2026; wat snel verandert, is als momentopname gemarkeerd.
+ $0
+ vaste maandkosten voor de volledige stack hieronder
+ ∞
+ kudos vervallen nooit — je saldo ís je wachtrij-prioriteit
+ 12–20
+ generaties volstaan voor één character van hoge kwaliteit
+ 50/dag
+ gratis OpenRouter-requests om cards mee te testen
+ Zo lees je de labels: 
+ Geverifieerd officiële docs, gelezen 10 dec 2026 
+ Secundair reviews/indexen, okt–dec 2026 — check live vóór je uitgeeft 
+ Afleiding conclusie uit de geciteerde feiten 
+ Open vraag niet verifieerbaar in dit onderzoek 
+ De $0-stack 
+ Kudos slim besteden 
+ Beeld & consistentie 
+ Tekst & schrijven 
+ Testen in SillyTavern 
+ Stem, video & design 
+ Verkopen tegen ~0% 
+ Workflow: één character 
+ Open vragen 
+ 01 
+ De $0-stack in één oogopslag
+ Zes gratis gereedschappen dekken de hele keten van concept tot verkoop. Het enige dat je niet kunt vermijden is betaalverwerking bij een verkoop (≈2,9% + $0,30 per kaartbetaling) — en stroom, als je lokaal rendert.
+ Beeld — AI Horde + ArtBot $0 
+ Hero-portretten zonder eigen hardware, via 163 modellen (ArtBot-momentopname, ±9 dec 2026). ArtBot is gratis, zonder account, met txt2img, img2img, inpainting, ControlNet, tot 5 LoRA's, face-fix (GFPGAN/CodeFormer) en RealESRGAN-upscale ingebouwd. Secundair 
+ Lokaal beeld — ComfyUI / Forge $0 
+ De enige route die wachtrijen volledig wegneemt: node-workflows met LoRA, ControlNet, IP-Adapter en PuLID in één graph. Vereist wel een echte GPU — zie de VRAM-adviseur bij Beeld .
+ Tekst — KoboldCpp / Ollama / LM Studio $0 
+ Lokale modellen voor greetings, personality, lorebooks en rulebooks — offline, zonder API-kosten. Of Horde-tekst (Scribes) als je geen GPU hebt. KoboldAI Lite is de gratis editor zonder installatie.
+ Testen — SillyTavern $0 
+ Gratis en open source (AGPL-3.0), draait lokaal — precies wat je al hebt. Volledige V2/V3-cards, World Info, group chats en de grootste extensie-ecosysteem. Je levert zelf de backend aan; de software kost niets.
+ Afwerking — Upscayl + GIMP $0 
+ Upscayl schaalt de winnende generatie 2–4× op met Real-ESRGAN, offline en in batch. GIMP doet retouche, crop en kleur. Betaalde upscalers voegen volgens een geteste vergelijking maar ~10–15% kwaliteit toe. Secundair 
+ Verkopen — itch.io / Ko-fi 0–5% 
+ itch.io laat je het platformdeel zelf kiezen — tot 0% . Ko-fi rekent 0% op tips en 5% op shop/memberships. Patreon (10%) alleen als je terugkerende members wilt. Reken het zelf na in de fee-calculator .
+ 02 
+ Kudos: je echte valuta — en je wachtrij-pas
+ Het bijzondere aan kudos: je saldo bepaalt niet alleen wat je kunt genereren, maar ook hoe snel. Wie zijn saldo leegspendeert aan bulk, verliest daarna ook nog zijn prioriteit.
+ Hoe kudos werken Geverifieerd 
+ Kudos vervallen nooit. Een job wordt geprijsd naar moeilijkheid (een getraind netwerk schat de generatietijd); de worker die hem afrondt, krijgt hetzelfde aantal.
+ Saldo = startpositie in de wachtrij. Geregistreerde users starten met minstens 25 kudos, anonieme met 0. Zelfde saldo op hetzelfde moment ≈ dezelfde wachttijd.
+ Kopen of verkopen van kudos is tegen de Terms of Service — accounts kunnen op nul worden gezet. Weggeven voor niet-geldelijke redenen mag wel; donaties leveren bedank-kudos op, maar kopen géén wachtrijpositie.
+ Requests kunnen time-outen als geen worker ze op tijd oppakt — probeer dan opnieuw, met een ander model of lichtere instellingen.
+ Meer kudos verdienen Geverifieerd 
+ Laat een worker 's nachts of idle draaien op hardware die je al hebt: kudos per afgeronde job + een nominaal bedrag per 10 minuten online. Bij nieuwe workers wordt uptime-kudos eerst in escrow gehouden tot je automatisch "trusted" bent.
+ Worker-types: Dreamers (beeld), Scribes (tekst), Alchemisten (upscale/captioning). Tekst en Alchemist-werk draait ook op zwakke GPU's of CPU — geen krachtige kaart nodig.
+ Je eigen worker bedient je eigen requests eerst . Secundair 
+ Koop geen GPU om kudos te farmen — alleen rendabel op hardware die je al bezit. Afleiding 
+ De zes bestedingsregels Afleiding uit geverifieerde mechaniek 
+ 1. Klein genereren 1024×1024 of 832×1216 
+ 20–30 steps, n = 1–4. Upscale de winnaar gratis lokaal in plaats van groot te genereren — 3072×3072 op 500 steps is de duurste manier om hetzelfde beeld te krijgen.
+ 2. Alleen de hero telt avatar + 2–3 varianten 
+ Spendeer aan het hero-portret en 2–3 extra poses/expressies. Al het andere — achtergronden, thumbnails, varianten — kan via img2img van de hero, lokaal, of helemaal niet.
+ 3. Kies op workers, niet op naam check live vóór elke sessie 
+ Een model met meer workers geeft de scheduler meer opties. Een populair model met een lange queue kan trager zijn dan een rustig model met 2 workers — en een model met 0 workers komt nooit terug .
+ 4. Herstel, niet opnieuw rollen img2img / inpainting 
+ Een bijna-raak beeld fix je met img2img of inpainting op lage denoise. Dat kost een fractie van een verse generatie en behoudt wat al goed was.
+ 5. Sla de snelheidsopslag over "fast workers only" 
+ Een secundaire bron meldt een "horde tax": 1 kudo per request + 1 per job, +20% voor fast-workers-only, +10% voor een worker-blacklist. Niet bevestigd op de officiële kudos-pagina — gebruik die opties alleen als een deadline het waard is. Secundair 
+ 6. Houd een reserve aan prioriteit = saldo 
+ Omdat je saldo je wachtrijpositie zet, daalt je prioriteit mee als je tot bijna nul spendeert. De waarde van een grote voorraad zit in voorrang op de paar generaties die tellen — niet in volume.
+ Kudos-budgetplanner — één character
+ Stel je generaties samen en zie of je binnen het kwaliteitsbudget van 12–20 generaties per character blijft (schatting uit het onderzoek). De exacte kudos-prijs per job varieert met model, resolutie en steps — dit telt generaties, geen kudos.
+ Hero-portret — generaties 4 
+ Consistentie-beelden (poses/expressies) 2 
+ Generaties per consistentie-beeld 3 
+ img2img / inpaint-fixes 4 
+ Resolutie van de generaties 
+ 1024×1024 / 832×1216 — aanbevolen 
+ 2048px — duurder, zelden nodig vóór upscale 
+ 3072px — kudos-vreter, overslaan 
+ Steps 
+ 20–30 steps — aanbevolen 
+ 40–60 steps — alleen voor een hardnekkige hero 
+ 100+ steps — vrijwel nooit de moeite waard 
+ 14 generaties
+ Binnen het kwaliteitsbudget. Upscale de winnaars gratis met Upscayl — zo blijft dit je hele kudos-besteding voor dit character.
+ Privacy — lees dit vóór je prompts verstuurt 
+ Requests worden verwerkt op vrijwilligersmachines; operators kunnen in principe meekijken met prompts en beelden . Afgewerkte beelden staan in je eigen browser; downloadlinks op de server zijn tijdelijk — download je keepers direct. Geverifieerd 
+ NSFW mag, maar alleen via workers die ervoor kiezen. Markeer NSFW correct: een SFW-worker kan anders een zwart gecensureerd beeld teruggeven. Alleen CSAM is netwerkbreed geblokkeerd. NSFW-wachtrijen zijn langer (minder geschikte workers) — genereer eerst het SFW-hero-portret. Geverifieerd Afleiding 
+ 03 
+ Beeld: modellen kiezen op de dag zelf, consistentie zonder te betalen
+ De grootste kwaliteitshefboom is niet méér generaties, maar: (1) een Horde-model dat die dag echt workers online heeft, (2) één vast hero-portret + een korte, vaste identiteitsprompt die je woordelijk hergebruikt, en (3) gratis upscalen achteraf.
+ Horde-modellen voor portretten — momentopname ±9 dec 2026 Secundair, volatiel 
+ WAI-NSFW-Illustrious SDXL anime · 8 workers — drukste model die dag 
+ Voor anime/2.5D-personages. Meeste workers = meeste scheduler-opties, maar de queue kan ook het drukst zijn.
+ Juggernaut XL realistisch SDXL · 4 workers · 99 in queue 
+ De fotorealistische keuze voor een menselijk portret zoals Mara of Elias Thorn — maar let op: 4 workers met 99 jobs in de rij kan trager zijn dan een rustiger model.
+ Nova Anime XL / Pony Diffusion XL v6 anime · 4 resp. 3 workers 
+ Alternatieven voor gestileerde characters; Pony v6 heeft een groot LoRA-ecosysteem.
+ Flux.1-Schnell fp8 2 workers op de officiële modellenpagina 
+ Sterk in prompt-trouw en gezichten, maar dun bezet op de Horde. Andere fotorealistische SDXL-merges uit het onderzoek: CyberRealistic Pony, AlbedoBase XL, ICBINP.
+ Check vóór elke sessie de live lijst op aihorde.net/details/models of ArtBot's modellenpagina — beschikbaarheid is nooit gegarandeerd, en de commerciële rechten hangen af van de licentie van het individuele checkpoint, niet van het feit dat de Horde gratis is.
+ VRAM-adviseur — loont lokaal genereren voor jou?
+ Kies de videokaart die je nu hebt. Conclusies uit secundaire bronnen die elkaar bevestigen (dec 2026); koop geen hardware voor één character.
+ Geen GPU / laptop 
+ 4 GB VRAM 
+ 6–8 GB VRAM 
+ 12 GB VRAM 
+ 16–24 GB VRAM 
+ Consistentie: dezelfde persoon, elk beeld weer
+ Vuistregel uit de 2026-gidsen: referentie-adapter voor snelheid, LoRA voor schaal, ControlNet voor structuur — en combineer pas als elk afzonderlijk werkt. Let op: tools zijn gebonden aan hun modelfamilie; SDXL-tools laden niet op Flux en omgekeerd. Leg dus eerst je basismodel vast. Secundair 
+ IP-Adapter snelst 
+ Eén goedgekeurd referentiebeeld → varianten, zonder training . Identiteit verzwakt bij grote veranderingen in pose, stijl of camera. Ideaal voor je eerste consistentie-set.
+ PuLID / InstantID gezichtsvast 
+ Gezichts-lock zonder training. PuLID-FLUX vraagt ~17 GB met FP8 + offload, gewicht ~0,7. Risico: een "opgeplakt" gezicht op gestileerde art — demp met lage sterkte of een LoRA ≤ 0,6 erbij.
+ Character LoRA gouden standaard 
+ Voor een character dat in veel scènes terugkomt: train op 10–30 gevarieerde beelden van hetzelfde gezicht (SDXL: 10–20 beelden; Flux: 1.500–3.000 steps, rank 16–32). Sla dit over voor een eenmalig character — dataset + traintijd wegen niet op tegen het voordeel.
+ ControlNet structuur 
+ Stuurt pose, diepte en compositie (OpenPose/Depth) — geen identiteit op zichzelf . Gebruik het om een pose uit je character sheet af te dwingen, niet om het gezicht vast te houden.
+ Geen lokale GPU? Het kan ook op de Horde alleen 
+ ArtBot geeft je img2img, inpainting, ControlNet en tot 5 LoRA's. De "poor man's consistency": hero → img2img op lage denoise + dezelfde LoRA + de identiteitsprompt woordelijk identiek in elke prompt (zelfde gezicht/haar/kleding). Afleiding En sla betaalde upscalers over: Upscayl / Real-ESRGAN halen ~85–90% van de betaalde kwaliteit (geteste vergelijking, 2026). Secundair 
+ 04 
+ Tekst: greetings, personality, lorebooks en rulebooks voor $0
+ Schrijven en testen kan volledig zonder commerciële API: lokaal als je een GPU/RAM hebt, via de Horde als je die niet hebt, en via OpenRouter's gratis modellen als tweede paar ogen.
+ KoboldAI Lite gratis · AGPL · geen installatie 
+ Snelste start. Browser-editor met Story/Chat/Instruct/Adventure, memory, author's note en World Info; importeert Tavern-cards. De gehoste versie host zelf geen modellen — Horde is de eerste provider op het connect-scherm.
+ KoboldCpp gratis · AGPL · één executable 
+ Lokale GGUF-modellen voor roleplay/schrijven, offline, met OpenAI-compatibele API — plugt zo in SillyTavern. Beste keuze voor wie echt schrijft.
+ Ollama gratis · MIT · API op :11434 
+ Eén commando per model, voedt SillyTavern/Open WebUI. Vuistregel (Q4): ~0,6–0,7 GB per miljard parameters — 7–8B ≈ 4–6 GB, 13B ≈ 8–10 GB, 30B ≈ 16–24 GB.
+ LM Studio gratis lokaal · API op :1234 
+ Makkelijkste desktop-start, met ingebouwde Hugging Face-modelbrowser, volledig offline. Advies: 16 GB RAM (8 GB volstaat voor kleine modellen).
+ AI Horde-tekst (Scribes) $0 · kudos geven prioriteit 
+ Community-RP-modellen van 70–123B worden via de Horde gemeld. Queue en roterende modellen zijn de prijs; dezelfde privacy-waarschuwing als bij beeld geldt. Secundair 
+ OpenRouter :free $0 per token 
+ Test je card tegen een sterk gehost model zonder lokale GPU; SillyTavern en RisuAI koppelen direct. Limieten: 20 requests/minuut; 50 per dag zolang je ooit minder dan $10 tegoed kocht; 1.000 per dag na een eenmalige aankoop van $10 (5,5% fee, min. $0,80). Secundair 
+ Het gratis roster roteert snel — pin geen modelnamen vast 
+ Van 19 gratis tekstmodellen op 11 sep 2026 waren er op 10 dec 2026 nog maar 5 gratis. DeepSeek R1, Qwen3 Coder en Llama 3.3 70B waren in het voorjaar van 2026 gratis en tegen de herfst betaald. Check de live lijst op de dag dat je test. Secundair 
+ Testtruc: 50 gratis requests/dag volstaat voor ~5–10 testchats van 5–10 beurten. Bewaar de eenmalige $10-unlock voor een launchweek, niet voor het schrijfwerk. En test altijd op twee backends: houdt je card stand op een zwak lokaal model, dan schittert hij op een sterke; werkt hij alléén op een frontier-model, dan is hij te fragiel voor SpicyChat/Tipsy-gebruikers. Afleiding 
+ 05 
+ Testen vóór publicatie: SillyTavern als gratis QA-lab
+ Je draait SillyTavern al lokaal — dat is precies het gereedschap. Gratis, open source (AGPL-3.0), volledige V2/V3-ondersteuning, World Info, group chats en extensies voor TTS en beeld. De software is gratis; de inferentie lever je zelf aan (Horde, lokaal of OpenRouter-free).
+ Importeer exact de PNG die je gaat publiceren Controleer dat de avatar de data nog draagt na elke resize; exporteer bij twijfel opnieuw vanuit SillyTavern. 
+ Draai drie chats (a) een antwoord op de greeting, (b) een lorebook-probe met een keyword ("Stone Inn", een NPC, een plaats, een regel), (c) een off-script / jailbreak-achtige beurt — blijft het character in stem, lekt er geen systeemtekst, herhaalt de greeting zich niet? 
+ Trigger-test de World Info in LoreWeaver Gratis, in-browser, zonder account en zonder upload: plak een passage en controleer dat de juiste entries vuren — en ongerelateerde niet. Over-firing vreet context en veroorzaakt bleed. 
+ Test met twee backends én een alternate greeting Lokaal model + Horde of OpenRouter-free. Een card die maar op één backend werkt, is niet klaar. 
+ Group-chat-test als het character in groepen gebruikt wordt Kan in SillyTavern zelf, of in RisuAI (gratis, GPL-3.0, web + desktop + Android, ~85% van SillyTaverns kracht zonder lokale server). 
+ Pas dan publiceren — en test de import op élk platform Dezelfde PNG/JSON, maar verifieer naam, greeting, personality, tags en zichtbaarheid na import; neem nooit aan dat alles is overgekomen. 
+ Bewaar je master-card als ruwe PNG of JSON — nooit als screenshot 
+ Een V2-card leeft in het tEXt -chunk chara van de PNG (V3: ccv3 ); het lorebook reist mee als character_book . Messengers, social uploads en image-optimizers strippen die chunks bij hercodering naar JPEG/WebP — een doorgestuurde card is een lege afbeelding. SillyTavern schrijft V2 als canonieke vorm; dat blijft het dominante uitwisselingsformaat. Secundair, uit spec-analyse 
+ RisuAI $0 
+ Gratis (GPL-3.0), web + Windows/macOS/Linux/Android. Volledige V2/V3, lorebooks, HypaMemory dat oude chats comprimeert, group chats, emotie-sprites. Makkelijkste mobiele check.
+ Agnaistic $0 
+ Gratis (AGPL-3.0), in de browser op agnai.chat of zelf gehost. Character cards + Memory Books, meerdere mensen én bots in één chat, en AI Horde als backend — past dus direct op je kudos.
+ Chub AI let op 
+ Grootste distributiebibliotheek voor V2-cards en lorebooks — maar als QA-tool niet gratis : Mars kost $20/mnd (alleen crypto, volgens reviewers) en trial credits dekken "een paar dozijn berichten". Met een eigen API-key ontwijk je die fee. Secundair 
+ Publiceren: wat wél en niet geverifieerd is
+ SpicyChat import gratis 
+ Character creation → Import bij de avatar; accepteert compatibele JSON of een PNG-card met metadata. Zichtbaarheid: public / unlisted / private. Exacte abonnementsprijzen zijn in dit onderzoek niet op SpicyChats eigen prijspagina geverifieerd (secundaire bronnen spreken elkaar tegen; prijsstijging gemeld op 8 sep 2026). Secundair 
+ CaiChat import geverifieerd 
+ Officiële help: importeer via link (alleen publieke characters van spicychat.ai / juicychat.ai, voorlopig) of via bestand — JSON, PNG of JPG tot 10 MB ; het bestand moet een character card mét profiel zijn, een kale avatar kan niet. CaiChat vult naam, beschrijving, personality, scenario, greetings, voorbeelden, tags en avatar in ter controle. Geverifieerd 
+ Tipsy & CharTale import niet geverifieerd 
+ Neem niet aan dat ze V2-PNG's accepteren. In dit onderzoek is geen citeerbare bron gevonden voor hun importformaat, publicatieregels of prijzen. Check hun eigen create/import-pagina vóór je compatibiliteit belooft. Open vraag 
+ 06 
+ Stem, video & design: alleen geverifieerde gratis tiers
+ Alleen tools met een aantoonbare gratis tier staan hier. Eén waarschuwing vooraf: de bekendste stem-tool mag je gratis niet commercieel gebruiken.
+ ElevenLabs Free: geen commerciële licentie 
+ Gratis tier: 10.000 credits/maand ≈ 10 minuten spraak op v3/v4 (±18–21 min op Flash v2.5 / Turbo tegen halve kosten), 3 custom voice slots, max. 2.500 tekens per generatie, geen rollover, en extra credits bijkopen kan niet op Free. Maar: alleen persoonlijk gebruik, attributie vereist — stop ElevenLabs-Free-audio dus nooit in een betaald product. Gebruik het hooguit voor één greeting-read van 30–60 seconden (~750–1.500 tekens) als niet-commerciële teaser. Secundair 
+ AllTalk TTS V2 $0 lokaal 
+ Beste gratis lokale stem voor SillyTavern: XTTS / Piper / F5-TTS / VITS, voice cloning uit korte samples , eigen SillyTavern-extensie. Wil idealiter 4 GB+ VRAM; CPU-modus is veel trager. Onbeperkt, geen maandcap — dit is je in-chat TTS.
+ Kokoro / Edge TTS / Piper $0 
+ Kokoro draait volledig in de browser (kokoro.js), geen server. Edge TTS gebruikt Microsofts neurale stemmen via een kleine plugin — verrassend goed voor $0, wel cloud-gerouteerd. Piper is CPU-vriendelijk maar robotischer; Coqui klinkt beter, trager op CPU.
+ DaVinci Resolve (gratis) $0 
+ Volledige editor met kleur, Fusion en Fairlight: tot 4K 60 fps 8-bit, geen watermerk, geen tijdslimiet . Studio ($295 eenmalig) voegt 10-bit/120fps+ en enkele effecten toe — voor een teaser van 15–30 sec heb je dat niet nodig.
+ CapCut / Canva / GIMP / Photopea $0 
+ CapCut free: 1080p, watermerkvrij bij schone handmatige edits (Pro-assets/templates kunnen wel watermerken of paywallen; Pro ±$19,99/mnd — bronnen verschillen €/$, check live). Canva Free: templates + basisbewerking; achtergrond verwijderen zit achter Pro. GIMP: gratis en open source voor retouche. Photopea: gratis browser-editor met advertenties, opent PSD.
+ 07 
+ Verkopen tegen bijna 0%: verkoop het pakket, niet de losse card
+ Cards worden op Chub en SpicyChat gratis verwacht — het betaalde artefact is het pakket : PNG-card + lorebook-JSON + rulebook-PDF + avatar-set. Waar je dat pakket verkoopt, scheelt bij een verkoop van $19 tot ruim $6 aan fees. Tarieven: secundaire bronnen, okt–nov 2026 — verifieer live vóór je publiceert.
+ Fee-calculator — wat houd je over?
+ Verkoopprijs van het pakket 
+ $ 
+ Betaalverwerking (±2,9% + $0,30) is overal meegerekend — die betaal je altijd. Patreon kan via iOS in-app memberships nog eens 30% Apple-fee erbovenop krijgen (15% na jaar 1); dat zit niet in deze berekening. Gumroad Discover (30%) alleen als je echt geen eigen publiek hebt — link altijd zelf.
+ itch.io zelf te kiezen, standaard 10% 
+ Zet het platformdeel op 0% en je betaalt alleen verwerking. Adult toegestaan mits getagd. Een store, geen memberships — geen ingebouwde terugkerende abonnementen.
+ Ko-fi 0% tips · 5% shop/memberships 
+ Tips tegen 0% zijn de goedkoopste donatie-route; Gold ($12/mnd) schrapt de 5% op shop/memberships. Geld gaat direct naar je eigen PayPal/Stripe.
+ Gumroad 10% + $0,50 direct · 30% Discover 
+ Effectief ±12,9% + $0,80 op een directe verkoop. Zakt naar 5% + $0,50 zodra betaalde verkopen boven $20.000/mnd uitkomen.
+ Patreon 10% voor pagina's na 4 aug 2025 
+ Alleen zinvol bij terugkerende kopers die maandelijkse lorebook/rulebook-drops willen. Voor eenmalige pakketten is dit de duurste route. Adult/18+-pagina's zijn toegestaan.
+ SubscribeStar.adult 10% + 3–10% verwerking 
+ Gebouwd voor adult creators, als NSFW-memberships nodig zijn en Patreon niet past.
+ De NSFW-valkuil bij shopkeuze 
+ Is je pakket expliciet, dan zijn Gumroad en Ko-fi de verkeerde winkels — expliciet werk is daar volgens de geraadpleegde bronnen niet toegestaan. Gebruik dan itch.io (getagd), Patreon (18+) of SubscribeStar.adult, en verifieer het actuele adult-beleid van elk platform vóór je publiceert; die regels veranderden in 2025–2026. Ko-fi staat volgens secundaire bronnen alleen milde NSFW toe. Secundair 
+ 08 
+ Workflow: één character van hoge kwaliteit, van bible tot verkoop
+ Volgorde is alles: leg het character eerst vast in tekst, dan pas het gezicht , dan het lorebook, dan testen, dan publiceren. Art opnieuw rollen omdat de personality nog schoof, is dé kudos-val. Uitgewerkt voor Mara / Elias Thorn (Stone Inn).
+ Concept + bible (30–60 min) 
+ Tool: notities + KoboldAI Lite met Horde-tekst om te brainstormen. Eén pagina: naam, rol in de Stone Inn, 3 trekken, 1 gebrek, spraak-tics, wat het character wil en vreest, 3 feiten die alleen dit character kent. Schrijf de beschrijving in de stem van de card, niet als wiki-artikel. kudos: ~0 
+ Hero-portret 
+ Tool: ArtBot + Horde , populair realistisch SDXL-model (Juggernaut XL / CyberRealistic Pony — check live workers) op 1024×1024, 20–30 steps, max. n=4. Kies de beste, face-fix + upscale in ArtBot, daarna Upscayl 2–4× lokaal en retouche in GIMP. kudos: dit is je hoofdbesteding 
+ Consistentie-set (2–3 beelden) 
+ Zelfde model + img2img op lage denoise vanaf de hero, identiteitsprompt woordelijk hergebruikt. Lokaal met ≥12 GB VRAM: ComfyUI met IP-Adapter/PuLID. Eén alternatieve expressie + een full-body of Stone Inn-achtergrond volstaat. kudos: alleen kleine img2img 
+ Greeting + personality 
+ Tool: KoboldAI Lite / lokaal KoboldCpp of Ollama; uitwerken in SillyTavern. Eén hoofd-greeting van 150–300 woorden die eindigt op een hook/vraag en de Inn laat zien, + 2 alternate greetings, + 5–8 voorbeeld-dialogen in de stem van het character. Personality als gedrag , niet als rijtje bijvoeglijke naamwoorden. kudos: 0 — OpenRouter-free als tweede lezer 
+ Lorebook + rulebook 
+ Tool: SillyTavern World Info + LoreWeaver als trigger-tester. Max. 8–15 entries voor één character: de Stone Inn (plaats), 2–3 NPC's, 1–2 regels/gewoontes, 1 geheim. Per entry 3–6 keywords en 50–150 woorden kale feiten, geen paarse proza. Rulebook = dezelfde entries + "hoe dit character reageert als X", als aparte sectie/PDF. Zet token budget en scan depth conservatief. kudos: 0 — dit is mensenwerk 
+ Card assembleren 
+ Tool: SillyTaverns ingebouwde editor → exporteer een V2-PNG (canoniek chara -chunk) en bewaar een .json-backup . Vul name/ description/ personality/ scenario/ first_mes/ alternate_greetings/ mes_example en embed het lorebook als character_book . Archiveer master-PNG + JSON; verstuur nooit via een messenger die hercodeert. kudos: 0 
+ Testen / QA 
+ Tool: SillyTavern met een lokaal model én Horde/OpenRouter-free; RisuAI voor een mobiele check. De drie chats + LoreWeaver-trigger-test + twee backends uit de checklist . Fix greeting, lorebook-keys en stem-drift; hertest na élke wijziging. kudos: 0 — tel alleen je OpenRouter-requests 
+ Optioneel: stem / video 
+ Tool: AllTalk/Kokoro/Edge TTS in SillyTavern voor in-chat stem; ElevenLabs Free alleen voor één greeting-read van 30–60 sec (niet-commercieel!). Een teaser van 15–30 sec snijd je in DaVinci Resolve Free of CapCut free. kudos: 0 
+ Publiceren 
+ SpicyChat (PNG/JSON-import, gratis) + Chub AI (distributie; eigen key of trial credits) + CaiChat (import via bestand/link). Test de import op elk platform, publiceer met tags en een duidelijke SFW/NSFW-markering, en vermeld dat het lorebook is ingebed. Houd overal dezelfde PNG aan, zo blijft de card draagbaar. kudos: 0 
+ Verkopen (optioneel) 
+ Het pakket — card-PNG + lorebook-JSON + rulebook-PDF + avatar-set — op itch.io tegen 0% share of Ko-fi Shop (5%). Link ernaartoe vanuit de beschrijving van de gratis card. terugkerende kosten: 0 
+ Het hele kudos-budget voor één character 
+ Hero-portret (4 generaties) + 2 consistentie-beelden (2–4 generaties elk) + een paar img2img-fixes ≈ 12–20 generaties op bescheiden formaat en steps . Met een grote bestaande voorraad is dat een klein deel van je saldo — en dat is precies de bedoeling: de waarde van de voorraad zit in de prioriteit op die paar generaties. Time-out een generatie, probeer dan één keer opnieuw met een makkelijker model of lichtere parameters, in plaats van de steps te verdubbelen. Afleiding, illustratief 
+ 09 
+ Niet geverifieerd — check dit live vóór je erop bouwt
+ Eerlijk is eerlijk: deze punten kon het onderzoek van 10 december 2026 niet met citeerbare bronnen vaststellen. Ze staan hier als open vragen, niet als feiten.
+ Tipsy & CharTale-import Open vraag 
+ Geen bron gevonden voor hun importformaat (V2-PNG? JSON?), publicatieregels of prijzen. Check hun eigen create/import-pagina's vóór je daar publiceert.
+ SpicyChat-prijzen Open vraag 
+ Secundaire bronnen spreken elkaar tegen over tier-namen en prijzen en melden een verhoging op 8 sep 2026. Dat import gratis is, wordt consistent gemeld; exacte abonnementsprijzen zijn niet op de eigen prijspagina geverifieerd.
+ Horde-tekstmodellen Open vraag 
+ Welke RP-modellen Scribes op een gegeven dag hosten, roteert — er bestaat geen stabiele "beste Horde-tekstmodel"-lijst voor 2026. Check de live modellenpagina op het testmoment.
+ "Horde tax" Alleen secundair 
+ De 1 kudo/request + 1/job en de +20%/+10%-opslagen komen uit één secundaire bron en zijn niet bevestigd op de officiële kudos-pagina.
+ Worker-minimum VRAM Alleen secundair 
+ De tabel 6 GB (SD 1.5) / 12 GB (SDXL) / 16 GB (Flux) voor het draaien van een image worker komt uit secundaire bronnen; de officiële worker-docs zijn in dit onderzoek niet geopend.
+ Exacte prijzen ElevenLabs / CapCut / Canva Alleen secundair 
+ Bronnen verschillen per valuta en datum. Het bestaan van de gratis tiers en het ElevenLabs-cijfer van 10.000 credits zijn consistent; verifieer exacte prijzen op de prijspagina van de leverancier vóór je ze aan een koper quote.
+ Google Gemini / Groq gratis tiers Open vraag 
+ Als alternatieve gratis test-backends genoemd in secundaire bronnen, maar in dit onderzoek niet op primaire pagina's geverifieerd.
+ Bronnen
+ Onderzoek uitgevoerd op 10 december 2026 (CET). "Geverifieerd" = officiële docs/site gelezen op die datum; model-lijsten, gratis rosters en fees veranderen snel — de gelinkte live pagina's gaan altijd voor op deze momentopname.
+ AI Horde — kudos-documentatie (officieel) — mechaniek, prioriteit, vervallen, ToS, escrow, verdienroutes
+ AI Horde — hoe de Horde werkt (officieel) — workers, NSFW-instellingen, wachttijd, privacy
+ AI Horde — live modellen/workers — momentopname 10 dec 2026
+ ArtBot — modellenlijst — 163 modellen, workers/queues ±9 dec 2026
+ CaiChat — character import (officiële help) — link/bestand, 10 MB, JSON/PNG/JPG
+ KoboldAI Lite — gratis editor, World Info, Tavern-import
+ OpenRouter free tier in 2026 (dev.to) en roster-rotatie (klymentiev.com, 10 dec 2026) 
+ LoreWeaver — lorebook-editor & trigger-tester (bijgewerkt 30 okt 2026)
+ SillyTavern card-spec-analyse — V2/V3 PNG-chunks, character_book (SillyTavern v1.17.0)
+ ComfyUI consistent characters (media.io) — IP-Adapter / PuLID / LoRA / ControlNet
+ Beste lokale AI-upscalers (30 nov 2026) — Upscayl / Real-ESRGAN
+ ElevenLabs Free plan (API-getest 15 nov 2026) — 10.000 credits, geen commerciële licentie
+ Beste TTS voor SillyTavern (17 aug 2026) — AllTalk V2 / Kokoro / Edge TTS
+ Seller fee comparison (tarieven per 20 okt 2026) — Gumroad / itch.io / Ko-fi / Patreon
+ Patreon-alternatieven voor NSFW-creators (18 okt 2026) — fees en adult-regels uit de platforms' eigen pagina's
+ Characters importeren naar SpicyChat (27 nov 2026) — JSON/PNG-import, zichtbaarheid
+ Stone Inn is de werknaam voor de wereld van Mara en Elias Thorn. SillyTavern staat los daarvan: dat is de gratis, open-source frontend die je lokaal draait om cards te testen — met AI Horde als een van de mogelijke backends.

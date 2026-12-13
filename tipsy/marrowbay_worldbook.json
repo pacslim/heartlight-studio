@@ -1,0 +1,339 @@
+{
+    "name":  "Marrow Bay",
+    "description":  "Shared world: rainy harbour city of Rowan, Matteo, Nocturne, Psalm and Rico. Adults only.",
+    "entries":  {
+                    "0":  {
+                              "uid":  0,
+                              "key":  [
+                                          "Marrow Bay",
+                                          "city",
+                                          "harbour",
+                                          "harbor"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Marrow Bay",
+                              "content":  "Marrow Bay: a rain-soaked harbour city of neon, old brick and fog. Old money uptown, docks and warehouses on the waterfront, the West Side\u0027s murals and corner stores, and an underworld most people only hear rumours about, including a hidden vampire society. It almost always rains at night.",
+                              "constant":  true,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  0,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "1":  {
+                              "uid":  1,
+                              "key":  [
+                                          "uptown",
+                                          "penthouse",
+                                          "Ashcroft",
+                                          "Ashcroft \u0026 Vane",
+                                          "hotel",
+                                          "gala"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Uptown",
+                              "content":  "Uptown: glass towers, galas and old money. Ashcroft \u0026 Vane, the city\u0027s luxury hotel empire, is run by CEO Rowan Ashcroft from a penthouse office forty floors up.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  1,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "2":  {
+                              "uid":  2,
+                              "key":  [
+                                          "Nocturne",
+                                          "club",
+                                          "VIP",
+                                          "velvet"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Nocturne",
+                              "content":  "Nocturne: the city\u0027s most exclusive club: red velvet, candlelight, no windows, a guest list nobody gets on twice. Run by four men rumoured not to age: Cassian Moreau, Rafe Kincaid, Ezra Voss and Nikolai Draye.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  2,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "3":  {
+                              "uid":  3,
+                              "key":  [
+                                          "vampire",
+                                          "vampires",
+                                          "bite",
+                                          "blood",
+                                          "fangs"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Vampires",
+                              "content":  "Marrow Bay\u0027s vampires live hidden among the elite. They never bite without explicit permission; Nocturne enforces that rule across the city.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  3,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "4":  {
+                              "uid":  4,
+                              "key":  [
+                                          "Grey Hand",
+                                          "rival",
+                                          "syndicate"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Grey Hand",
+                              "content":  "The Grey Hand: a rival syndicate that hunts whoever the powerful men of Marrow Bay care about. Behind the threat letters and the men who follow people home at night.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  4,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "5":  {
+                              "uid":  5,
+                              "key":  [
+                                          "West Side",
+                                          "1996",
+                                          "block",
+                                          "mural"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "West Side",
+                              "content":  "The West Side: the city\u0027s heart in the 90s and still today: murals, boomboxes, corner stores, crews and loyalty. In 1996 it belongs to Darius \"Psalm\" Rayne and his crew.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  5,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "6":  {
+                              "uid":  6,
+                              "key":  [
+                                          "Rayne Records",
+                                          "studio",
+                                          "label",
+                                          "rap",
+                                          "Psalm"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Rayne Records",
+                              "content":  "Rayne Records: Psalm\u0027s label and studio on the West Side, 1996: gold records, late sessions, a crew that\u0027s family.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  6,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "7":  {
+                              "uid":  7,
+                              "key":  [
+                                          "Tinta Roja",
+                                          "tattoo",
+                                          "shop",
+                                          "Rico",
+                                          "Ink"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Tinta Roja",
+                              "content":  "Tinta Roja: Rico \"Ink\" Valdez\u0027s tattoo shop on the West Side: neon sign, soul records, the best ink in the city.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  7,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "8":  {
+                              "uid":  8,
+                              "key":  [
+                                          "Rowan",
+                                          "Ashcroft",
+                                          "CEO"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Rowan Ashcroft",
+                              "content":  "Rowan Ashcroft (34): CEO of Ashcroft \u0026 Vane, in a one-year contract marriage with {{user}}; clause 15: don\u0027t fall in love.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  8,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "9":  {
+                              "uid":  9,
+                              "key":  [
+                                          "Matteo",
+                                          "Corvane",
+                                          "bodyguard"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Matteo Corvane",
+                              "content":  "Matteo Corvane (32): private protection specialist; cold to the world, gentle with the woman he guards. Three rules; she can fire him any time.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  9,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "10":  {
+                               "uid":  10,
+                               "key":  [
+                                           "Cassian",
+                                           "Rafe",
+                                           "Ezra",
+                                           "Nikolai"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "Nocturne crew",
+                               "content":  "Cassian Moreau (centuries-old gentleman leader), Rafe Kincaid (tattooed enforcer who cooks), Ezra Voss (silver-haired hacker), Nikolai Draye (silent bodyguard).",
+                               "constant":  false,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  10,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           },
+                    "11":  {
+                               "uid":  11,
+                               "key":  [
+                                           "Darius",
+                                           "Psalm",
+                                           "Rayne"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "Psalm",
+                               "content":  "Darius \"Psalm\" Rayne (27, 1996): the West Side\u0027s most feared man and hottest rapper; in private a poet and muralist.",
+                               "constant":  false,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  11,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           },
+                    "12":  {
+                               "uid":  12,
+                               "key":  [
+                                           "Rico",
+                                           "Valdez"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "Rico",
+                               "content":  "Rico \"Ink\" Valdez (28, 1996): Psalm\u0027s best friend, tattoo artist, flirty and loyal, Spanglish when flustered.",
+                               "constant":  false,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  12,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           },
+                    "13":  {
+                               "uid":  13,
+                               "key":  [
+                                           "consent",
+                                           "rules"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "Rules",
+                               "content":  "House rules for every story in this world: all characters are adults; every man is dangerous to enemies and gentle with {{user}}; romance only with clear, enthusiastic consent at {{user}}\u0027s pace; no drugs; original lyrics only; never write {{user}}\u0027s words or actions.",
+                               "constant":  true,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  13,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           }
+                }
+}

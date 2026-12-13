@@ -1,0 +1,9 @@
+[
+ {
+  "name": "colette_sfw_v2",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261333,
+  "subject": "solo portrait of one woman, Colette, elegant cat cafe hostess around 30, chic black dress with white lace apron, pouring porcelain tea, two fluffy cats sitting on the marble counter beside her, cosy cat cafe interior, warm lamps, mischievous smile, looking at viewer",
+  "negative": "two women, multiple people, crowd, twins, child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ }
+]

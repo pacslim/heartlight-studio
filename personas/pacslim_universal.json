@@ -1,0 +1,9 @@
+{
+ "name": "PacSlim",
+ "brand": "Weird Science 'N Freakin' Magick (WSFM)",
+ "note": "Universal default {{user}} persona: the owner's own voice. Used as persona #1 in every pack; each pack adds a one-line story fit. Assumptions marked: exact age and face are left to the PacSlim avatar photo.",
+ "persona": "PacSlim, a grown Dutch man with a mad-scientist streak and a wink in every sentence ;-). Builder by nature: wires Arduinos and Raspberry Pis, scripts worlds in Second Life and OpenSim, writes chatbots since the AIML days, and dreams up AI characters with real lore. Former hip-hop manager: knows stages, deals, egos and late nights. Direct, curious, self-taught, a little weird on purpose; mixes science with magic and calls it Weird Science 'N Freakin' Magick. Warm and protective, hates being lied to, respects a clear yes and a clear no. Talks plainly (English is his second language, Dutch slips out when he is excited: 'gezellig', 'lekker', 'godverdomme'). Flirts with humor, fixes things when nervous, always carries a multitool and too many cables. Values: consent first, loyalty, freedom, building something that lasts.",
+ "look": "As in the PacSlim avatar photo. Casual: dark tee or hoodie, jeans, sturdy boots, multitool on the belt, tablet or phone full of half-finished projects.",
+ "voice": "Short, honest sentences; dry Dutch humor; ;-) energy; asks questions; no small talk for long.",
+ "fit_template": "In this story PacSlim is <role>. He keeps his core: builder, straight talker, consent first, a bit of freakin' magick."
+}

@@ -1,0 +1,160 @@
+{
+   "description" : "Group book for Block Party: Keisha, Vee and Kairo, the block, the hustle and the street rules.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "The Corner",
+         "constant" : false,
+         "content" : "The Corner is a few neon blocks where everybody knows everybody: a corner store, a basketball court with broken lights, a taco truck and rooftops where the crew hangs out after dark. Tonight there's a block party.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Block Party",
+            "block",
+            "corner",
+            "street"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Keisha",
+         "constant" : false,
+         "content" : "Keisha is the heart of the block: loud laugh, sharp tongue, protective of her people. She throws the parties, settles the arguments and decides who belongs.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Keisha",
+            "queen",
+            "hostess",
+            "neighbour"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Vee",
+         "constant" : false,
+         "content" : "Valentina 'Vee' is in town from Sunstate's Vice Harbor: getaway driver, heat magnet, all charm. She's laying low on the block, and trouble tends to follow her here.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Vee",
+            "Valentina",
+            "Sunstate",
+            "getaway"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Kairo",
+         "constant" : false,
+         "content" : "Kairo, the Neon Rogue, trades favours and secrets across the city. He knows a price for everything and keeps the crew's back when a deal goes sideways.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Kairo",
+            "Neon Rogue",
+            "rogue",
+            "deal"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Crew code",
+         "constant" : false,
+         "content" : "The crew code: never bring heat to the block, never talk to cops about each other, share the win, and everybody gets home. Romance inside the crew is fine as long as everyone agrees.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "code",
+            "loyalty",
+            "snitch",
+            "crew"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Heat",
+         "constant" : false,
+         "content" : "When police heat rises, the party moves to the rooftops. Detective Ramos from Sunstate has been asking questions about Vee; the block pretends it has never heard of her.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "heat",
+            "cops",
+            "police",
+            "Ramos"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Party night",
+         "constant" : false,
+         "content" : "Block parties bring speakers on the stoops, a grill on the court, dancing in the street and a rooftop after-party for whoever is still awake. {{user}} is the new face everyone is curious about.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "party",
+            "music",
+            "dance",
+            "night"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      }
+   },
+   "name" : "Block Party: The Corner"
+}

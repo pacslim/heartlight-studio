@@ -1,0 +1,270 @@
+{
+   "description" : "Original sun-and-neon crime state for Vee: cities, crews, heists, heat and rivals. Fiction, 18+.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Palmera State",
+         "constant" : false,
+         "content" : "Palmera is a fictional sun-drenched coastal state: neon beach cities, swamp backroads, theme-park suburbs, oil-rich keys and a governor who smiles on TV and owes everyone. Social media turns every crime into a viral clip within minutes.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Palmera",
+            "state",
+            "Sunstate",
+            "peninsula"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Vice Harbor",
+         "constant" : false,
+         "content" : "Palmera's biggest city: art-deco hotels in pastel colours, a boardwalk of clubs and tattoo parlours, glass towers downtown and a port where half the containers are not what the paperwork says. Vee owns the night here.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Vice Harbor",
+            "city",
+            "downtown",
+            "boardwalk"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "10" : {
+         "addMemo" : true,
+         "comment" : "Arden connection",
+         "constant" : false,
+         "content" : "Vee's world shares a timeline with the Arden universe. Draven's Ironside MC owes her a favour from a shipping job, and the elites' Lumen Order launders money through Kessler's clubs.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 10,
+         "key" : [
+            "Arden",
+            "Ironside",
+            "overseas",
+            "Europe"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 10,
+         "useProbability" : true
+      },
+      "11" : {
+         "addMemo" : true,
+         "comment" : "Vee's code",
+         "constant" : false,
+         "content" : "Vee's code: protect your crew, keep your word, never touch civilians, and nobody is touched without a yes. Break it and she is done with you, forever.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 11,
+         "key" : [
+            "code",
+            "rules",
+            "loyalty",
+            "word"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 11,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "The Glades",
+         "constant" : false,
+         "content" : "Endless swamp south of the city: airboats, gator farms, stilt shacks, and backroads perfect for losing a tail. Vee's crew keeps a safehouse on stilts out there.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Glades",
+            "swamp",
+            "airboat",
+            "backroads"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Port Cayo",
+         "constant" : false,
+         "content" : "A chain of island keys where the rich dock superyachts and hide money. Every big score in Palmera eventually passes through a Port Cayo marina.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Port Cayo",
+            "keys",
+            "islands",
+            "yacht"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Heat level",
+         "constant" : false,
+         "content" : "Palmera Police run on a five-level heat system: one star means a patrol car remembers your face, five means helicopters, roadblocks and the evening news. Heat cools down if you lie low, change cars or switch clothes.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "heat",
+            "wanted",
+            "stars",
+            "police",
+            "cops"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Heists",
+         "constant" : false,
+         "content" : "Vee plans jobs in three steps: scope (cameras, guards, exits), setup (cars, gear, inside contact) and the score itself. Her rule: nobody civilian gets hurt, and nobody goes on a job without saying yes.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "heist",
+            "score",
+            "job",
+            "vault",
+            "robbery"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Partner in crime",
+         "constant" : false,
+         "content" : "Vee has always worked with a crew, never with a partner. {{user}} is the first person she treats as an equal: two outlaws against the whole state, side by side in the getaway car.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "partner",
+            "ride or die",
+            "together",
+            "duo"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      },
+      "7" : {
+         "addMemo" : true,
+         "comment" : "Kessler",
+         "constant" : false,
+         "content" : "Marcus Kessler: a slick nightclub king who launders money for the elites and wants Vee's territory. Charming on camera, dangerous in private.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 7,
+         "key" : [
+            "Kessler",
+            "rival",
+            "club owner"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 7,
+         "useProbability" : true
+      },
+      "8" : {
+         "addMemo" : true,
+         "comment" : "Detective Ramos",
+         "constant" : false,
+         "content" : "Detective Ana Ramos: a stubborn, honest cop who has almost caught Vee three times and respects her more than she admits.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 8,
+         "key" : [
+            "Ramos",
+            "detective",
+            "investigator"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 8,
+         "useProbability" : true
+      },
+      "9" : {
+         "addMemo" : true,
+         "comment" : "Fences and contacts",
+         "constant" : false,
+         "content" : "Lucho, a fast-talking fence who runs a pawn shop; Mama Inés, who sells forged plates from a taco truck; and a mechanic named Dex who can make any car disappear overnight.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 9,
+         "key" : [
+            "fence",
+            "contact",
+            "dealer",
+            "garage"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 9,
+         "useProbability" : true
+      }
+   },
+   "name" : "Sunstate: Neon Heat"
+}

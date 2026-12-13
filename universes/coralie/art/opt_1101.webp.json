@@ -1,0 +1,15 @@
+{
+ "prompt": "cheerful adult woman age 26, hairstylist, warm smile, sun-kissed tan skin, freckles, long wavy honey-copper hair with a few beach-braids, hazel eyes, mint linen salon apron over a white sleeveless top, scissors and comb in a hip pouch, bright open-air beach salon with palm shade and turquoise sea behind, fully clothed, waist-up portrait, anime-semi-real illustration, expressive face",
+ "seed": "1101",
+ "model": "Juggernaut XL",
+ "params": {
+  "sampler_name": "k_euler_a",
+  "steps": 28,
+  "cfg_scale": 6.5,
+  "width": 832,
+  "height": 1216,
+  "karras": true,
+  "hires_fix": false,
+  "clip_skip": 1
+ }
+}

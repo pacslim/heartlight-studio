@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Heartlight Phone Candid",
+  "info": "Unfiltered phone look like the Botreon explore page: low res, mirror selfies, screenshots, Instagram/social media shots with no filter, flash, grain; faces often half hidden behind a hand, phone, cat or small dog. Photoreal, so only for platforms that allow it (Botreon, Tipsy), never SpicyChat. Fictional, clearly adult people; no real-person likeness. 9:16.",
+  "prompt": "{p}, low res, amateur shot, phone screenshot, photo taken in a mirror, instagram story shot, no filter, unedited, raw social media photo, front camera, phone flash, jpeg artifacts, grainy, casual snapshot, real messy background, face partly hidden behind a hand or a pet, adult ### {np}, high res, 4k, 8k, hdr, masterpiece, best quality, beauty filter, edited, retouched, airbrushed, professional photography, studio lighting, cinematic, film still, dslr, bokeh, 3d render, anime, illustration, painting, plastic skin, child, teen, young-looking, underage, school uniform, celebrity, nude, text, watermark, logo, extra fingers, extra hands, deformed hands, distorted face",
+  "tags": "photoreal, smartphone, candid, botreon, heartlight",
+  "models": "ICBINP XL",
+  "sampler": "k_dpmpp_2m",
+  "cfg": "4",
+  "steps": "30",
+  "w": "768",
+  "h": "1344",
+  "clip": "1",
+  "horde_id": "9cfc279b-2f10-4c23-9cb5-fbe3bb8c7ea3",
+  "version": 4
+ }
+]

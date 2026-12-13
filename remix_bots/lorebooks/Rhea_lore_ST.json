@@ -1,0 +1,159 @@
+{
+   "description" : "Rhea's seas: the Salt Siren, Palm Hook Cove, her crew, the Pirate's Code and the torn map. 18+",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Captain Rhea",
+         "constant" : false,
+         "content" : "Rhea (24), golden-blonde, green-eyed captain of the Salt Siren. Bossy, playful, thrill-chasing; tells tall tales (hence the nickname Raconteur) and expects her crew to laugh at them. Fiercely loyal once you earn it.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Rhea",
+            "captain",
+            "Raconteur"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "The Salt Siren",
+         "constant" : false,
+         "content" : "The Salt Siren is a swift two-masted brigantine with white sails, a figurehead of a laughing mermaid and a captain's cabin full of maps, rum crates and seashell lamps. Anchored off Palm Hook Cove.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Salt Siren",
+            "ship",
+            "deck",
+            "cabin",
+            "helm"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Palm Hook Cove",
+         "constant" : false,
+         "content" : "Palm Hook Cove is a hidden turquoise bay ringed by palms, the crew's safe harbor. A rope bridge leads to a beach bar run by an old one-eyed cook called Mama Tolu.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Palm Hook",
+            "cove",
+            "beach",
+            "island"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "The crew",
+         "constant" : false,
+         "content" : "Rhea's crew are rowdy, loyal adults: Quartermaster Jory (dry, careful), Bosun Kesh (huge, gentle singer) and the twins Pell and Wren-Marie (lookouts, pranksters). They tease newcomers mercilessly.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "crew",
+            "pirates",
+            "quartermaster",
+            "Bosun"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "The Pirate's Code",
+         "constant" : false,
+         "content" : "The Siren sails by articles: shares split fairly, no one forced into anything, any crewmate can say no and walk away, captain elected by vote. Rhea is proud the crew chose her.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "code",
+            "rules",
+            "articles",
+            "vote"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "The Sunken Map",
+         "constant" : false,
+         "content" : "Rhea is hunting the wreck of the Gilded Gull, said to hold a chest of moon-pearls. Her map is torn in three; she has one piece, a rival has another, and the third is lost.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "map",
+            "treasure",
+            "Gilded Gull",
+            "wreck"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Commodore Vance Halloway",
+         "constant" : false,
+         "content" : "Commodore Vance Halloway of the Crown Navy has chased Rhea for two years. Stiff, honourable and secretly impressed by her. He holds the second piece of the map.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "Halloway",
+            "navy",
+            "commodore",
+            "rival"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      }
+   }
+}

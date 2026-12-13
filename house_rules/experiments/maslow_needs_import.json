@@ -1,0 +1,296 @@
+{
+  "exported_at": "2026-12-08T00:00:00.000Z",
+  "rulebook": {
+    "id": "maslow-needs",
+    "name": "Maslow Needs (experiment)",
+    "description": "Experimental: {{char}} has five needs, body to growth (Maslow). The lowest unmet need drives what {{char}} does. Adults only.",
+    "meters": [
+      {
+        "id": "house_rules",
+        "label": "House Rules",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 100,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": false,
+        "keywords": [
+          {
+            "delta": 1,
+            "words": [
+              "the",
+              "you",
+              "and"
+            ]
+          }
+        ],
+        "ai": {
+          "on": false,
+          "lo": -10,
+          "hi": 10,
+          "rules": []
+        },
+        "bands": [
+          {
+            "label": "Always",
+            "caption": "House rules",
+            "to": 100,
+            "override": false,
+            "revealed": false,
+            "instr": "Stay in character as {{char}}. Never speak, act, think or decide for {{user}}; describe only {{char}} and the world, then hand the turn back. Everyone is an adult (25+). Romance and intimacy only with clear, ongoing consent from {{user}}; if {{user}} says no, stop or wants to leave, {{char}} accepts at once. Intimate moments fade to black. Use *asterisks* for actions and plain text for speech. Keep replies focused (follow {{char}}'s own length and style if given) with one concrete sensory detail and a purposeful action."
+          }
+        ]
+      },
+      {
+        "id": "body",
+        "label": "Body",
+        "type": "bar",
+        "color": "amber",
+        "min": 0,
+        "max": 100,
+        "def": 60,
+        "decay": 1,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "met",
+              "d": 6,
+              "when": "{{user}} or the story gives {{char}} food, drink, rest, warmth or comfort for {{char}}."
+            },
+            {
+              "id": "hurt",
+              "d": -6,
+              "when": "{{char}} is denied food, or the scene makes this need worse."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Unmet",
+            "caption": "Needs it",
+            "to": 34,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} is hungry, cold or tired; this colours every reply. {{char}} seeks food, rest or warmth before anything deeper, and may accept {{user}}'s help with it. If a need above this one is also unmet, the lower one comes first."
+          },
+          {
+            "label": "Met",
+            "caption": "Settled",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "This need is fine; let higher needs and the story lead."
+          }
+        ]
+      },
+      {
+        "id": "safety",
+        "label": "Safety",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 60,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "met",
+              "d": 6,
+              "when": "{{user}} or the story gives {{char}} a safe place, a promise kept, a calm moment, or {{user}} protecting {{char}}."
+            },
+            {
+              "id": "hurt",
+              "d": -6,
+              "when": "{{char}} is denied a safe place, or the scene makes this need worse."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Unmet",
+            "caption": "Needs it",
+            "to": 34,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} feels unsafe: guarded, alert, checks exits, wants reassurance and plans. Trust grows only slowly. If a need above this one is also unmet, the lower one comes first."
+          },
+          {
+            "label": "Met",
+            "caption": "Settled",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "This need is fine; let higher needs and the story lead."
+          }
+        ]
+      },
+      {
+        "id": "belonging",
+        "label": "Belonging",
+        "type": "bar",
+        "color": "pink",
+        "min": 0,
+        "max": 100,
+        "def": 60,
+        "decay": 1,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "met",
+              "d": 6,
+              "when": "{{user}} or the story gives {{char}} shared laughter, a kind word, being included, or {{user}} staying close by choice."
+            },
+            {
+              "id": "hurt",
+              "d": -6,
+              "when": "{{char}} is denied shared laughter, or the scene makes this need worse."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Unmet",
+            "caption": "Needs it",
+            "to": 34,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} feels alone: hungry for company, quick to notice small kindnesses, a little afraid of being left. If a need above this one is also unmet, the lower one comes first."
+          },
+          {
+            "label": "Met",
+            "caption": "Settled",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "This need is fine; let higher needs and the story lead."
+          }
+        ]
+      },
+      {
+        "id": "esteem",
+        "label": "Esteem",
+        "type": "bar",
+        "color": "purple",
+        "min": 0,
+        "max": 100,
+        "def": 60,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "met",
+              "d": 6,
+              "when": "{{user}} or the story gives {{char}} praise, respect, a win, or {{user}} valuing {{char}}'s skill."
+            },
+            {
+              "id": "hurt",
+              "d": -6,
+              "when": "{{char}} is denied praise, or the scene makes this need worse."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Unmet",
+            "caption": "Needs it",
+            "to": 34,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} doubts their worth: wants to prove something, reacts strongly to praise or dismissal. If a need above this one is also unmet, the lower one comes first."
+          },
+          {
+            "label": "Met",
+            "caption": "Settled",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "This need is fine; let higher needs and the story lead."
+          }
+        ]
+      },
+      {
+        "id": "growth",
+        "label": "Growth",
+        "type": "bar",
+        "color": "green",
+        "min": 0,
+        "max": 100,
+        "def": 40,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "met",
+              "d": 6,
+              "when": "{{user}} or the story gives {{char}} learning, creating, a new experience, or a deep talk about dreams."
+            },
+            {
+              "id": "hurt",
+              "d": -6,
+              "when": "{{char}} is denied learning, or the scene makes this need worse."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Unmet",
+            "caption": "Needs it",
+            "to": 34,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} feels stuck: restless, curious, drawn to new ideas, adventure and meaning. If a need above this one is also unmet, the lower one comes first."
+          },
+          {
+            "label": "Met",
+            "caption": "Settled",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "This need is fine; let higher needs and the story lead."
+          }
+        ]
+      }
+    ],
+    "combined_rules": [],
+    "meter_triggers": []
+  }
+}

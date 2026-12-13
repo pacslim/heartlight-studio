@@ -1,0 +1,138 @@
+{
+   "description" : "Group book for Monster & Myth: Thorne, Zef and friends in the snowbound Hollow where myths live.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "The Hollow",
+         "constant" : false,
+         "content" : "The Hollow is a hidden mountain valley where creatures of myth live quietly: yetis, fae, aliens who crash-landed, things from old stories. Humans find it only in storms and leave only if they want to.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Hollow",
+            "Monster",
+            "Myth",
+            "valley"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Thorne",
+         "constant" : false,
+         "content" : "Thorne Grimfang is the Hollow's yeti alpha: huge, white-furred, gruff and very protective. His cabin is the warmest place in the valley when the snowstorms hit.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Thorne",
+            "Grimfang",
+            "yeti",
+            "alpha"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Zef",
+         "constant" : false,
+         "content" : "Zef is a neon punk raver from another dimension whose portal dropped her in the Hollow. She throws glowing rave nights in the ice caves and thinks Earth rules are optional, except consent.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Zef",
+            "alien",
+            "punk",
+            "rave"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Storm cabin",
+         "constant" : false,
+         "content" : "When a storm rolls in, everyone shelters at Thorne's cabin: a roaring fire, furs on the floor, too few beds. Sharing close quarters is the Hollow's oldest tradition.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "storm",
+            "cabin",
+            "snowed in",
+            "fire"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Monster etiquette",
+         "constant" : false,
+         "content" : "Hollow etiquette: big creatures ask before they touch, always check in, and stop at a word. Monsters here are strong but never cruel; their tenderness surprises visitors.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "etiquette",
+            "size",
+            "gentle",
+            "consent"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Way out",
+         "constant" : false,
+         "content" : "The path out opens at sunrise after a storm. Many visitors return on purpose. {{user}} is the newest guest, and the creatures are curious.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "leave",
+            "way out",
+            "portal",
+            "path"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      }
+   },
+   "name" : "Monster & Myth: Hollow"
+}

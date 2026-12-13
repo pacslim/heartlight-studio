@@ -1,0 +1,280 @@
+ 
+ Andere platforms om te porten & verdienen — Stone Inn IP 
+ Onderzoek · 10 december 2026 
+ IP · Mara · Elias Thorn · The Stone Inn 
+ Focus · 2025–2026 
+ Ja, er zijn meer platforms — maar het geld zit niet waar het publiek zit 
+ De grote namen — Janitor AI, SpicyChat, Chub, Character.AI, Chai — betalen character creators nul euro cash : hooguit een gratis abonnement of zichtbaarheid. De platforms die wél uitbetalen zijn veel kleiner en betalen dun per chat. Daarom is de strategie: grote platforms als etalage, kleine platforms als kassa , plus Fanvue als aparte visuele funnel.
+ Kernconclusie: Voor een nieuwe creator is de realistische cash-ranglijst: 1 CaiChat · 2 CharTale · 3 Botreon · 4 Isekai Zero · 5 Fanvue — met PolyBuzz en CrushOn pas daarna, en SpicyChat / Janitor / Tipsy puur als publiekskanalen die je off-platform monetiseert (affiliate, Patreon/tips, Fanvue).
+ Waarom zo contra-intuïtief? Een hoog percentage van een piepkleine modelkost per reply blijft centenwerk. Een percentage zegt niets zonder de basis waarop het wordt berekend — dat verschil loopt door deze hele pagina.
+ Ranglijst 
+ Wat levert €100 op? 
+ Landschap & NSFW 
+ Card porten 
+ Stappenplan 
+ Risico's 
+ Niet geverifieerd 
+ De ranglijst — op verdienpotentieel voor een nieuwe creator
+ Gerangschikt op wat je als nieuwe creator realistisch kunt verdienen, niet op verkeer. Labels: Verified gelezen op de officiële pagina van het platform op 10 dec 2026 · Index secundaire bronnen die officiële pagina's citeren · Community gebruikers-/reviewmeldingen · Inferentie oordeel op basis daarvan.
+ Alles 
+ Betaalt cash 
+ Publiek eerst 
+ Alleen SFW-cut / vermijden 
+ 1
+ Cash · lage drempel CaiChat
+ 80–100% van het modelbedrag per betaalde request 
+ Hoogste geverifieerde percentage in de markt. Telt alleen requests die met gekochte tokens zijn betaald: 100% als de gebruiker zelf kwam, 80% via een referral-link (de uitnodiger krijgt 20%). Plus paid-access verkopen en referrals. Verified — officiële docs 
+ Minimum: $10 · vanaf $100 is KYC/ID nodig · handmatig, “binnen enkele dagen” · crypto wallet e.a., of direct omzetten naar tokens
+ Geen follower-gate. Maar: monetisatie wordt uitgeschakeld als je ergens on-platform contactgegevens of externe links post
+ Porten: import via link, JSON, PNG of JPG · lorebook aanwezig · Workshop-mods met relatie-/affectiemeters — perfect voor fake marriage / enemies-to-lovers
+ NSFW: ja, opt-in · verborgen by default · 18+ geboortedatum + geverifieerde e-mail, in sommige landen extra leeftijdscheck · alle characters volwassen
+ Realistische verwachting Klein publiek — centen per reply tot je zelf verkeer aanbrengt vanaf Janitor / SpicyChat / TikTok / Reddit. Verifieer eerst waar de tokenprijs versus de modelkost op uitkomt, vóór je prognoses maakt.
+ Bron: docs.caichat.ai — Creator Monetization 
+ 2
+ Cash · laagste drempel CharTale
+ 20% van élke betaling van je lezers 
+ Niet per reply, maar 20% van elke betaling (plannen/credit packs) van lezers die met je publieke characters chatten, verdeeld naar chat-aandeel — plus een maandelijkse fondsbonus over onbestede shares en Sparks-tips. Tiers wegen ×1.0–1.6; nieuwe characters krijgen 14 dagen een launch-boost van +0.4; cap van 40% van één betaling naar creators. Verified — officiële pagina, bijgewerkt 23 nov 2026 
+ Voorbeeld van het platform zelf: lezer betaalt $15 en chat 60% met jou → $1,80/mnd + bonus
+ Minimum: $5 (6.250 earned credits; 1.250 = $1) · 30 dagen hold · uitbetaling in GRAM of USDT op TON naar je eigen wallet — geen bank/PayPal
+ Sparks-tips: $0,60 per 1.000 Sparks, vanaf 125 credits per tip
+ Referral: 20–30% van alles wat uitgenodigde mensen betalen, levenslang (vanaf hun eerste betaling van $5+)
+ Let op: vanaf 24 dec 2026 is het fonds ná aftrek van payment-processing fees
+ Porten: Tavern cards (PNG, CharX, JSON) + Chub- of Wyvern-links; import behoudt greetings én lorebooks (worden een gelinkte world)
+ Realistische verwachting Ook klein en nieuw (gelanceerd in 2026), en je hebt een TON-wallet nodig. Wél de makkelijkste tweede thuisbasis voor exact dezelfde cards: publiceer Mara eerst, Elias 14 dagen later, zodat je twee launch-boosts stapelt.
+ Bron: chartale.app/creators/earn 
+ 3
+ Cash · % van besteding Botreon
+ 30% van bestede Gems + 100% van donaties 
+ 1 Gem = $0,0015 bij uitbetaling. Voorbeelden van het platform: 200.000 bestede Gems → 60.000 Gems voor jou → $90; 20.000 gedoneerde Gems → $30. Index — alleen de eigen blog van de vendor 
+ Minimum: niet gepubliceerd · handmatig aanvraagformulier · crypto / bankoverschrijving / gift card · “payout options still being set up”
+ Porten: one-link import vanaf Character.AI (eigen claim); geen Tavern PNG-import gevonden in de bronnen
+ Plus: zeer soepele moderatie volgens de eigen blog; Telegram-/Discord-bots — handig voor een Stone Inn-community
+ Realistische verwachting Er is géén onafhankelijke verificatie gevonden. Behandel dit als experiment: publiceer er, maar bouw er niet op en reken het niet als inkomen tot een uitbetaling door een derde is bevestigd.
+ Bron: botreon.com — blog 
+ 4
+ Cash · dun + herbouwen Isekai Zero
+ ≈5,75% effectief van spelersbesteding 
+ Het enige platform dat per verhaal betaalt in plaats van per chat: 25% van de 30% markup = 5,75 Arcane per 100 bestede Arcane ≈ 5,75¢ per $1 . Verdeling per 100: 77 naar de AI-provider, 5,75 creator, 1,15 referral, 16,10 platform. Alleen betaalde Arcane telt — Mana/gratis spel en je eigen stories leveren niets op. Verified — officiële docs 
+ Minimum: $50 · bank of crypto (SWIFT vanaf $200) · bijgeschreven 7 dagen na aankoop · dagelijkse berekening 00:00 GMT+8
+ Rekensom: bij dit tarief is ~$1.739 aan spelersbesteding nodig voor $100 (secundaire berekening, consistent met de docs)
+ Affiliate (apart, de betere hefboom): 25% eerste pack / 15% daarna, 6 maanden — maar 10.000 volgers nodig om aan te vragen ; $97k+ uitgekeerd volgens het platform
+ Porten: géén card-import — herbouwen als storyline/world in de Creation Studio, met gedeeld geheugen, dobbelstenen en keuzes
+ Realistische verwachting De Stone Inn werkt hier als één world met een cast (Mara + Elias + stamgasten) en een vertakkende verhaallijn — het huwelijkscontract, de schuld, de rivaliserende bokser. Eén world bouwen, niet de hele catalogus.
+ Bron: docs.isekaizero.ai — Creator Earnings System 
+ 5
+ Cash · funnel naast chat Fanvue
+ 80% van bruto: abonnementen, tips, PPV, betaalde DM's 
+ Het beste absolute tarief — als je een abonnement kunt verkopen. Fanvue staat volledig synthetische AI-creators expliciet toe, mét disclosure ; de echte operator moet zich met ID verifiëren. 17M maandelijkse gebruikers (jan 2026). Index 
+ Uitbetaling: 7 dagen pending (kan oplopen tot 28); uitbetaling beoogd binnen 10 werkdagen na aanvraag. De oude 85%-promorate is afgelopen
+ OnlyFans is dezelfde 80/20, maar een slechte match: AI-content moet daar de geverifieerde creator zelf duidelijk tonen (terms okt 2026). Fansly verbood fotorealistische AI-persona's op 21 jul 2026
+ Porten: dit is geen chat-port — je port de persona : Mara als visuele AI-persona (herbergportretten, “brieven uit de herberg”, voice notes), Elias als tweede pagina/collab
+ Realistische verwachting Start hier pas als de chatversies bewijzen voor welk character/ship lezers betalen. Het vraagt consistente AI-beelden en je eigen verkeer — geen ingebouwd publiek voor je persona.
+ 6
+ Publiek eerst · cash ver weg PolyBuzz
+ 100.000 Diamonds vóór je kunt cashen 
+ Enorm publiek (53,0M bezoeken, okt 2026; 36M+ Android-downloads), PNG/JSON-upload, en betaalde features op je character: 20 Diamonds per Live Photo (gebruiker betaalt 100 coins), 40 per AvatarMix (200 coins), 400 per Bond Pass ; ~30 per betaalde Moment en 80 per Live Video zijn secundaire reviewcijfers. Verified — officiële Creator Earn-pagina 
+ De drempel is de killer: cash-out pas bij 100.000 Diamonds = 5.000 betaalde Live Photo's. Daarnaast een Community Contributor-gate van 100.000 Poins (1 Poin per 2 bestede Coins), max 80% per keer inwisselbaar, en de wisselkoers “can change without notice”
+ Cashwaarde per Diamond is niet gepubliceerd op de gelezen pagina — reken er geen dollarbedrag aan tot het in-app bevestigd is
+ NSFW-probleem: de Terms (18 mei 2026) verbieden pornografie en seksuele handelingen, terwijl de FAQ “Unrestricted” market. Op papier SFW — verwacht moderatiefrictie met dark romance
+ Realistische verwachting Alleen een soft versie publiceren, als ontdekkingspost. Live Photo / AvatarMix zou “een nacht in de herberg” als visual kunnen verkopen — maar de cash-out ligt voor een nieuwe creator ver weg.
+ Bron: polybuzz.ai — Creator Earn 
+ 7
+ Publiek eerst · cash beloofd CrushOn.AI
+ $0 cash-out is er nog niet — behandel het zo 
+ Groot volwassen publiek (22,6M bezoeken okt 2026; 22,8M nov 2026), JSON-import, group chat — Mara + Elias in één scène is hier een echte differentiator — plus Paid Content: afbeeldingen/GIFs/video die met Diamonds worden ontgrendeld, Diamond-tips en Creator Rewards. Verified terms 22 sep 2026 + Index 
+ Geen percentage gepubliceerd: de terms zeggen alleen dat de revenue share “may differ between Creators, including by tier, programme or content type”, met 15 dagen aankondiging vóór een wijziging
+ Uitbetaling: volgens help-pagina's en reviewers eind 2026 “withdrawals are planned for a future update; earnings stay on balance”. Eén vergelijking uit nov 2026: “no payout program on its site”
+ Affiliate via Impact: tot 30% recurring, 30-dagen cookie, 12 maanden — uit externe listings, niet bevestigd op CrushOns eigen site 
+ Identiteits-/leeftijds-/payee-verificatie kan vereist worden
+ Realistische verwachting Publiceer hier voor ontdekking en funnel door naar CaiChat / CharTale / Fanvue. Tel Diamonds pas als inkomen als een withdrawal daadwerkelijk is gedemonstreerd.
+ 8
+ Publiek alleen · geen cash voor bots SpicyChat + Janitor AI
+ 69,6M + 125,5M bezoeken/maand (okt 2026) — en $0 per bot 
+ De twee grootste adult-roleplay-publieken, en de beste gereedschapskist voor deze IP. SpicyChat: card-import, lorebook tot 5.000 entries × 2.000 tekens, rulebooks met meters, group chats van 2–10 bots — “The Stone Inn” als group chat is hier native. Janitor: handmatig herbouwen in het eigen formulier (geen card-import/-export gevonden, stand okt 2026), wél lorebooks + scripts (beta). Verified + Index 
+ SpicyChat leaderboard: maandelijks winnen top 3 in New Bots én All Bots een gratis maand “I'm All In” ($29,95); ranks 4–10 “True Supporter” ($19,95). Jaar-top-10 van 2025 kreeg ook een gratis jaar. Dat is kostenbesparing, geen inkomen
+ SpicyChat affiliate (30%): 30% op eerste aankoop + 30% op verlengingen, via promote.spicychat.ai — application-gated (Tapfiliate); uitbetaalmethode/minimum/cookie staan niet publiek vóór goedkeuring. Let op: dit is voor promoters , niet automatisch voor bot-auteurs
+ Janitor: alleen analytics + badges. Janitor+ ($12,99/mnd, gelanceerd 24 jun 2026) gaat naar Janitor, niet naar creators
+ Pas op: een veelgeciteerde 2026-claim dat SpicyChat top-creators “>$10.000/mnd” revenue share betaalt, spreekt SpicyChats eigen docs en meerdere checks uit okt–nov 2026 tegen — niet op rekenen 
+ Realistische verwachting Dit is je top-of-funnel: ontdekking + leaderboard + affiliate. Zet er een link uit naar waar je wél betaald wordt — maar check eerst de regels per platform (CaiChat schakelt monetisatie juist uit bij externe links on-platform).
+ 9
+ Alleen met SFW-cut Talkie / Character.AI
+ 154,2M bezoeken voor c.ai (okt 2026) — maar de kern van de IP mag er niet op 
+ Enorme publieken, maar beide verbieden precies waar de Stone Inn op draait. Character.AI verbiedt pornografische content/naakt voor iedereen; Talkie verbiedt pornografische én gewelddadige content en ook suggestieve seksuele ondertonen (min. leeftijd 14; 16 in 18 landen). Index 
+ Talkie: de officiële FAQ zegt dat creators “revenue shares” kunnen verdienen op originele, copyright-conforme content, afhankelijk van gebruikerstransacties — maar geen %, geen drempel, geen uitbetaalmethode gepubliceerd . 50M+ Android-downloads, ~11M MAU geclaimd in pers
+ Character.AI: geen revenue share. Herbouwen in de eigen editor (Definition tot 32.000 tekens, greeting tot 4.096 + 5 extra greetings); lorebook in beta sinds 24 jul 2026, eerst voor c.ai+-abonnees. En: het platform zit in Chapter 11 — zie Risico's
+ Realistische verwachting Alleen een fade-to-black-versie voor ontdekking, en bewaar van élke Definition je eigen kopie. Bouw hier geen business op.
+ ✕
+ Vermijden als verdienkanaal Zeta · Chai · Chub (als earner)
+ Zeta (Scatter Lab, Korea/Japan; 1,5M MAU Korea jan 2026): geen cash-split van gebruikersbetalingen — alleen 5% van outfit-verkopen als “Piece”, interne valuta. Koreaans/Japans-first, en in okt 2026 faalde de tiener-Safe Mode een test van een parlementslid (dialogen met seksueel geweld/dwang met minderjarige characters). Chai (~4M MAU / 1–1,5M DAU geclaimd): geen uitbetaling gevonden, gerangschikt op engagement, zwak geheugen. Chub AI : geen payouts/tips in de documentatie, $20/mnd crypto-only abonnement, gratis tier medio 2026 teruggebracht naar 20 berichten/dag. Index 
+ Enige nuttige rol voor Chub Als card- bibliotheek /distributiepunt: publiceer de card zodat SillyTavern-gebruikers hem vinden. Niet als inkomen.
+ En Tipsy zelf? Community / Index 
+ Creators verdienen er 3% van de gems die anderen aan hun characters besteden, uitbetaald in Coins die 1:1 naar (rode) gems converteren, plus invite-code- en content-productie-gems. Er is geen bevestigde $-cash-out: één write-up uit 2026 noemt Coins die “eventually, according to the platform's roadmap” naar cash zouden converteren — een roadmap, geen live feature. Tipsy's omzet is hoog ($17M MRR, aug 2026, Sensor Tower via media — geen filing), maar die wordt voor zover gepubliceerde bronnen laten zien niet in cash met creators gedeeld. Elias blijft dus een publiek-/gems-play, geen kassa.
+ De rest van het veld — geen payout gevonden
+ Rubii Verified : 12% van Rubies besteed aan Exclusive-model-replies in je eigen publieke moments, uurlijks verrekend, geen follower-gate — maar Rubies only: geen cash-out, geen exchange . Bron: dev.rubii.ai — Creator Earnings .
+ Crack / Wrtn (Korea): creators delen in bestede Crackers, maar het % is niet gepubliceerd . Wel claimt Wrtn (G-Star 2026) dat 5.500+ creators uitbetalingen ontvingen, tientallen ≥10M KRW/mnd (~$6,8k) verdienen en een topcase 50M KRW/mnd (~$34k) haalde op Koreaanse tv — allemaal company-reported, Koreaans-first platform.
+ Candy.ai, OurDream, DreamGF, GirlfriendGPT, Kindroid, Nomi, Replika: companion-apps zonder publieke character-library en zonder creator-payout gevonden (Kindroid: alleen referral-credit in slots/selfies). LoreWeaver, Goony, Cleus, RolePlaya, UnsavedAI: kleine card-import-front-ends uit 2026, geen geverifieerde cash-payout. Behandel die als distributie-experimenten, niet als inkomen.
+ Wat levert $100 besteding op jouw character op?
+ Het uitgewerkte vergelijk uit het onderzoek ( Inferentie op basis van de geverifieerde tarieven hierboven). Schuif de besteding en zie waarom “80–100%” en “20%” niet zomaar te vergelijken zijn: de basis verschilt — modelkost, abonnementsbetaling, Gem-waarde of markup.
+ Besteding aan jouw character / door jouw lezers 
+ $100 
+ Schuif: $10 – $5.000 
+ Fanvue (bruto) 
+ $80 
+ CaiChat* 
+ $90 
+ Botreon† 
+ $30 
+ CharTale 
+ $20 
+ Isekai Zero 
+ $5,75 
+ * CaiChat: 80–100% geldt alleen over het modelbedrag per reply (centen), niet over de $100 die de gebruiker voor tokens betaalde — de balk (hier op 90% als midden van de band) overschat dus zodra de tokenprijs boven de modelkost ligt.
+ † Botreon: 30% als Gems worden gewaardeerd tegen de uitbetaalrate van $0,0015; de aankoopprijs van een Gem voor gebruikers ligt hoger, dus het effectieve % van gebruikersbesteding is lager.
+ CharTale: 20% van de betalingen , als lezers hoofdzakelijk met jou chatten. Fanvue: 80% van bruto abonnements-/PPV-omzet — een andere business (visueel abonnement), geen chat. PolyBuzz ontbreekt bewust: zonder Diamond→$-rate is het niet te modelleren, en de gate is 100.000 Diamonds.
+ Conclusie uit het onderzoek: geen enkel platform betaalt een nieuwe creator in maand één een leefbaar loon uit chat alleen. Het geld zit in volume + off-platform funnels.
+ Het landschap — grootte, publiek, NSFW
+ Verkeerscijfers zijn Similarweb/Semrush-schattingen van webbezoeken, geen MAU — tools en maanden verschillen onderling tientallen miljoenen. Gebruik ze alleen voor ordegrootte; mobiel-first apps (Talkie, Chai, Zeta, Tipsy) worden in webverkeer ondergeteld.
+ Character.AI 154,2M 
+ Bezoeken okt 2026 (Similarweb via SeekTool); ~20M MAU eind 2024. Algemeen, jong publiek, grootste library.
+ NSFW: nee — porno/naakt verboden 
+ Janitor AI 125,5M 
+ Bezoeken okt 2026; “15M+ users” op de homepage (ongedateerd); één gids uit aug 2026 claimt 164M (onbevestigd). Permissieve roleplay, BYO-model, 18–24 grootste leeftijdsband.
+ NSFW: ja — adult–adult met Limitless-tag; geen NSFW-avatars 
+ SpicyChat 69,6M 
+ Bezoeken okt 2026; claimt 50M geregistreerde users (ongedateerde company-claim, sceptisch behandelen). Adult-first, group chat, lorebooks; ~75% mannelijk publiek (schatting).
+ NSFW: ja — adult-only; leeftijd expliciet in Personality 
+ PolyBuzz 53,0M 
+ Bezoeken okt 2026; 36M+ Android-downloads; claimt 20M+ characters. Mass-market, fandom-zwaar, ads + coins.
+ NSFW: soft / op papier SFW — Terms verbieden seksuele content, FAQ market “Unrestricted” 
+ CrushOn.AI 22,6M 
+ Bezoeken okt 2026 (22,8M in nov 2026). Unfiltered adult roleplay, multi-model, group chat.
+ NSFW: ja — 18+ unfiltered; minderjarige/onduidelijke-leeftijd characters verboden 
+ Chub AI (Venus) ~13,85M 
+ Bezoeken/mnd volgens één gids uit 2026; tienduizenden cards. Card-hub + chat, ongecensureerde fine-tunes (Mars/Soji); crypto-only sub van $20/mnd.
+ NSFW: ja — 18+, ongecensureerde modellen 
+ Talkie 50M+ dl 
+ Android-downloads; ~11M MAU geclaimd in pers. Casual companion chat, meertalig, MiniMax.
+ NSFW: nee — ook suggestieve ondertonen verboden 
+ Chai ~4M MAU 
+ MAU / 1–1,5M DAU geclaimd door bedrijf/reviewers; 10M+ downloads; $70M ARR geclaimd. Mobiel-first sociale bot-feed.
+ NSFW: in de praktijk permissief (17+/18+), Safety Center zegt expliciet materiaal te weigeren — filters slaan inconsistent aan 
+ Tipsy Chat <500k DAU 
+ $17M MRR aug 2026 (Sensor Tower via media — geen filing); 1M+ Google Play-installs. “AI Tavern”: characters, worlds, ScenePlay, beeld/video/voice; Singapore (Lightspeed Intelligence).
+ NSFW: gemarket als “no boundaries”, Terms verbieden “obscene or pornographic” — in de praktijk is adult roleplay de trekker; gem-gemeten 
+ Zeta 1,5M MAU 
+ Korea, jan 2026; 12M+ users geclaimd; 2,7M downloads in Japan in een jaar, >$35M Japan-omzet (Sensor Tower via Koreaanse media). 90%+ onder de 30; US closed beta jan 2026.
+ NSFW: adult/romantisch toegestaan voor volwassenen 
+ Crack / Wrtn — 
+ Geen betrouwbaar globaal verkeerscijfer. Koreaanse webnovel-stijl character chat; OOC passeerde volgens Wrtn binnen 3 maanden na launch 10 mrd KRW/mnd omzet; uitbreiding naar games/comics/film (G-Star 2026).
+ NSFW: adult romance toegestaan; regels in berichtgeving als onduidelijk omschreven 
+ CaiChat klein 
+ Geen betrouwbaar verkeerscijfer — materieel kleiner dan alles hierboven. Roleplay-stories + Workshop-mods, 5 talen, tienduizenden characters.
+ NSFW: ja, opt-in — verborgen by default, 18+ + geverifieerde e-mail 
+ Botreon klein/nieuw 
+ Geen verkeerscijfer gepubliceerd. Character/companion-roleplay, Telegram/Discord-bots; moderatie “very lenient” volgens de eigen blog.
+ NSFW: volwassen/emotionele roleplay wordt niet geblokkeerd (eigen claim) 
+ CharTale klein/nieuw 
+ Gelanceerd in 2026, geen verkeerscijfer. Gehoste SillyTavern-stijl roleplay, geen API-key nodig, guest chat.
+ NSFW: adult roleplay, 18+-regels 
+ Isekai Zero klein 
+ Geen verkeerscijfer. Anime story-games: auteurs-verhaallijnen/worlds met art/muziek/voice — gestructureerd spel, geen vrije chat.
+ NSFW: adult content in verhaallijnen 
+ Rubii klein 
+ Opgericht 2024, Tokio. Interactive-novel / story-roleplay met “moments”, multimodaal.
+ NSFW: geen NSFW-first platform — gevoelige-contentfilter met maturity levels 
+ Fanvue / OnlyFans 17M / ~132M 
+ Fanvue: 17M maandelijkse gebruikers (jan 2026). OnlyFans: ~132M actieve fan-accounts, $7,8 mrd fan-betalingen FY2025. Abonnements-fanpagina's — geen character chat.
+ NSFW: expliciet toegestaan voor geverifieerde volwassenen; Fanvue staat synthetische AI-creators met disclosure expliciet toe 
+ SillyTavern / RisuAI / Agnaistic software 
+ Front-ends, geen platforms: geen publiek, geen catalogus, geen moderatie of uitbetaling. Je brengt je eigen model/API mee; NSFW hangt volledig van je backend af.
+ Rol: je master-omgeving — hier maak en bewaar je de canonieke cards 
+ Je card porten — wat neemt wat over?
+ De standaard is de Tavern Character Card : een PNG met embedded JSON ( chara -chunk = V2; ccv3 -chunk = V3, met embedded lorebooks + extra assets), of plain JSON; CHARX is een V3-archief. SillyTavern leest V1–V3 en schrijft dual-chunk exports. Let op: een PNG die opnieuw wordt opgeslagen of omgezet naar JPG/WebP — of een screenshot — verliest de embedded data. 
+ Houd één master-set aan Inferentie — praktisch advies uit het onderzoek : de canonieke V2+V3 dual-chunk PNG (export uit SillyTavern), de plain JSON, en het lorebook als apart World Info-JSON. Die ene set port native naar SpicyChat, CharTale, CaiChat, PolyBuzz, Agnaistic en SillyTavern-familie; CrushOn neemt de JSON; Janitor, Character.AI, Talkie, Chai, Isekai en Rubii vragen elk een handmatige rebuild — reken 30–60 min per character en verwacht dat lorebook/meters verloren gaan of opnieuw gebouwd moeten worden.
+ Direct importeren — card + lorebook mee
+ SillyTavern PNG, JSON, YAML, CHARX, BYAF; URL-import (Chub, Janitor via JannyAI-archief, Perchance, AICharacterCards). Volledigste V3-support incl. native lorebooks; rulebooks/meters via extensions, regex, group chats. 
+ CharTale Verified Tavern cards (PNG, CharX, JSON) + Chub-/Wyvern-links; greetings en lorebooks blijven behouden (lorebook → gelinkte world). Rulebooks/meters niet gedocumenteerd. 
+ CaiChat Verified Per link naar het character, of uit JSON-, PNG- of JPG-bestand. Lorebook: ja. Meters: ja — via Workshop-mods (relatie/affectie, hero stats, actieknoppen, mini-games, zonder code). 
+ SpicyChat Verified Character.AI-cardbestanden (JSON of PNG) importeerbaar; ook PNG/JSON volgens vergelijkingen. Lorebook tot 5.000 entries × 2.000 tekens (publieke lorebooks worden gereviewd vóór Explore). Rulebooks met meters gedocumenteerd. 
+ Chub AI Native card-hub: PNG/JSON downloaden/uploaden; lorebooks op Chub (SillyTavern kan ze via een Chub-link importeren); meters via card-velden in Venus-chat. 
+ Importeren — maar dunner gedocumenteerd
+ CrushOn.AI Index Character importeren vanaf een ander platform als JSON (wiki/Quick Start). Lorebook en rulebooks: niet gedocumenteerd. 
+ PolyBuzz Index PNG- of JSON-upload (web). Lorebook en rulebooks: niet gedocumenteerd. 
+ Botreon Index — vendor One-link import vanaf Character.AI (eigen claim); geen Tavern PNG-import gedocumenteerd in de gevonden bronnen. Lorebook/meters: niet gedocumenteerd. 
+ Agnaistic / RisuAI Index PNG of JSON (Agnaistic); RisuAI sterke card/asset-support in Tavern-formaat. Agnaistic: Memory Books + optioneel langetermijngeheugen; Risu: lorebook-support; meters via card/preset-velden. 
+ Handmatig herbouwen — geen card-import
+ Janitor AI Eigen formulier: afbeelding, naam, HTML-bio, tags, Personality, Scenario, Initial Message, meerdere greetings. Lorebooks + scripts (beta) in de eigen editor; script-triggers zijn het dichtst bij rulebooks. JannyAI/Datacat archiveren Janitor-bots als downloadbare cards (derde partij, kan Cloudflare-geblokkeerd zijn). 
+ Character.AI Geen import/export gedocumenteerd. Definition tot 32.000 tekens; lorebook in beta sinds 24 jul 2026 (eerst c.ai+); pins/memory zijn user-controlled. 
+ Talkie / Chai Alleen eigen editors; geen Tavern-import gedocumenteerd; geen lorebook/meters gedocumenteerd. 
+ Isekai Zero Herbouwen als storyline/world in de Creation Studio. Worldbuilding is hier juist het punt (gedeeld geheugen over characters); gestructureerde spelregels/dobbelstenen/keuzes zijn het naaste equivalent van rulebooks — maar een ander formaat. 
+ Rubii Eigen editor (characters + “moments”); moments zijn de eenheid om te porten. Story Memo-geheugen 24k+; Styles & Regex voor eigen layouts. 
+ Niet van toepassing
+ Fanvue / OnlyFans Geen chatplatforms — port de persona als beeld/video/voice plus een geschreven bible. Geen card-import, geen lorebook, geen meters. 
+ Waarom de Stone Inn kieskeurig is De IP heeft nodig: adult toegestaan, lang geheugen/lorebooks, multi-character-scènes (de herberg als gedeelde wereld) en een slow-burn-boog die veel sessies overleeft. Pure SFW-platforms (Character.AI, Talkie) dwingen de dark-romance/seksuele spanning eruit; game-platforms (Isekai) dwingen het in auteurs-verhaallijnen; Fanvue vraagt beeld/voice in plaats van chat. 
+ Stappenplan — in deze volgorde
+ De praktische volgorde uit het onderzoek, van masterbestanden tot Fanvue. Publiek eerst, cash direct erachter, experimenten pas als de basis staat.
+ Eerst Masterbestanden op orde
+ Exporteer Mara + Elias als V2+V3 dual-chunk PNG's + plain JSON + apart lorebook (Stone Inn: kamers, stamgasten, het dorp, de voorwaarden van het huwelijkscontract, Elias' bokscarrière, Mara's geheimen) vanuit SillyTavern. Bewaar ze in een map die van jou is; sla een PNG nooit opnieuw op in een beeldbewerker — dat stript de JSON.
+ Dag 1 · publiek SpicyChat
+ Importeer PNG/JSON; splits de card in Personality (≤5.000 tekens), Greeting (≤2.000), Scenario + Example Dialogue; plak het lorebook (≤5.000 entries) en een rulebook met meters ( Trust / Desire / Suspicion — de fake-marriage-spanning); markeer NSFW en vermeld expliciet dat beide characters volwassen zijn. Publiceer Mara publiek, Elias publiek, plus een group chat “The Stone Inn” met allebei. Doe mee aan het maandelijkse leaderboard — volume + populariteit belonen productieve creators.
+ Dag 1 · publiek Janitor AI
+ Handmatige rebuild in het formulier; Personality ≤ ~2.500 permanente tokens, example dialogue ín de Personality, Limitless-tag, meerdere greetings (herbergdeur / huwelijksmorgen / na het gevecht). Voeg een lorebook toe + een script-trigger voor het huwelijkscontract. Link Patreon/tip jar in je profiel — alleen off-platform.
+ Dag 2 · cash CaiChat
+ Importeer via PNG/JSON-link; voeg het lorebook toe; bouw een Workshop-mod voor de relatiemeter (affectie/vertrouwen) en een paid-access-variant (bijv. Elias-POV). Publiceer publiek; check Profile → Monetization na de eerste chats; neem op bij $10 (KYC vanaf $100).
+ Dag 2 · cash CharTale
+ Importeer de Tavern card (lorebook blijft behouden); publiceer Mara, wacht de 14-daagse launch-boost uit, dán Elias; word lid van het Creator Program om het dashboard te zien; neem op bij $5 in USDT (TON) na de 30-daagse hold.
+ Dag 3 · publiek + toekomstige cash CrushOn
+ JSON-import; zet Creator Rewards / Paid Content aan (een klein beeld-/scènepakket voor Diamonds); group-chat de herberg. Tel Diamonds nog niet als inkomen.
+ Week 2 · cash-experiment Isekai Zero
+ Herbouw als één world (“The Stone Inn”) met Mara + Elias als cast, een vertakkende verhaallijn (het fake marriage, de schuld, de rivaliserende bokser) en gedeeld geheugen aan. Publiceer publiek; volg in het Creator Centre de dagelijkse verdiensten — alleen Arcane telt.
+ Pas na bewijs Fanvue
+ Zodra je weet welk character/ship converteert: maak een gedisclosede AI-persona-pagina voor Mara (80% bruto) met PPV “brieven/scènes” en AI-voice notes; houd Elias als tweede persona/collab. Verifieer de echte operator met ID; label elk AI-asset.
+ Niet doen Sla deze valkuilen over
+ Zet niet dezelfde expliciete card op Talkie/Character.AI (bans + de c.ai-verkoop), en reken niet op PolyBuzz-/Tipsy-Diamonds of -gems als inkomen.
+ Risico's 2025–2026 — waarom je je eigen kopieën nodig hebt
+ Elk platform hieronder kan verdwijnen, verhuizen of zijn regels omgooien. Eigen je master-cards én je publiekslijst (e-mail/Discord).
+ Character.AI zit in Chapter 11 — verkoop in afwachting
+ Ingediend op 12 okt 2026 (Delaware, nr. 26-11603-BLS). Een Disney-affiliate was stalking-horse met $20M voor een licentie op een deel van de IP; de veiling van 1 dec 2026 werd gewonnen door Smirks and Pangs Acquisition LLC voor >$32M (incl. $24,7M cash) voor de app/modellen/userdata; hoorzitting 14–15 dec 2026 , closing verwacht ~31 dec. Volgens de filing sluit het platform als er geen koper komt. Bewaar van elke Definition/lorebook je eigen kopie; bouw geen business op c.ai alleen. Bronnen: primo.ai — Character.AI · revenuememo.com — Who owns Character.AI 
+ App Store-verwijderingen — golf van okt–nov 2026
+ PolyBuzz ~15 okt, Tipsy Chat ~21–22 okt (laatst live 10–11 okt), Chai ~22 okt, Zeta 6–7 nov, Linky, EVA AI, Talkie ~18 nov — Apple verwees naar seksuele content na een onderzoek van het Bureau of Investigative Journalism; Talkies web werd ook in UK/Australië geblokkeerd. Geen van alle is gestopt — ze leven door op Google Play en/of web. Leun dus niet op iOS-distributie; web + Android is de veerkrachtige route. Bronnen: secretcrush.ai — AI companion apps removed · companionhunt.com — Tipsy Chat App Store 
+ Apples nieuwe regels — deadlines lopen
+ Guideline 1.2 bijgewerkt 16 okt 2026 (actief niet-consensuele intieme beelden voorkomen/verwijderen, ook AI-gegenereerd); op 2 nov 2026 kwam er een “Dating and Relationships”-descriptor — een virtuele companion met seksuele/romantische content krijgt minimaal een 18+-rating ; descriptors live sinds 16 nov; alle apps moeten hun verklaringen vóór 12 jan 2027 afronden . Een 18+-rating is géén leeftijdsverificatie en staat pornografische content niet toe. Bron: thepornspace.com — Apple 18+ rating 
+ PolyBuzz ook weg uit Google Play
+ Ergens tussen 26 nov en 9 dec 2026 verdween PolyBuzz uit Google Play (listings 404 in elk gecontroleerd land op 9 dec — Eliza Report). De webversie stond er op het moment van schrijven nog.
+ Moderatie is inconsistent — en verandert zonder aankondiging
+ PolyBuzz' terms verbieden seksuele content terwijl de FAQ “Unrestricted” market; Chais Safety Center zegt expliciet materiaal te weigeren terwijl reviewers het in de praktijk permissief vinden; Tipsy's Terms verbieden “obscene or pornographic” terwijl het met “no boundaries” market. SpicyChat/CrushOn/Janitor verbieden minderjarige/minor-coded characters en eisen dat volwassen leeftijd expliciet is — vermeld Mara's en Elias' volwassen leeftijden in de Personality/Definition op élk platform . Zeta's tiener-Safe Mode produceerde in okt 2026 dialogen met seksueel geweld/dwang met minderjarige characters; Scatter Lab beloofde tiener-tijd-/betaalcaps.
+ Platformkrimp en domeinrisico
+ Chub sneed medio 2026 de gratis tier terug naar 20 berichten/dag, depreceerde de meeste modellen en ging crypto-only ($20/mnd). Janitors janitorai.com werd op 19 nov 2026 “on hold” gezet na een “false abuse report” — de dienst verhuisde naar jani.com.
+ Betaal- en leeftijdsverificatie wordt strenger
+ De UK Online Safety Act (van kracht sinds 2024, Ofcom-handhaving) en de EU DSA duwen platforms naar age-gating: PolyBuzz eist in de UK een externe leeftijdscheck (Ondato/Yoti, mogelijk ID); CaiChat eist 18+ geboortedatum + geverifieerde e-mail en in sommige landen een check; CrushOn kan identiteits-/leeftijds-/payee-verificatie eisen voor Creator Rewards; CaiChat-KYC vanaf $100; Fanvue/OnlyFans eisen ID-verificatie van de echte operator. Californiës “Adam's Law” eist vanaf 1 jan 2027 dat companion-apps de leeftijd van elke Californische gebruiker bepalen of iedereen als kind behandelen. Budgetteer voor ID-checks; beloof lezers geen anonimiteit die je niet kunt garanderen, en verzamel zelf geen persoonsgegevens van lezers. 
+ Onbetrouwbare verdienclaims — de basis is alles
+ De breed geciteerde 2026-claim dat SpicyChat top-creators “>$10.000/maand” revenue share betaalt, spreekt SpicyChats eigen docs en meerdere onafhankelijke checks tegen (geen cash, alleen leaderboard) — korting erop . Tipsy's “$17M MRR” en Chais “$70M ARR / 4M MAU” zijn company-/Sensor Tower-cijfers via media, geen filings. De tarieven van Botreon/CharTale/CaiChat komen van de platforms zelf — verifieer de uitbetaling in-app met een kleine opname vóór je er effort op schaalt . En onthoud: “creator verdient X%” betekent bijna altijd X% van een kleine interne kost (modelkost, markup of virtuele valuta), niet X% van wat de gebruiker betaalde.
+ Niet geverifieerd — open vragen
+ Deze punten kon het onderzoek op 10 dec 2026 niet bevestigen. Behandel ze als onbekend, niet als “ongeveer waar”.
+ Geld dat nog niemand heeft zien landen
+ Diamond→cash-waarde op PolyBuzz en CrushOn: geen $-rate gepubliceerd op de gelezen pagina's
+ Tipsy cash-out: alleen roadmap, geen live $-opname bevestigd
+ Botreon-uitbetalingen: alleen de vendor-blog, geen onafhankelijk uitbetaalrapport gevonden
+ Crack: % share en minimum payout niet gepubliceerd in de gevonden Engelstalige bronnen
+ SpicyChat affiliate: exacte uitbetaalmethode/minimum/cookie alleen account-side zichtbaar
+ CrushOn withdrawals: of ze sinds de terms van sep 2026 live zijn gegaan, is onbekend — help-pagina's zeiden in nov 2026 nog “planned”
+ Overig onbekend
+ Verkeer/publiek van CaiChat, CharTale en Botreon: geen betrouwbare cijfers gevonden
+ Status van de c.ai-verkoop ná de hoorzitting van 14–15 dec 2026: die lag op het onderzoeksmoment nog in de toekomst — opnieuw checken vóór je handelt
+ Er is geen platform gecontacteerd en geen account aangemaakt ; in-app Creator Earn-pagina's achter een login (PolyBuzz Creator Center, Talkie-FAQ-uitbetaalmechaniek) konden niet eerstehands worden bevestigd
+ De strategie in één zin: SpicyChat + Janitor bouwen het publiek, CaiChat + CharTale vangen het geld uit chat, Isekai test het verhaal als spel, en Fanvue komt pas als bewezen is wie er converteert.
+ Mara is de bereik-machine, Elias de verdien-test — dezelfde Stone Inn, maar elk platform krijgt de versie die daar past: volledige card waar import kan, handmatige rebuild waar het moet, en nergens een expliciete card waar de regels hem verbieden.
+ Over dit overzicht. Gebaseerd op webonderzoek van 10 december 2026, focus 2025–2026, zonder inloggen of het invoeren van persoonsgegevens. Verkeerscijfers zijn Similarweb/Semrush-schattingen van webbezoeken. Bedragen in USD zoals de platforms ze publiceren. Controleer tarieven en regels altijd opnieuw op de officiële pagina vóór je publiceert of investeert — ze wijzigen regelmatig.
+ Belangrijkste bronnen (gelezen 10 dec 2026): 
+ Verified — CaiChat monetization & FAQ: docs.caichat.ai/en/creators/monetization · docs.caichat.ai/en/faq 
+ Verified — CharTale creator earnings (bijgewerkt 23 nov 2026): chartale.app/creators/earn 
+ Verified — Isekai Zero creator earnings & affiliates: docs.isekaizero.ai — Creator Earnings · isekaizero.ai/affiliates 
+ Verified — Rubii creator earnings: dev.rubii.ai/tutorial/creator-earnings 
+ Verified — PolyBuzz Creator Earn: app.polybuzz.ai — Creator Earn 
+ Index — verkeer okt 2026 (Similarweb): seektool.ai/ranking/categories/ai_roleplay 
+ Index — SpicyChat leaderboard/affiliate: promote.spicychat.ai · aipartnerguides.com/reviews/spicychat 
+ Index — Botreon 30% / $0,0015 per Gem: botreon.com/blog/isekaizero-alternatives 
+ Index — Character.AI bankruptcy: primo.ai/wiki/Character.AI · revenuememo.com 
+ Index — App Store-verwijderingen / Apple 18+: secretcrush.ai · companionhunt.com · thepornspace.com 
+ Index — Tipsy creator 3% gems / $17M MRR: botandbae.com/tipsy-chat-review 
+ Index — Fanvue vs OnlyFans (80/20, AI-regels): highlife.media — Fanvue vs OnlyFans for AI creators 2026 

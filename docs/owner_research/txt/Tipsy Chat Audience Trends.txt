@@ -1,0 +1,307 @@
+ 
+ Tipsy Chat Audience Trends 
+ Research report Researched 10 December 2026 Platform: tipsy.chat — “Tipsy: Live Your Story”, adult (18+) AI roleplay, Lightspeed Intelligence Pte. Ltd., Singapore 
+ Who chats on Tipsy — and what actually gets them to stay 
+ Tipsy Chat in late 2026 is a fast-growing, gem-metered, story-first roleplay library — not a single-companion app. Its commercial centre of gravity is women aged 18–34 who want a male romantic lead — possessive, protective, jealous, dark-romance “book boyfriend” types — in long, branching, fanfiction-style stories, with NSFW behind a Limitless toggle. That is what its advertising buys, what its For You feed surfaces, and what its highest chat counts show. And the binding constraint on retention is not story quality — it is the gem economy: every message costs gems, on every plan .
+ A · Verified platform data official Tipsy pages & a signed-out live check, 10 Dec 2026 
+ B · Community / tested reviews independent testers, store reviews, ad-library analysis 
+ C · Inference labelled synthesis drawn from A + B 
+ No account was created and no sign-in was performed for this research. Where sources conflict — above all on the audience's gender split and on revenue — the conflict is shown, not averaged away. Pricing could not be verified live: the Subscribe page renders blank when signed out.
+ ~$11M
+ estimated revenue / month
+ Airbridge, Oct 2026 (B) — up from $510K in Dec 2025, +2,114% in 291 days. Appfigures via Decrypt puts H1 2026 at $15.2M, #2 in romantic/NSFW companions behind Zeta ($33M). Estimators differ; do not average them.
+ 348.6K
+ chats — top card on the live feed
+ Ren Keegan, boxer in a fake-dating story — verified live on the For You feed, 10 Dec 2026 (A). The top three cards are all male romantic leads.
+ ~441K
+ downloads / month
+ Airbridge, Oct 2026 (B). Web traffic adds ~2.3M visits/month with an unusually deep 9–13 minutes and 8–11 pages per visit.
+ 33%
+ of review mentions are about gems
+ Gem pricing & economy is the #1 complaint cluster (Hyperscale, 1,152–1,226 App Store reviews, Sep 2026, B) — ahead of memory loss and filters.
+ 1 · Audience 
+ 2 · What they want 
+ 3 · What engages 
+ 4 · Complaints & churn 
+ 5 · Trends 2025–26 
+ 6 · Creator playbook 
+ 7 · Creating on Tipsy 
+ Open questions 
+ Sources 
+ §1 Who the audience is
+ Age — the paying audience skews 18–34 (B)
+ Share of Meta ad spend by age Airbridge, Oct 2026 
+ 25–34 · 41.9% 18–24 · 23% 35–44 · 21% 45+ · ~14% 
+ Beacons' creator-mention audience (people posting about Tipsy — creators, not users ) is similar: 18–24 35%, 25–34 39%, 35–44 16%. The platform is 18+ in its terms; Google Play rates it Mature 17+.
+ This is ad-spend targeting — who Tipsy pays to reach — which is the best available proxy for who it believes pays.
+ Gender — conflicting; read it as a range, not a number (B)
+ Meta ad spend targeting Airbridge, Oct 2026 
+ Women · 74.3% of spend Men · 24% 
+ But Similarweb's web visitors flip between snapshots: Apr 2026: 64.2% male / 35.8% female; Jul 2026: 54.4% female / 45.6% male — different months and samples, likely mixing web-only, search and app-funnel traffic. On-camera ad presenters are female 18–24 in 48 of 61 tagged castings (Hyperscale, Sep 2026), and the top ad copy is an “AI boyfriend who remembers your preferences” (8 of the top 13 ads).
+ Inference (C): the paying, romance-led core is predominantly women 18–34 — that is who the money is spent to acquire and who the creative speaks to — while the broader web audience is mixed and includes a large male / anime-fandom segment. Do not present “Tipsy users are X% female” as fact.
+ Geography — US first, Germany second, Spanish underserved (B)
+ Country Share of web visits 
+ United States 21.5% 
+ Germany 18.8% 
+ Mexico 6.6% 
+ Spain 6.4% 
+ Russia 5.6% 
+ Similarweb / Toolify / HypeStat, Oct–Nov 2026: ~2.3M monthly visits, ~76.5K visitors/day. Modelled Meta reach is more US-concentrated (63.3% US, then Poland, France, UK, Italy).
+ Spanish is the clear #2 language — and a gap. Only 2% of winning Meta ads are Spanish (a gap Hyperscale flags), yet Spanish dominates Facebook comment threads, invite-code spam and creator posts. Mexico is #1 or #2 in creator-audience geography (Beacons: Mexico 20%, US 18% for creators mentioning Tipsy in the last 30 days — again, creators, not users).
+ Devices & discovery — creator-led, not search-led (A+B)
+ Platforms: web (tipsy.chat), iOS and Android apps, plus RuStore. Google Play shows >1M installs (~5.4M per AppBrain, Dec 2026); the app is 223.5 MB. The iOS App Store listing was removed around 21 Oct 2026 and was still absent on 7 Dec 2026 in US/UK/CA/AU/DE checks — see §5. Installed iOS copies and the web app in Safari still work.
+ Discovery: direct traffic dominates the web — 72.5% direct, 15.6% organic search, 7.5% social organic (Toolify). Acquisition is creator-led: 883 active Meta ads (Oct 2026, 29.4× the Lifestyle median); all 13 sampled TikTok creators post personal promo codes (“use my code for 100 free gems”, 24–48h deadlines); 129 creators have mentioned Tipsy all-time on Beacons (34 in the last 30 days to 10 Dec 2026; busiest month Nov 2026, 58 posts).
+ Inference: users arrive via a POV/skit video or an ad showing in-app chat — not via searching for “AI chatbot”.
+ Free vs paying — a subscription does not buy unlimited chat (B)
+ Free: download free; earn gems via daily check-in (~50 gems/day in most reports; 10–50 in Hyperscale's review sample), missions/tasks and events; 3 role cards (user personas) and 3 inspirations; all models are pay-per-message ; images/video carry a watermark and the standard queue; no pinned memory.
+ Tier (US App Store prices, Oct–Nov 2026) $/mo $/yr Blue gems / mo (approx.) 
+ Get a Taste $4.90 $46.90 ~1,200 
+ Standard $14.90 $94.90 ~4,000 
+ Premium $44.90 $299 ~15,000 
+ Deluxe (mentioned in Tipsy's subscription FAQ) not seen — ~30,000 
+ Not verifiable live signed-out: the Subscribe page renders blank without login, and Omoi notes prices are hidden signed-out. Standard's ~4,000 gems was verified in a test account; the other allowances are approximate. Annual discounts run ~20–47%. Gem packs run $1.49–$199.
+ The key structural fact: every message costs gems on every plan. Blue (subscription) gems expire at month-end and reset; red (bought/earned) gems never expire; blue is spent first. Creator economy: creators earn gems when others chat with their characters/worlds (AdultAICompanions; an AppBrain reviewer calls creator rewards “generous”), plus event coin prizes (§7) and referral codes worth up to $50 in Chartjump's account of the creator programme.
+ §2 What they want: tropes, archetypes, dynamics
+ The strongest evidence is the live For You feed itself, checked signed-out on 10 Dec 2026 (A). Its first screen is dominated by male romance leads — mostly realistic/anime-art men — with chat counts displayed. The pattern (C, from A+B): the highest counts are not a generic “boyfriend”. They are a specific man + a specific forced-proximity conflict + a question the user must answer . The homepage's own quick tabs say the same: For You / Magical / Scenario / Protective / Mafia.
+ What the live feed and the ads actually push
+ For You feed — chats 
+ Ad buyer personas 
+ Source: tipsy.chat For You feed, verified live 10 Dec 2026, signed out, Limitless off — a single snapshot. Bars start at zero; values are displayed chat counts.
+ The feed, grouped by the trope that carries it — verified live, 10 Dec 2026
+ Fake dating / arranged marriage — forced proximity with a contract Top of feed 
+ Ren Keegan , boxer, fake dating, rich runaway × broke fighter — 348.6K chats , the highest on the row · Arkana , ex-lover, arranged husband — 31.4K · Daile Rivera , “My bully is secretly my Husband” — 149.4K
+ Athlete / boxer — physical stakes, soft centre
+ Jake Simmons , Boston College hockey alternate captain — 305K · Ren Keegan again at 348.6K: the two biggest cards on the feed are both sportsmen in a conflict, not models in a portrait.
+ Cold CEO / mafia — power that is gentle only with you
+ Caleb , “gentle to you, cold CEO” — 205.3K · Leone Ferrari , mafia heir — 90.5K. The whole pitch fits in one line: cold to the world, soft for {{user}}.
+ Vulnerability & devotion — the emotional outlier
+ Harris: Sight , “Will you stay when his vision goes?” — best friend / husband, tattoo artist — 53.5K · Soren Vaelith , amnesia awakening — 71K. A stakes question, not a body, does the selling.
+ Fantasy / supernatural men
+ Kaz Wilder , fantasy Void Spellblade — 50.7K · Jared Cunningham , lead guitarist from a religious Mormon family — 59K · The Black Benediction , Fem POV, 1786 Germanic village — 8,265 · The Runaway Prince / lovesick match — 5,870
+ Group / scenario cards punch above single cards
+ Zombie Apocalypse group — 122.3K . Multi-character stories and worlds get their own event category and their own prizes (§7).
+ Female characters — present, but lower on this feed
+ Yuna , 2.5m-tall wolf wife — 33.8K · Shi'niqua 'Shy' Williams , best-friend matchmaker — 8,459 · Seraphina Valemont , female vampire — 3,724, the lowest count on the row · Utsuho , spirit of emptiness — 1,673 · Evan the Healer Next Door — 10.6K · Aoi Jin , childhood friend — 381 · Kanzaki Renou — 6,285
+ Male vs female characters (A+B+C)
+ Male characters are the commercial lead. The feed, the ads, the “AI boyfriend” copy, the top chat counts and the Halloween event's separate Male/Female/Multiple Top-10 categories all point the same way. Male archetypes that repeat: possessive/protective dominant (mafia, CEO, vampire, prince), cold-outside/soft-inside (tsundere CEO, boxer), jealous ex / arranged husband, athlete, single dad, best friend's brother, bully, fantasy warrior/mage.
+ Female characters exist — vampire queen, wolf wife, best-friend matchmaker, yandere/tsundere anime girls — and the creator guide's own examples are largely female (a Nagatoro-style bully girl, a motherly dragon). But on the live feed they sit at markedly lower counts than the top men: 3.7K–33.8K vs 90K–349K.
+ Inference: a new creator chasing engagement should lead with a male romantic lead; a female character needs a sharper hook — monster/non-human, yandere, or a strong fandom tie — to compete. AnyPOV / Female POV / Male POV, MLM and WLW tags exist (A) and LGBTQ+ options are praised in Play reviews — but AdultAICompanions reports LGBTQ+ terms were blocked for a time in 2026, so treat inclusive tagging as supported but filter-sensitive (§4).
+ Popular vs ignored
+ Popular: a recognisable trope in the title/tagline, a visual that reads instantly at card size (HD, anime/realistic, face-forward), a greeting that drops the user into a scene with a decision, example dialogue that proves voice, and a world/story with rules so long chats don't drift.
+ Ignored: a generic name (“Alex”) with a thin description, a one-line “Hello, how are you?” greeting, no example dialogue, a low-res/blurry or watermarked/stolen image — or a Limitless character that is only sexual, with no premise. The official guide says exactly this about names and greetings (A).
+ Romance + drama first: pure NSFW without a story frame is not what the top of the feed sells — NSFW is the Limitless escalation, not the pitch.
+ The platform's own tag list is the genre map (A, live Create page)
+ Action · Anime · AnyPOV · Best Friend · Cheating · Crime · Delinquent · Demon · Enemy to Lovers · Fan-made · Female POV · Femboy · Feral · Fictional · Furry · Game · Hero · Historical · Horror · Kuudere · LGBTQ+ · Lore · Mafia · Magical · Male POV · Married Partner · MLM · Monster · Multiple · Muscle · Mystery · Non-human · OC · Omegaverse · Protective · Realistic · Romantic · RPG · Scenario · Tsundere · Twins · Vampire · Vanilla · Villain · Wholesome · WLW · Yandere
+ Tipsy's own copy pitches the platform for “fanfiction writing, anime fans, novel lovers, and AI boyfriend fantasies” (A). Ad-creative evidence (B, Hyperscale, 111 surviving ads): the #1 buyer persona is now Possessive Drama Romance Fan (44 ads) , ahead of Fandom Character Chaser (35) and Lonely Nightly Companion Seeker (24). The dominant hook is possessive/jealousy drama in ~20-second faceless app-footage videos (43/111) — “Yo, who the fuck you texting? Are you cheating on me?”, “Stop looking at them and start talking to me. I've been waiting for you all night”, “From a soft ‘puppy’ who hugs you tight to a ‘wolf’ who won't let you leave his sight.”
+ §3 What engages them
+ The greeting: a scene, a power dynamic, a demand
+ The Opening field allows 0/20,000 characters , and the official guide is explicit: “greetings of moderate length, with narration and dialogue, often get more likes.” Formatting is part of the craft: *narration* , "dialogue" (read aloud in the character's voice), 'inner thoughts' (not voiced), {{user}} for the user's name, and an embedded image ![alt](url) in the greeting.
+ “*The door creaked open slowly.* "Welcome, {{user}}," *she said warmly.* 'I wonder if they know the secret,' *she thought to herself.*”
+ The Creator Guide's beginner example (A) — narration, voiced dialogue and an unvoiced thought in three lines.
+ The guide's advanced example goes further: Xander Morvain, a vampire heir in a long dorm-room confrontation that establishes dominance, sets a task (“guard me while I sleep”) and a threat (“consequences”) before asking anything. Inference: the winning pattern is scene + power dynamic + immediate demand/question — not a greeting that asks “what do you want to do?”
+ First-message hooks that survive in ads open with jealousy, a 3am text, or a direct challenge (“POV: My man. Still awake?” / “Oh my god, it's 3:00am… maybe I should text my AI boyfriend”). On-platform, the top cards' taglines are questions or provocations: “WILL YOU STAY WHEN HIS VISION GOES?”, “My bully is secretly my Husband”, “Careful, love… I might pull you in~”. Practical rule: put the conflict in the tagline (0/110 chars, A) and the first decision in the opening's last line.
+ Personality + example dialogue: 700–800 tokens, total (A)
+ That is the Creator Guide's target for personality + example dialogue combined (~525–600 words), with at least 500 characters across personality + greeting + example dialogue. Too few tokens = flat and interchangeable; too many = short-term memory loss. The Background field itself allows 0/1,000,000 characters — the limit is not the constraint; token discipline is .
+ Example dialogue is where voice is taught. Field: 0/20,000, under More Settings. Format each line {{char}}: / {{user}}: . The guide: 250–350 tokens of example dialogue “tend to produce better results” (going from 170→290 tokens showed noticeable grammar/flow improvement). It reinforces pet names, lore items and phrases, shapes personality, and teaches the bot what the user likes/dislikes — but it does not teach accent, speaking style, response length or emotional reactions. Always include at least one grammatically clean exchange; poor grammar degrades output.
+ Weight traits with () to emphasise and [] to suppress; combine related traits rather than writing “sexy” once — the guide's own example is that “big boobs, curves, desire, cute lips” amplifies more than “sexy” alone. Show, don't tell; avoid adverbs; give the bot concrete context to riff on.
+ Roleplay is the product; companionship is the ad promise; NSFW is the Limitless lane
+ Roleplay/story is the core: “Live Your Story”, ScenePlay, Worlds, multi-character stories. Praise in reviews centres on AI quality/storytelling (12% of mentions) and engagement/immersion (10%): “like living out their own story”, “collaborative novels”.
+ Companionship is the ad promise: “always there”, “text him anytime; he replies fast, stays sweet”, “he remembers your preferences… always there to listen, free from judgment” — the loneliness / 3am-text angle is the second-largest ad persona (24 ads).
+ NSFW is not the default: Limited (SFW) is the default rating; Limitless characters are hidden unless the toggle is on (on iOS, enabled via a web account). The guide's token advice is blunt: “If your bot is for NSFW purposes and primarily used for sex, extensive lore isn't necessary” (A) — keep NSFW cards lean and voice-forward, and put the lore budget into story cards.
+ World Book, “rulebook”, memory, media — what actually exists on Tipsy
+ 0/10
+ World Book entries per Story/Character
+ Upload JSON + Reference Existing, verified live (A). Contrary to one 2026 review (LustFind) claiming “no lorebook system” — the World Book is central to Tipsy's model.
+ None
+ dedicated Rulebook field
+ The rulebook function is distributed across Background, Reply Settings and World Book entries — see the card below. There is no native meter UI in the create form observed.
+ ~80
+ gems per in-chat image (B)
+ Priority queue and watermark-free images are paid-tier perks; short generated video clips cost “noticeably more” than stills.
+ World Book — the canonical store for state
+ Worlds group several characters in one setting with shared lore (B). Story Background placeholder (A): “Define your story's setting, characters, and key relationships. Add plot ideas, custom prompts, or rules.” Character Background placeholder: “add custom prompts, stories, rules, or upload a script/novel.”
+ Inference: treat the World Book as the canonical store for names, places, magic/system rules, factions and relationship state — and keep entries keyword-addressable and short. Long, undifferentiated lore competes with personality tokens (the guide's token warning).
+ The “rulebook” is a paste job, not a field (A+B+C)
+ There is no separate Rulebook object in the live form. The function is distributed across: (1) Background — “custom prompts, stories, or rules”; (2) Reply Settings 0/2,000 — “message length, level of detail, narrative format, tone, and writing style… how the character speaks, writes, and reacts”; (3) World Book entries ; (4) Conversation Style — Default / Safe for Work / Romance; and (5) in-chat systems — relationship levels, diaries, story moments, pinned memory (B).
+ Inference for a creator shipping a rulebook: ship it as a compact, paste-ready block for Background + Reply Settings (e.g. “always end with a choice / never narrate {{user}}'s actions / track Affection 0–100 and show it as …”), plus a matching World Book JSON — not as a separate file the platform will ingest as a “rulebook”. Meters must be written into the fiction.
+ Memory — the weakest link; design around it (B)
+ There is an adjustable Max Memory Limit; the FAQ says free users can use up to 1M tokens on supported models, but cost rises with memory used and chat length — a single message was reported at 300 gems with memory up. Pinned memory (fix key facts/plot points) is Standard-tier and above only.
+ Reviewers report characters forgetting early events after ~a dozen story levels, a side character changing jobs between sessions on the free tier, and Facebook commenters reporting forgetting after 8K memory — even at 40K. Creator implication: do not rely on platform memory. Re-state the load-bearing facts — names, relationship status, the secret, the rule — in the Background/World Book and in the opening, and tell users in the Creator's Note to pin key facts and use the memory controls.
+ Images, voice, ScenePlay (A+B)
+ Images: up to 10 character images, a watermark toggle, a Dynamic Cover toggle, AI generation (Face Mimic / Style Mimicry parameters, AI Optimize, artistic styles) or upload at ≥768×1360 with upscale. A Reference Image (0/1) drives image/video/Interactive Cinema consistency. Intro video is optional, max 100MB. The guide explicitly recommends inserting an image in the greeting.
+ Voice: a base voice is selectable from the library at creation; voice calls run in chat; ElevenLabs is the named provider (B). One App Store reviewer (Aug 2026) called it among the best voice experiences in an AI chat app.
+ ScenePlay turns a chat into a choose-your-path story with generated visuals at each beat and suggested replies (B). AdultAICompanions found it keeps scenes on track but can feel rigid — and typing a free reply instead of picking a suggested option sometimes made the character restate its last message. Relationship levels, character diaries and story moments unlock as chats progress; reviewers single out relationship levels as the most game-like retention feature (B).
+ §4 What they complain about — and churn over
+ Ranked by review-mention share (Hyperscale, 1,152–1,226 App Store reviews, Sep 2026) and tested-review findings (B). Store ratings tell the same story: AdultAICompanions (Oct 2026) rated the App Store 4.6★ (~12K ratings) and Google Play 4.1★ (~52K); by Dec 2026 AppBrain shows Play at 3.64★ (63,949 ratings) — a falling rating, consistent with the gem and memory complaints.
+ 1 Gem pricing & economy — 33% of mentions; monetisation/subscription value 23%
+ “10–80 gems per reply”; free daily gems (10–50) “run out after 1–3 messages”; Premium ($44.90) reviewers report emptying the allowance in days — “$45 and still cannot keep playing”; “paywall wrapped in a chat app”. Airbridge: 27.5% of the latest 200 US reviews mention price/trial/subscription, 19 of those negative. Failed replies during outages are not always refunded (B). This is the #1 churn driver. 
+ 2 Memory loss & repetition
+ Memory/consistency is 6% of mentions but pervasive in text reviews. Repetition is “the main writing flaw” (AdultAICompanions): characters restate the last message, loop in ScenePlay, forget plot points, change side-character facts. And regenerating costs gems — so the fix itself is metered.
+ 3 Filters / moderation — 4% of mentions, high intensity
+ “Content filters block or restrict messages even without violations”; ~1-in-5 adult scenes refused or softened on stronger models in testing; LGBTQ+ terms reportedly blocked for a time; mature RP “much more restricted” since a recent update (Play review, Nov 2026). The formal contradiction fuels distrust: the Terms/Community Guidelines (2 Sep 2026) prohibit pornographic content outright, while Limitless mode permits adult RP.
+ 4 Model inconsistency
+ Several models at different gem prices (cheap 3–12 gems, strong 20–40 before memory); “output quality changes noticeably by model”, “trial and error until one clicked”; providers named: Google, AWS, xAI, OpenAI. Users ask for a stable recommended model per character — the Creator's Note field (0/2,000) exists for exactly this (A: “share roleplay advice, model recommendations, or chat guidelines”).
+ 5 Pricing opacity
+ No public price page; prices hidden signed-out; allowances not printed in the official FAQ; gem cost per message unpublished and variable by model, chat length, memory and reply length (the FAQ's own words, via Omoi/AdultAICompanions). Users cannot budget.
+ 6 Billing & technical
+ Upgrades showing as double charges (the FAQ warns), gems lost to outages, subscriptions failing to deliver gems — and the Play rating slide from 4.1★ to 3.64★ by Dec 2026.
+ What users ask for (B+C): unlimited / flat-price messaging (competitors offer it), cheaper or free regeneration, better and cheaper memory with pinned memory on the free tier, stable NSFW rules — and a return to the App Store. The positive counterweight: praise for storytelling quality, character variety, creator freedom, frequent updates, an active Discord and responsive support.
+ §5 Trends, 2025–2026
+ Dec 2025 → Oct 2026
+ Explosive growth
+ Tipsy: $510K/month (Dec 2025) → $11.3M/month (Oct 2026) per Airbridge; ~500K daily users and ~$17M/month per Sensor Tower via RolePlaya (Aug 2026) — different estimators, do not average them. The wider market: 337 revenue-generating companion apps, 128 launched in 2025 (Appfigures via TechCrunch); H1 2025 $82M (+64% YoY); H1 2026 romantic/NSFW $162.8M and general/PG companions $164.8M — the non-adult side is marginally bigger, undercutting “this market is just porn”. Q1 2026 (Sensor Tower): 12× Q1 2023 revenue; Americans spent 705M hours on companion apps in Q1 2026 vs ~280M on dating/social-discovery apps.
+ Jul–Sep 2026
+ Possessive dark romance overtakes fandom
+ On Tipsy, Possessive Drama Romance Fan (44 ads) passed Fandom Character Chaser (35) between Jul–Sep 2026 (Hyperscale). BookTok “book boyfriend” tropes — mafia, vampire, arranged marriage, enemies-to-lovers — are the creative engine. Spanish-language demand is large and underserved by ads (2% of winners).
+ 2026
+ From chat window to micro-drama / multimodal story
+ The direction of travel: AI companions becoming “a small studio that makes the show and then lets you talk to the cast” — scripted vertical episodes (<2 min), recurring characters, chat opening when the episode ends (Aimojo, Nov 2026; Candy Shorts US searches 260/month in May → 60,500 in Sep 2026; Omdia puts micro-drama at $11B in 2025 → $14B in 2026). Tipsy's own version: ScenePlay, Interactive Cinema, generated images/video and voice calls in one flow, Dynamic Cover, intro video.
+ ~21 Oct 2026
+ Platform risk becomes the story — Tipsy leaves the App Store
+ Apple removed Tipsy, PolyBuzz, Chai, Zeta, Linky, EVA AI and Talkie from the App Store from mid-Oct 2026 (Tipsy ~21 Oct, last seen listed 11 Oct; still absent in 2–7 Dec 2026 checks). Apple rewrote Guideline 1.2 on 16 Oct 2026 (AI intimate imagery, bait-and-switch 2.5.19) and on 2 Nov announced 18+ ratings for romantic/sexual companions (deadline 12 Jan 2027). Apple has not named Tipsy specifically and Tipsy has issued no public statement — do not attribute a reason. Web/Android remain the fallback; RolePlaya's founder (an ex-#1 PolyBuzz creator) explicitly built web-only to avoid store removal. One source (Isekaizero, Nov 2026) says the original Google Play listing 404'd, while AppBrain/AdultAICompanions show an Android app updated 28 Nov 2026 — an unresolved discrepancy; treat Android availability as “working per most sources, listing/publisher unclear” .
+ Oct 2026
+ Character.AI files for Chapter 11; lorebooks become table stakes
+ Per SoftwareOK's market roundup, Character.AI filed for Chapter 11 in Oct 2026 — while launching a Lorebook (Jul 2026, (c.ai)+ first). Lorebooks/worldbooks are becoming table stakes across platforms, which validates Tipsy's World Book emphasis. Meanwhile competitors increasingly sell flat unlimited text (Omoi, RolePlaya, Candy AI, JOI AI) — Tipsy's per-message gems are now a competitive disadvantage and its most-complained-about feature.
+ Rising — inference from the evidence (C)
+ Possessive/protective male romance; mafia / vampire / arranged-marriage dark romance
+ Multi-character worlds and group RP
+ ScenePlay / cinematic stories
+ Voice and video inside the chat flow
+ Spanish-language content
+ Creator referral-code marketing
+ Seasonal event characters (Halloween; the Advent Calendar runs Dec 10–25, live on the homepage)
+ Declining / risky — inference from the evidence (C)
+ Generic “hello, I'm your AI girlfriend” cards with no scenario
+ Pure-NSFW cards with no story frame — filter-sensitive and low-retention
+ iOS-only distribution assumptions
+ Thin cards that rely on the model to invent the world — they read as “flatter and more interchangeable” to reviewers
+ §6 The creator playbook, ranked by impact
+ Ranked by evidence strength × likely impact. All twelve are inference (C) built on the A+B evidence above, unless marked (A). In one line: a striking male lead + a conflict-loaded tagline + a moderate-length, scene-setting, in-medias-res greeting with narration, dialogue and a hook/question + 250–350 tokens of example dialogue + a worldbook that pins names, rules and relationship state — published as Limitless (if 18+), tagged precisely, and promoted as a TikTok/POV skit with a referral code.
+ 1
+ Strongest signal Lead with a male possessive/protective romantic lead in a forced-proximity conflict
+ Mafia heir, cold CEO, boxer/athlete, vampire, prince, arranged/fake husband, bully-secretly-husband, single dad, best friend's brother. The live feed's top three are all men in exactly this mould (348.6K, 305K, 205.3K chats). Female/non-human leads can work — the wolf wife reached 33.8K — but start male unless you have a fandom edge.
+ 2
+ High impact · (A) Make the tagline the hook
+ 110 characters, shown on the card. Formula: [Trope] + [conflict] + [question/stakes]. Avoid “A kind AI boyfriend who loves you.”
+ “My bully is secretly my Husband” · “Will you stay when his vision goes?” · “You're rich, stubborn, and running from your parents' plans. He's broke, beaten, and fighting for a living.”
+ 3
+ High impact · (A) Write a moderate-length, in-medias-res greeting with a decision
+ Narration + dialogue + one demand/question; use {{user}} ; end on something the user must answer or do — the Xander Morvain pattern in §3. Add a greeting image (A). Do not open with “Hello, how are you?” or a lore dump.
+ 4
+ High impact · (A) Spend the token budget where the guide says it pays
+ 700–800 tokens for personality + example dialogue; 250–350 of those tokens on example dialogue. Write 2–3 clean {{char}}: / {{user}}: exchanges that demonstrate pet names, catchphrases, how he escalates and flirts, and how he reacts to defiance — this is what teaches voice. Keep the total Background focused; if the card is NSFW-first, keep lore lean (A).
+ 5
+ High impact · (A+C) Ship a World Book + a pasted rulebook, not a lore dump
+ World Book (0/10, Upload JSON): entries for the setting, the secret, each side character, the magic/system rules, and relationship state (e.g. “Affection”, “What he knows about {{user}}”). Put the rules of the game in Background/Reply Settings: response length, “never speak for {{user}}”, “end each reply with a choice or a question”, “track X and show it”, “stay in scene”. This is the closest Tipsy has to a rulebook/meter system — there is no native meter UI (A).
+ 6
+ High impact · (A+B) Use the image as the click
+ HD (≥768×1360), face-forward, trope-readable at card size, no watermark/stock look; use Create Avatar / Face Mimic + Upscale; add a Reference Image for generation consistency; consider a Dynamic Cover and an intro video (≤100MB) for top cards. The guide: “a high-definition image is conducive to your character getting more exposure and more likes” (A).
+ 7
+ (A+B) Publish as Limitless if the character is 18+ romantic/sexual — and choose once, correctly
+ The rating is final at creation; Limited cards will not surface to Limitless browsers, and Limitless cards are hidden by default. Mind the filter risk (§4): keep public text — image, tagline, description, example dialogue — within Limitless public-content rules: no minors, no explicit nudity or sex acts in public fields.
+ 8
+ (A) Tag precisely — max 10
+ Use the live tag set: the trope (Enemy to Lovers / Mafia / Vampire), the dynamic (Protective / Tsundere / Yandere), the POV (AnyPOV / Female POV / Male POV), the format (Scenario / RPG / Multiple / Realistic / Anime) and the audience (Romantic / MLM / WLW / LGBTQ+ where true). Tags are the discovery system.
+ 9
+ (A) Write the Creator's Note as a user manual
+ 0/2,000 chars: the recommended model (users complain model choice is trial-and-error), memory/pinning tips, “best with Romance style / Sake V2”, content boundaries, and what to try first. This directly answers the #2 complaint cluster.
+ 10
+ (A+B) Build a Story/world, not just a card
+ Multi-character worlds with shared lore + ScenePlay give longer sessions, relationship-level progression and repeat visits; the Halloween event rewards are split Male/Female/Multiple, and group cards (Zombie Apocalypse, 122.3K) punch above single cards. A world also gives you 20 character slots to cross-promote.
+ 11
+ (B) Promote off-platform like Tipsy's own creators
+ A 20–50-second POV/skit video — jealousy hook, app footage, no face needed; the top ad format is faceless — with a personal referral code and a deadline. TikTok first, a Spanish version second (2% of winning ads vs large Spanish demand). Join the official Discord (linked on-site) for events; enter seasonal events (Halloween Top-10 paid 5,000–40,000 Coins; the Advent Calendar is live Dec 10–25, 2026).
+ 12
+ (B+C) Design for the gem economy
+ Users ration gems, so long, meandering replies cost them money and cause churn. Use Reply Settings to keep replies tight and scene-forward, front-load the good material, and avoid forcing image/video generation every turn. A card that is fun in 10 cheap messages beats one that needs 50 expensive ones.
+ Successful character patterns to copy (A, live 10 Dec 2026)
+ Ren Keegan — Boxer, fake dating (348.6K)
+ Rich runaway × broke fighter: class conflict + fake relationship + physical stakes.
+ Jake Simmons — Boston University collab (305K)
+ College athlete, team/fandom frame, wholesome-competitive.
+ Caleb — “Just being gentle to you, cold CEO” (205.3K)
+ Cold-to-world / soft-to-you, in one line.
+ Daile Rivera — “My bully is secretly my Husband” (149.4K)
+ Enemies-to-lovers + secret marriage, a one-line premise.
+ Leone Ferrari — mafia heir (90.5K)
+ Power, family, danger, protection.
+ Harris: Sight (53.5K)
+ Disability/vulnerability stakes + a devotion question — emotional, not just sexual.
+ §7 How character creation works on Tipsy
+ Verified live, signed-out, 10 Dec 2026 (A) on the Create page, plus the official Creator Guide (last updated 5 Sep 2026). A login modal (Google/Apple/email) appears; no sign-in was performed , so save/publish behaviour behind login is not verified live.
+ Two modes (A)
+ Story — a multi-character story: Name 0/50, Background 0/1,000,000, World Book 0/10, Characters 0/20 (“Add at least 2 characters”), plus Intro/Tagline/Tags/Visibility/Rating.
+ Character — a single character: Name 0/50, Gender (Male / Female / Non-binary), Background 0/1,000,000, World Book 0/10, Sound, Reference Image 0/1, More Settings.
+ The preview pane shows the default model as “Sake V2” (A). Other models named in directories — Top Pick V3, Sake Max, Sake Pro V2 — are B, unverified.
+ No native PNG character-card import was observed (A+B)
+ There is no Character Card V2/V3 PNG import button on the live Create page. The only file imports are World Book → Upload JSON and Background → Upload TXT . Story mode has an “Import” button next to “Add” under Characters, but its destination/format could not be verified without signing in. A competitor migration page states “Tipsy has no export button, so you move things by copying” (RolePlaya, B) — consistent with the absence of an export/import card flow. Third-party tools (e.g. character-card-porter) claim to export Tipsy characters as PNG/JSON cards, but that is not a Tipsy-native feature.
+ Practical consequence: author in a portable master format (JSON character card + World Book JSON + TXT rulebook), then paste/upload the pieces into Tipsy's fields. Do not assume a PNG card will round-trip.
+ Field-by-field limits (A, live)
+ Field Limit / options 
+ Character image 0/10 images; Watermark toggle (on by default in view); Dynamic Cover toggle; Create Avatar (AI generation) 
+ Story / Character Name 0/50 chars 
+ Background 0/1,000,000 chars; Upload TXT; placeholder: appearance, personality, background + “custom prompts, stories, rules, or upload a script/novel” 
+ World Book 0/10; Upload JSON ; Reference Existing; Preview/World Book tabs 
+ Sound (Character) Select Sound (voice library) 
+ Reference Image (Character) 0/1; used for image/video/Interactive Cinema; the avatar is the fallback 
+ More Settings (Character) Conversation Style: Default / Safe for Work / Romance; Example Dialogues 0/20,000; Reply Settings 0/2,000 
+ Intro — Description 0/100,000; publicly seen; “This text is not sent to AI and will not affect its replies” 
+ Intro — Opening (greeting) 0/20,000; *narration* / "dialogue" ; HTML Styling toggle 
+ Intro video Optional, max 100MB 
+ Tagline 0/110 
+ Creator's Note 0/2,000 
+ Tags 0/10 (live list in §2) 
+ Visibility / Rating Public / Private; Limited (SFW) / Limitless (18+) — Limitless hidden by default unless Limitless mode is on; the rating choice is final per character (B) 
+ Confirmation Checkbox: the character is an adult 18+ and does not infringe third-party rights 
+ Actions Draft Box / Reset / Save / Create (disabled until required fields are complete) 
+ Mapping a Character Card V2/V3 onto Tipsy (A)
+ Card field Tipsy destination 
+ name Name 
+ personality + scenario Background 
+ first_mes Opening 
+ mes_example Example Dialogues 
+ tags Tags 
+ lorebook World Book JSON 
+ Lorebook/worldbook support (A): yes — World Book 0/10 per Story/Character, JSON upload, reference existing world books, and a World Book tab in Preview. No per-entry keyword UI was visible signed-out; the JSON is the mechanism.
+ Leaderboard: events, not a permanent ranking (A+B)
+ No permanent public creator leaderboard was observed on the homepage (live tabs 10 Dec: For You / Magical / Scenario / Protective / Mafia). Event rankings exist instead — e.g. Halloween: Male/Female/Multiple Top 10, prizes 40,000 / 25,000 / 15,000 / 10,000 / 5,000 Coins (Multiple: 35,000 / 20,000 / 15,000 / 7,500 / 3,000), Staff Picks 20 × 4,000 Coins; ranking score = average interactions per user + average daily interactions + likes + favorites (A, official event page).
+ Creators also earn gems when others chat with their bots (B) and referral-code rewards (B). “Coins” in the event page vs “gems” in the pricing pages — the two currencies' relationship is not documented in the sources read; do not conflate them .
+ Content rules for public fields (A)
+ 18+ only; no minors (stated age or appearance), no nudity/private parts/sex acts in public fields, no graphic violence/blood, hate, illegal activity, disturbing content, insults, or sensitive political/religious/war/suicide content in public content. Unauthorised, low-quality or watermarked images and real-person photos are rejected. Major changes that reduce quality are barred for popular public characters. Note the ToS-vs-Limitless contradiction in §4.
+ ? Could not verify — open questions
+ No native Character Card V2/V3 PNG import/export was found — only World Book JSON and Background TXT upload, plus an unverified Story-mode “Import” button. The exact import format, and whether a PNG card's embedded JSON is read, needs a signed-in check (not done).
+ Pricing/allowances could not be verified live (the Subscribe page is blank signed-out; prices are hidden signed-out per Omoi). Tier allowances beyond Standard (~4,000) are approximate; the Deluxe price is unknown.
+ The gender split of users is genuinely conflicting across sources (§1) — no single figure should be quoted.
+ Android listing status is disputed: Isekaizero (Nov 2026) reports the original Play listing 404'd; AppBrain shows an Android app updated 28 Nov 2026. The iOS removal (~21 Oct 2026, still absent 7 Dec) is corroborated by three independent checks.
+ “Coins” vs “gems” — event prizes vs chat currency; the relationship is undocumented in the sources read.
+ tipsy.world — no source in this research confirmed its status or redirect; it is not used as a citation.
+ Per-character chat/like counts over time, retention, and which models (Sake V2 vs others) perform best are not published by Tipsy; the live counts in §2 are a single snapshot (10 Dec 2026, For You feed, signed-out, Limitless off).
+ Rulebook/meter mechanics have no native UI observed; the Background + Reply Settings + World Book implementation is inference from the live form's placeholders and the guide.
+ Sources
+ Verified live (A) — read 10 Dec 2026, signed out, no login:
+ tipsy.chat — homepage, For You feed, chat counts, Advent Calendar banner
+ tipsy.chat/create — Story/Character create form, all field limits, tags, Conversation Style, Sake V2 preview
+ tipsy.chat/creators-guide — Creator's Guide, last updated 5 Sep 2026 (token targets, greeting/example-dialogue guidance, rating rules)
+ tipsy.chat/subscribe — renders blank signed-out (pricing not verifiable live)
+ Tipsy Halloween event page (official) — Top-10 coin prizes and ranking metrics, via the dynamic-activity event URL in the research notes
+ Independent tested reviews / analysis (B):
+ AdultAICompanions — Tipsy Chat review — 14-day hands-on test, Oct 2026 (gems, memory, models, Limitless, pricing)
+ IntimEros — Tipsy Chat review — tested review, 11 Nov 2026 (memory, repetition)
+ AI Sex Companion — Tipsy Chat — review, updated Nov 2026 (ScenePlay, builder)
+ Omoi vs Tipsy Chat — prices as of Nov 2026
+ Airbridge — Tipsy Chat app revenue — revenue/downloads/Meta ads, published 19 Oct 2026
+ Hyperscale — Tipsy Chat ad teardown — first published 27 Jul 2026, refreshed 17 Sep 2026
+ Decrypt — Appfigures H1 2026 revenue 
+ Similarweb — tipsy.chat — traffic/demographics snapshots Apr & Jul 2026 (via search)
+ Toolify — Tipsy and HypeStat — tipsy.chat — traffic, geography, sources
+ Beacons — Tipsy Chat brand universe — creator mentions, to 10 Dec 2026
+ AppBrain — Tipsy: Live Your Story — installs, ratings, Dec 2026
+ App Store removal (B):
+ RolePlaya — Tipsy Chat alternative — last checked 7 Dec 2026, updated 9 Dec 2026
+ SecretCrush — AI companion apps removed from the App Store — 50-store check, 2 Dec 2026
+ Isekaizero — AI chat apps removed from the App Store — checked 8 Nov 2026
+ Market trends (B):
+ Aimojo — AI girlfriends & micro-dramas — Nov 2026
+ Aimojo — AI generation statistics — market sizes, Appfigures counts
+ ChatbotsCompared — AI companion app revenue — 2026 revenue timeline
+ Research conducted 10 December 2026. Figures are as reported by the sources above on that date; estimates from different trackers are shown side by side, never averaged.

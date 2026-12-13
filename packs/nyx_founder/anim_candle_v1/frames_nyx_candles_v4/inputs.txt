@@ -1,0 +1,7 @@
+C:/Users/pacsl/Documents/Heartlight/packs/nyx_founder/anim_candle_v1/base.webp
+C:/Users/pacsl/Documents/Heartlight/packs/nyx_founder/anim_candle_v1/key_01.webp
+C:/Users/pacsl/Documents/Heartlight/packs/nyx_founder/anim_candle_v1/key_02.webp
+C:/Users/pacsl/Documents/Heartlight/packs/nyx_founder/anim_candle_v1/key_03.webp
+C:/Users/pacsl/Documents/Heartlight/packs/nyx_founder/anim_candle_v1/key_04.webp
+C:/Users/pacsl/Documents/Heartlight/packs/nyx_founder/anim_candle_v1/key_05.webp
+C:/Users/pacsl/Documents/Heartlight/packs/nyx_founder/anim_candle_v1/key_06.webp

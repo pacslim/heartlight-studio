@@ -1,0 +1,18 @@
+[
+ {
+  "name": "rhys",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "seed": 777311,
+  "subject": "handsome young man 30, messy tousled dark brown hair, light grey eyes, crooked boyish grin, small septum ring, sleeve tattoos, clean-shaven with light stubble, slim athletic build, wet brown leather biker jacket over grey t-shirt, holding a paper takeaway bag, leaning on a motorbike under a streetlight in rain at night, narrow British terraced street, cinematic realistic photo",
+  "negative": "beard, slicked back hair, suit, older, teen, boyish child, nude, lowres, bad anatomy, bad hands, extra fingers, watermark, text, logo",
+  "template": "{p}, masterpiece, detailed face###{np}"
+ },
+ {
+  "name": "villainess",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "seed": 515151,
+  "subject": "solo beautiful young noblewoman 24, long straight black hair, cold violet eyes, faint smirk, crimson and black ball gown, standing alone on a rose-gold palace balcony at sunset, holding a small red leather calendar, fantasy romance novel cover style, semi-realistic painting",
+  "negative": "man, men, couple, two people, older woman, mature, teen, childlike, nude, cleavage focus, lowres, bad anatomy, extra fingers, watermark, text, letters, title, logo, signature",
+  "template": "{p}, masterpiece, detailed face###{np}"
+ }
+]

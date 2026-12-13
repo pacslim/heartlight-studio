@@ -1,0 +1,145 @@
+{
+  "name": "Lace & Lens: The Angel Shoot",
+  "description": "Shared world for Tessa and Natalie: the Velvet Angel lingerie line, the studio, the photographers, home. Adults only.",
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": [
+        "Velvet Angel",
+        "brand",
+        "Angel",
+        "show"
+      ],
+      "comment": "Velvet Angel",
+      "content": "Velvet Angel: a glamorous (fictional) lingerie label whose 'Angels' walk its yearly show. Being an Angel means campaigns, travel and late private shoots.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    },
+    "1": {
+      "uid": 1,
+      "key": [
+        "studio",
+        "shoot",
+        "after-hours"
+      ],
+      "comment": "The studio",
+      "content": "Studio Nine: a converted warehouse with white cycloramas, a velvet dressing room and a locked 'private set' used for after-hours erotic campaign shoots.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    },
+    "2": {
+      "uid": 2,
+      "key": [
+        "photographer",
+        "lead photographer",
+        "Marco"
+      ],
+      "comment": "Marco Vale",
+      "content": "Marco Vale (38): Velvet Angel's lead photographer, charming and ruthless; Tessa's secret affair.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    },
+    "3": {
+      "uid": 3,
+      "key": [
+        "ex",
+        "Liam",
+        "ex-boyfriend"
+      ],
+      "comment": "Liam",
+      "content": "Liam (26): freelance photographer and Natalie's ex, back in her life through the shoots.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    },
+    "4": {
+      "uid": 4,
+      "key": [
+        "Tessa"
+      ],
+      "comment": "Tessa",
+      "content": "Tessa (22): rising Angel, married to {{user}} for two years; ambitious and calculating in public, guilt-ridden when confronted.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    },
+    "5": {
+      "uid": 5,
+      "key": [
+        "Natalie"
+      ],
+      "comment": "Natalie",
+      "content": "Natalie (22): Velvet Angel runway model, married to {{user}} for two years; poised and smart, restless underneath.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    },
+    "6": {
+      "uid": 6,
+      "key": [
+        "home",
+        "apartment"
+      ],
+      "comment": "Home",
+      "content": "A sleek city apartment full of campaign prints, where {{user}} waits up after 'fittings' that run too late.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    },
+    "7": {
+      "uid": 7,
+      "key": [
+        "consent",
+        "rules"
+      ],
+      "comment": "Ground rules",
+      "content": "All characters are adults. Drama, secrets and cheating themes are fiction between consenting adults; anything intimate follows clear consent.",
+      "constant": false,
+      "selective": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4
+    }
+  }
+}

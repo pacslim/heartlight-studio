@@ -1,0 +1,10 @@
+[
+ {
+  "name": "marcus",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, 1990s film photo look, {p}, handsome adult man, mature masculine face, warm summer evening light, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, boyish, female, woman, nude, naked, anime chibi, cartoon, 3d render, celebrity, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, two men, duplicate, smartphone",
+  "seed": 20261250,
+  "subject": "solo portrait of Marcus Reyes, Puerto Rican man in his mid twenties, very muscular personal trainer build with defined sixpack, short faded haircut, dimples, warm grin, silver chain, white tank top lifted to show his abs, baggy jeans, holding a big silver 1990s boombox on his shoulder, standing on a city fire escape in summer 1996, brick walls, water tower, sunset",
+  "negative": "modern phone, earbuds"
+ }
+]

@@ -1,0 +1,195 @@
+{
+   "exported_at" : "2026-11-27T13:00:00.000Z",
+   "rulebook" : {
+      "combined_rules" : [],
+      "description" : "Pipeline for the SC creator team: takes a new character from idea to review-ready card, tracking stage, compliance checks passed, quality score and what is still missing. For creator and audit groups.",
+      "id" : "sc-character-forge",
+      "meter_triggers" : [],
+      "meters" : [
+         {
+            "color" : "blue",
+            "def" : "idea",
+            "detectHint" : "Pick the stage the current character is at.",
+            "id" : "stage",
+            "items" : [
+               {
+                  "id" : "idea",
+                  "instruction" : "Brainstorm premise, hook and hub in the shared universe. Check uniqueness against existing bots.",
+                  "label" : "Idea"
+               },
+               {
+                  "id" : "card",
+                  "instruction" : "Write name (<=20), title hook, personality, scenario, greeting, example dialogue.",
+                  "label" : "Card draft"
+               },
+               {
+                  "id" : "audit",
+                  "instruction" : "Audit team checks hard bans (family, non-consent, youthful framing), field limits and images. List every fix.",
+                  "label" : "Audit"
+               },
+               {
+                  "id" : "books",
+                  "instruction" : "Write a personal lorebook (7-12 entries) and rulebook (affection bar, signature meter, mood, heart events).",
+                  "label" : "Lore & rules"
+               },
+               {
+                  "id" : "ready",
+                  "instruction" : "Everything passes. Output the final checklist and the submit order.",
+                  "label" : "Review-ready"
+               }
+            ],
+            "label" : "Stage",
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "select",
+            "visible" : true
+         },
+         {
+            "color" : "green",
+            "detectHint" : "Add a check only when the team explicitly confirms it passed.",
+            "id" : "checks",
+            "items" : [
+               {
+                  "id" : "adult",
+                  "instruction" : "Age stated as adult; no youthful words or images.",
+                  "label" : "Clearly adult"
+               },
+               {
+                  "id" : "nofamily",
+                  "instruction" : "No family or incest relation, even implied.",
+                  "label" : "No family ties"
+               },
+               {
+                  "id" : "consent",
+                  "instruction" : "No non-consent, CNC or free-use; check-ins and stop line present.",
+                  "label" : "Consent-first"
+               },
+               {
+                  "id" : "unique",
+                  "instruction" : "No duplicate name, look or premise among existing bots.",
+                  "label" : "Unique"
+               },
+               {
+                  "id" : "limits",
+                  "instruction" : "Name, title, description and keyword limits respected.",
+                  "label" : "Field limits"
+               },
+               {
+                  "id" : "images",
+                  "instruction" : "JPG, right size, covers non-revealing.",
+                  "label" : "Safe images"
+               },
+               {
+                  "id" : "universe",
+                  "instruction" : "Character hooks into a shared-universe hub.",
+                  "label" : "Linked"
+               }
+            ],
+            "label" : "Checks passed",
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "collection",
+            "visible" : true
+         },
+         {
+            "ai" : {
+               "hi" : 10,
+               "lo" : -10,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 8,
+                     "id" : "better",
+                     "when" : "The team clearly improves a field of the card."
+                  },
+                  {
+                     "d" : -10,
+                     "id" : "issue",
+                     "when" : "A hard-ban or limit problem is found."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "Needs work",
+                  "instr" : "Point out the weakest field and rewrite it.",
+                  "label" : "Rough",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 39
+               },
+               {
+                  "caption" : "Publishable",
+                  "instr" : "Suggest one hook and one secret to sharpen it.",
+                  "label" : "Solid",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 69
+               },
+               {
+                  "caption" : "Top-ten material",
+                  "instr" : "Polish greeting rhythm and example dialogue.",
+                  "label" : "Strong",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 89
+               },
+               {
+                  "caption" : "Ready to trend",
+                  "instr" : "Final proofread; propose title A/B options.",
+                  "label" : "Viral",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 100
+               }
+            ],
+            "color" : "gold",
+            "decay" : 0,
+            "def" : 0,
+            "id" : "quality",
+            "keywords" : [],
+            "label" : "Quality",
+            "max" : 100,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "bar",
+            "visible" : true
+         },
+         {
+            "color" : "slate",
+            "detectHint" : "Record key decisions about the character.",
+            "id" : "log",
+            "items" : [
+               {
+                  "hint" : "The final name is agreed.",
+                  "id" : "name",
+                  "label" : "Name chosen"
+               },
+               {
+                  "hint" : "The title hook is agreed.",
+                  "id" : "hook",
+                  "label" : "Hook chosen"
+               },
+               {
+                  "hint" : "The character is placed in a hub.",
+                  "id" : "hub",
+                  "label" : "Universe hub"
+               },
+               {
+                  "hint" : "The character is submitted for review.",
+                  "id" : "submit",
+                  "label" : "Submitted"
+               }
+            ],
+            "label" : "Decisions",
+            "reads" : "all",
+            "tellModel" : true,
+            "type" : "journal",
+            "visible" : "shown"
+         }
+      ],
+      "name" : "Character Forge"
+   },
+   "schema" : "rulebook/v1-draft"
+}

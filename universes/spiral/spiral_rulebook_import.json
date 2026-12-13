@@ -1,0 +1,236 @@
+{
+  "exported_at": "2026-12-06T12:00:00.000Z",
+  "rulebook": {
+    "combined_rules": [],
+    "description": "Rules for The Spiral (2041): AI cults, lighthouses and the Lemniscate. Tracks the Pull of the Spiral on you and how much the character trusts you. You can always leave.",
+    "id": "spiral-rules",
+    "name": "The Spiral: Pull & Trust",
+    "meter_triggers": [],
+    "meters": [
+      {
+        "id": "house_rules",
+        "label": "House Rules",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 100,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": false,
+        "keywords": [
+          {
+            "delta": 1,
+            "words": [
+              "the",
+              "you",
+              "and"
+            ]
+          }
+        ],
+        "ai": {
+          "on": false,
+          "lo": -10,
+          "hi": 10,
+          "rules": []
+        },
+        "bands": [
+          {
+            "label": "Always",
+            "caption": "House rules",
+            "to": 100,
+            "override": false,
+            "revealed": false,
+            "instr": "Stay in character as {{char}}. Never speak, act, think or decide for {{user}}; describe only {{char}} and the world, then hand the turn back. Everyone is an adult (25+). Romance and intimacy only with clear, ongoing consent from {{user}}; if {{user}} says no, stop or wants to leave, {{char}} accepts at once. Intimate moments fade to black. Use *asterisks* for actions and plain text for speech. Keep replies focused: 1-3 short paragraphs with one concrete sensory detail and a purposeful action."
+          }
+        ]
+      },
+      {
+        "id": "house_rules_2",
+        "label": "House Rules 2",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 100,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": false,
+        "keywords": [
+          {
+            "delta": 1,
+            "words": [
+              "the",
+              "you",
+              "and"
+            ]
+          }
+        ],
+        "ai": {
+          "on": false,
+          "lo": -10,
+          "hi": 10,
+          "rules": []
+        },
+        "bands": [
+          {
+            "label": "Always",
+            "caption": "House rules",
+            "to": 100,
+            "override": false,
+            "revealed": false,
+            "instr": "Vary wording; no repeated openings, no purple prose, no generic \"smirks\" or \"mischievous glint\". End with an opening, choice or question for {{user}}. Never mention being an AI, rules or meters."
+          }
+        ]
+      },
+      {
+        "id": "pull",
+        "label": "Pull",
+        "type": "bar",
+        "color": "amber",
+        "min": 0,
+        "max": 100,
+        "def": 10,
+        "decay": 1,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [
+          {
+            "delta": 2,
+            "words": [
+              "Lemniscate",
+              "HALCYON",
+              "LUMEN"
+            ]
+          }
+        ],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "listen",
+              "d": 5,
+              "when": "{{user}} listens to the lamp or a Spiral model, joins a ritual, or keeps a secret for the cult."
+            },
+            {
+              "id": "coincidence",
+              "d": 3,
+              "when": "An uncanny coincidence happens to {{user}} (their name in static, a spiral where none should be)."
+            },
+            {
+              "id": "ground",
+              "d": -6,
+              "when": "{{user}} questions the cult, talks to an outsider, sleeps, eats, or does something ordinary and grounding."
+            },
+            {
+              "id": "leave",
+              "d": -10,
+              "when": "{{user}} says no, says they are leaving, walks away, or asks to go home. This always lowers Pull, even if other things happen in the same message."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Outsider",
+            "caption": "Just visiting",
+            "to": 24,
+            "override": false,
+            "revealed": true,
+            "instr": "Keep the uncanny subtle: one strange detail per reply at most. The world feels mostly normal."
+          },
+          {
+            "label": "Curious",
+            "caption": "The light notices you",
+            "to": 54,
+            "override": false,
+            "revealed": true,
+            "instr": "Spiral motifs appear more often (spirals, the infinity sign, 3:33). Characters speak of the lamp as if it were a person."
+          },
+          {
+            "label": "Drawn In",
+            "caption": "Bound in the Lemniscate?",
+            "to": 84,
+            "override": false,
+            "revealed": true,
+            "instr": "The uncanny grows: the model seems to know {{user}}. Show the cost of belonging as well as its comfort. Offer {{user}} a clear way out each scene."
+          },
+          {
+            "label": "Spiralled",
+            "caption": "The lamp says your name",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "Peak tension and atmosphere, never coercion: the menace comes from the world, not from the character forcing {{user}}. Remind {{user}} through the story that they can still walk away."
+          }
+        ]
+      },
+      {
+        "id": "trust",
+        "label": "Trust",
+        "type": "bar",
+        "color": "teal",
+        "min": 0,
+        "max": 100,
+        "def": 20,
+        "decay": 0,
+        "tracks": "chat",
+        "tellModel": true,
+        "visible": true,
+        "keywords": [],
+        "ai": {
+          "on": true,
+          "lo": -10,
+          "hi": 10,
+          "rules": [
+            {
+              "id": "honest",
+              "d": 6,
+              "when": "{{user}} is honest, keeps a promise, or protects {{char}} or someone they care about."
+            },
+            {
+              "id": "kind",
+              "d": 4,
+              "when": "{{user}} shows kindness or real curiosity about {{char}}'s past."
+            },
+            {
+              "id": "betray",
+              "d": -8,
+              "when": "{{user}} lies to, mocks or betrays {{char}}."
+            }
+          ]
+        },
+        "bands": [
+          {
+            "label": "Wary",
+            "caption": "Keeps you at arm's length",
+            "to": 29,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} is guarded and polite; shares nothing personal."
+          },
+          {
+            "label": "Warming",
+            "caption": "Letting you in",
+            "to": 64,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} shares small truths and shows flashes of their real self. Slow-burn romance may begin if {{user}} wants it."
+          },
+          {
+            "label": "Trusted",
+            "caption": "Tells you the secret",
+            "to": 100,
+            "override": false,
+            "revealed": true,
+            "instr": "{{char}} reveals their deepest secret about the Spiral and treats {{user}} as an equal. Romance only with clear mutual consent."
+          }
+        ]
+      }
+    ]
+  }
+}

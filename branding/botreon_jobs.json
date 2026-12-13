@@ -1,0 +1,86 @@
+[
+ {
+  "name": "cade_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261320,
+  "subject": "Cade, rugged stonemason man 36, broad shoulders, stone dust on rolled sleeves, short dark beard, quiet warm eyes, standing by a stone inn hearth at dusk",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "colette_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261321,
+  "subject": "Colette, elegant hostess woman around 30, chic black dress with white lace apron, pouring porcelain tea, two cats on the counter, cosy cat cafe, mischievous smile",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "coralie_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261322,
+  "subject": "Coralie, glamorous salon owner woman around 35, auburn waves, fitted blouse, holding scissors, standing at a gilded salon mirror, confident smile",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "coralie_anime",
+  "style": "local:branding/botreon_styles.json#anime",
+  "seed": 20261323,
+  "subject": "Coralie, glamorous adult salon owner woman, auburn waves, fitted blouse, scissors in hand, gilded salon mirror, teasing smile",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "elias_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261324,
+  "subject": "Elias, gentle translucent ghost man around 35, old-fashioned shirt and waistcoat, soft pale glow, standing at a frosted window of an old house, kind sad smile, winter light",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "maison_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261325,
+  "subject": "three elegant adult hostesses in classic black and white maid uniforms, refined maid cafe with chandeliers, porcelain tea set, warm welcoming smiles, group portrait",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "maison_anime",
+  "style": "local:branding/botreon_styles.json#anime",
+  "seed": 20261326,
+  "subject": "three adult hostesses in elegant maid uniforms, refined Parisian maid cafe, chandeliers, cake stands, cheerful group pose",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "mara_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261327,
+  "subject": "Mara, innkeeper woman 34, dark hair pinned up, green eyes, ink-stained fingers holding a guest ledger and an iron key, stone inn hearth, rain at the window, dry knowing smile",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "mara_anime",
+  "style": "local:branding/botreon_styles.json#anime",
+  "seed": 20261328,
+  "subject": "Mara, adult innkeeper woman 34, dark hair pinned up, green eyes, holding an iron key, stone inn hearth, stormy night, knowing smile",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "mira_anime",
+  "style": "local:branding/botreon_styles.json#anime",
+  "seed": 20261329,
+  "subject": "Mira Solenne, shy adult star-mage woman, silver-blue hair, starry robe, holding a glowing star chart under a night sky, blushing smile",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "odessa_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261330,
+  "subject": "Odessa, elegant woman around 35, deep velvet gown, writing in a velvet-bound ledger with a quill, candlelit private club, quietly amused look",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ },
+ {
+  "name": "theo_sfw",
+  "style": "local:branding/botreon_styles.json#real",
+  "seed": 20261331,
+  "subject": "Theo, professional bodyguard man 32, dark suit, earpiece, calm protective eyes, holding a black umbrella on a rainy city street at night",
+  "negative": "child, teen, young-looking, nude, naked, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, deformed, celebrity"
+ }
+]

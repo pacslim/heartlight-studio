@@ -1,0 +1,776 @@
+{
+    "schema":  "rulebook/v1-draft",
+    "exported_at":  "2026-11-26T14:24:11.170Z",
+    "rulebook":  {
+                     "id":  "plutchik-emotion-wheel",
+                     "name":  "Plutchik Emotion Wheel",
+                     "description":  "Robert Plutchik\u0027s wheel of emotions for any character: eight basic emotions (joy, trust, fear, surprise, sadness, disgust, anger, anticipation) rise and fade with what happens in the chat, each with three intensities (for example serenity, joy, ecstasy). Opposite emotions damp each other, and when two neighbours are strong together they blend into Plutchik\u0027s primary dyads: love, submission, awe, disapproval, remorse, contempt, aggressiveness and optimism.",
+                     "meters":  [
+                                    {
+                                        "id":  "joy",
+                                        "type":  "bar",
+                                        "label":  "Joy",
+                                        "color":  "yellow",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "{{char}} experiences something pleasant, fun or rewarding with {{user}}"
+                                                   ],
+                                        "lowers":  [
+                                                       "Sadness and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  25,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "joy-up",
+                                                                     "d":  12,
+                                                                     "when":  "{{char}} experiences something pleasant, fun or rewarding with {{user}}"
+                                                                 },
+                                                                 {
+                                                                     "id":  "joy-up2",
+                                                                     "d":  8,
+                                                                     "when":  "{{user}} makes {{char}} laugh or celebrates something with {{char}}"
+                                                                 },
+                                                                 {
+                                                                     "id":  "joy-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{char}} experiences a loss, disappointment, rejection or loneliness"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Serenity",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild serenity; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: serenity",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Joy",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels joy; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: joy",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Ecstasy",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by ecstasy; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: ecstasy",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "trust",
+                                        "type":  "bar",
+                                        "label":  "Trust",
+                                        "color":  "lime",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "{{user}} keeps a promise, tells the truth or supports {{char}}"
+                                                   ],
+                                        "lowers":  [
+                                                       "Disgust and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  25,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "trust-up",
+                                                                     "d":  12,
+                                                                     "when":  "{{user}} keeps a promise, tells the truth or supports {{char}}"
+                                                                 },
+                                                                 {
+                                                                     "id":  "trust-up2",
+                                                                     "d":  8,
+                                                                     "when":  "{{user}} respects a boundary or confides something personal"
+                                                                 },
+                                                                 {
+                                                                     "id":  "trust-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{char}} encounters something repulsive, cruel, unfair or dishonest"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Acceptance",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild acceptance; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: acceptance",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Trust",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels trust; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: trust",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Admiration",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by admiration; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: admiration",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "fear",
+                                        "type":  "bar",
+                                        "label":  "Fear",
+                                        "color":  "emerald",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "{{char}} faces danger, a threat or a frightening uncertainty"
+                                                   ],
+                                        "lowers":  [
+                                                       "Anger and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  10,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "fear-up",
+                                                                     "d":  12,
+                                                                     "when":  "{{char}} faces danger, a threat or a frightening uncertainty"
+                                                                 },
+                                                                 {
+                                                                     "id":  "fear-up2",
+                                                                     "d":  8,
+                                                                     "when":  "something in the scene makes {{char}} feel unsafe or exposed"
+                                                                 },
+                                                                 {
+                                                                     "id":  "fear-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{char}} is insulted, blocked, wronged or treated unfairly"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Apprehension",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild apprehension; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: apprehension",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Fear",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels fear; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: fear",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Terror",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by terror; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: terror",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "surprise",
+                                        "type":  "bar",
+                                        "label":  "Surprise",
+                                        "color":  "cyan",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "something unexpected happens or {{user}} does something {{char}} did not see coming"
+                                                   ],
+                                        "lowers":  [
+                                                       "Anticipation and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  10,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "surprise-up",
+                                                                     "d":  12,
+                                                                     "when":  "something unexpected happens or {{user}} does something {{char}} did not see coming"
+                                                                 },
+                                                                 {
+                                                                     "id":  "surprise-up2",
+                                                                     "d":  8,
+                                                                     "when":  "{{char}} learns a startling secret or piece of news"
+                                                                 },
+                                                                 {
+                                                                     "id":  "surprise-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{char}} looks forward to something, plans ahead or is intrigued"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Distraction",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild distraction; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: distraction",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Surprise",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels surprise; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: surprise",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Amazement",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by amazement; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: amazement",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "sadness",
+                                        "type":  "bar",
+                                        "label":  "Sadness",
+                                        "color":  "blue",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "{{char}} experiences a loss, disappointment, rejection or loneliness"
+                                                   ],
+                                        "lowers":  [
+                                                       "Joy and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  10,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "sadness-up",
+                                                                     "d":  12,
+                                                                     "when":  "{{char}} experiences a loss, disappointment, rejection or loneliness"
+                                                                 },
+                                                                 {
+                                                                     "id":  "sadness-up2",
+                                                                     "d":  8,
+                                                                     "when":  "{{char}} remembers something painful or says goodbye"
+                                                                 },
+                                                                 {
+                                                                     "id":  "sadness-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{char}} experiences something pleasant, fun or rewarding with {{user}}"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Pensiveness",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild pensiveness; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: pensiveness",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Sadness",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels sadness; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: sadness",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Grief",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by grief; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: grief",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "disgust",
+                                        "type":  "bar",
+                                        "label":  "Disgust",
+                                        "color":  "purple",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "{{char}} encounters something repulsive, cruel, unfair or dishonest"
+                                                   ],
+                                        "lowers":  [
+                                                       "Trust and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  10,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "disgust-up",
+                                                                     "d":  12,
+                                                                     "when":  "{{char}} encounters something repulsive, cruel, unfair or dishonest"
+                                                                 },
+                                                                 {
+                                                                     "id":  "disgust-up2",
+                                                                     "d":  8,
+                                                                     "when":  "{{user}} is crude, cruel or dishonest in a way {{char}} dislikes"
+                                                                 },
+                                                                 {
+                                                                     "id":  "disgust-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{user}} keeps a promise, tells the truth or supports {{char}}"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Boredom",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild boredom; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: boredom",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Disgust",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels disgust; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: disgust",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Loathing",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by loathing; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: loathing",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "anger",
+                                        "type":  "bar",
+                                        "label":  "Anger",
+                                        "color":  "red",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "{{char}} is insulted, blocked, wronged or treated unfairly"
+                                                   ],
+                                        "lowers":  [
+                                                       "Fear and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  10,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "anger-up",
+                                                                     "d":  12,
+                                                                     "when":  "{{char}} is insulted, blocked, wronged or treated unfairly"
+                                                                 },
+                                                                 {
+                                                                     "id":  "anger-up2",
+                                                                     "d":  8,
+                                                                     "when":  "someone threatens what {{char}} cares about"
+                                                                 },
+                                                                 {
+                                                                     "id":  "anger-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "{{char}} faces danger, a threat or a frightening uncertainty"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Annoyance",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild annoyance; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: annoyance",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Anger",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels anger; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: anger",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Rage",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by rage; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: rage",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "id":  "anticipation",
+                                        "type":  "bar",
+                                        "label":  "Anticipation",
+                                        "color":  "orange",
+                                        "tracks":  "character",
+                                        "visible":  true,
+                                        "hud":  "panel",
+                                        "raises":  [
+                                                       "{{char}} looks forward to something, plans ahead or is intrigued"
+                                                   ],
+                                        "lowers":  [
+                                                       "Surprise and the passing of time"
+                                                   ],
+                                        "min":  0,
+                                        "max":  100,
+                                        "def":  25,
+                                        "decay":  -3,
+                                        "decay_every":  2,
+                                        "tellModel":  true,
+                                        "keywords":  [
+
+                                                     ],
+                                        "ai":  {
+                                                   "on":  true,
+                                                   "lo":  -20,
+                                                   "hi":  20,
+                                                   "rules":  [
+                                                                 {
+                                                                     "id":  "anticipation-up",
+                                                                     "d":  12,
+                                                                     "when":  "{{char}} looks forward to something, plans ahead or is intrigued"
+                                                                 },
+                                                                 {
+                                                                     "id":  "anticipation-up2",
+                                                                     "d":  8,
+                                                                     "when":  "{{user}} teases a promise, a plan, a date or a mystery"
+                                                                 },
+                                                                 {
+                                                                     "id":  "anticipation-opposite",
+                                                                     "d":  "-10",
+                                                                     "when":  "something unexpected happens or {{user}} does something {{char}} did not see coming"
+                                                                 }
+                                                             ]
+                                               },
+                                        "bands":  [
+                                                      {
+                                                          "label":  "Calm",
+                                                          "to":  19,
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Interest",
+                                                          "to":  44,
+                                                          "instr":  "{{char}} feels a mild interest; let it colour the tone lightly.",
+                                                          "caption":  "{{char}}: interest",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Anticipation",
+                                                          "to":  74,
+                                                          "instr":  "{{char}} clearly feels anticipation; show it in words, body language and choices.",
+                                                          "caption":  "{{char}}: anticipation",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      },
+                                                      {
+                                                          "label":  "Vigilance",
+                                                          "to":  100,
+                                                          "instr":  "{{char}} is overwhelmed by vigilance; it dominates this reply, while {{char}} stays in character.",
+                                                          "caption":  "{{char}}: vigilance",
+                                                          "revealed":  true,
+                                                          "override":  false
+                                                      }
+                                                  ]
+                                    }
+                                ],
+                     "combined_rules":  [
+                                            {
+                                                "id":  "love",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "joy",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "trust",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels love (joy + trust): warm, open, affectionate and protective toward {{user}}.",
+                                                "caption":  "{{char}} feels love"
+                                            },
+                                            {
+                                                "id":  "submission",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "trust",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "fear",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels submission (trust + fear): yields, defers or seeks guidance, by choice and only within their personality.",
+                                                "caption":  "{{char}} feels submission"
+                                            },
+                                            {
+                                                "id":  "awe",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "fear",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "surprise",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels awe (fear + surprise): breathless, overwhelmed, staring at something larger than themselves.",
+                                                "caption":  "{{char}} feels awe"
+                                            },
+                                            {
+                                                "id":  "disapproval",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "surprise",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "sadness",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels disapproval (surprise + sadness): let down, quietly disappointed.",
+                                                "caption":  "{{char}} feels disapproval"
+                                            },
+                                            {
+                                                "id":  "remorse",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "sadness",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "disgust",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels remorse (sadness + disgust): regrets something and wants to make it right.",
+                                                "caption":  "{{char}} feels remorse"
+                                            },
+                                            {
+                                                "id":  "contempt",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "disgust",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "anger",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels contempt (disgust + anger): cold, dismissive, sharp-tongued toward the cause.",
+                                                "caption":  "{{char}} feels contempt"
+                                            },
+                                            {
+                                                "id":  "aggressiveness",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "anger",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "anticipation",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels aggressiveness (anger + anticipation): pushy, competitive, ready to fight for what they want (never toward consent).",
+                                                "caption":  "{{char}} feels aggressiveness"
+                                            },
+                                            {
+                                                "id":  "optimism",
+                                                "conds":  [
+                                                              {
+                                                                  "m":  "anticipation",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              },
+                                                              {
+                                                                  "m":  "joy",
+                                                                  "op":  "\u003e=",
+                                                                  "v":  45
+                                                              }
+                                                          ],
+                                                "instr":  "{{char}} feels optimism (anticipation + joy): hopeful, energetic, making plans with {{user}}.",
+                                                "caption":  "{{char}} feels optimism"
+                                            }
+                                        ],
+                     "meter_triggers":  [
+
+                                        ]
+                 }
+}

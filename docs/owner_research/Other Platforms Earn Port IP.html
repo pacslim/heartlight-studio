@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Andere platforms om te porten &amp; verdienen — Stone Inn IP</title>
+<style>
+  button,[role="button"],select,summary,a.btn,input{ min-height:2.25rem; }
+  body{ padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)); }
+  *{ box-sizing:border-box; }
+  :root{
+    --bg:#eef0f3; --bg2:#e3e6eb; --card:#ffffff; --card2:#f7f8fa;
+    --ink:#171b24; --muted:#5b6373; --line:#d4d9e1;
+    --ember:#b33a0d; --ember-soft:#fdeee6;
+    --teal:#0f5f5c; --teal-soft:#e2f1ef;
+    --gold:#8a6100; --gold-soft:#fdf3d3;
+    --red:#9b2226; --red-soft:#fdecec;
+    --green:#1f6b2e; --green-soft:#e6f4e8;
+    --shadow:0 1px 2px rgba(20,24,35,.06),0 8px 24px rgba(20,24,35,.06);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#10131a; --bg2:#0c0e13; --card:#1a1e29; --card2:#212634;
+      --ink:#eceef3; --muted:#a3abbc; --line:#2e3547;
+      --ember:#ff8a5c; --ember-soft:#3a241b;
+      --teal:#5ec9c2; --teal-soft:#173330;
+      --gold:#f0c75e; --gold-soft:#332a12;
+      --red:#ff9a9e; --red-soft:#381d20;
+      --green:#7ed491; --green-soft:#1a2e1f;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+    }
+  }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{transition:none!important;} }
+  body{ margin:0; background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 100%); color:var(--ink);
+    font-family: ui-sans-system, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height:1.55; font-size:16px; }
+  h1,h2,h3,.serif{ font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; line-height:1.15; letter-spacing:-.01em; }
+  a{ color:var(--teal); text-underline-offset:2px; }
+  .wrap{ max-width:1060px; margin:0 auto; padding:0 18px 56px; }
+  /* hero */
+  .hero{ padding:34px 0 8px; }
+  .hero-top{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px; }
+  .pill{ display:inline-flex; align-items:center; min-height:32px; padding:4px 12px; border:1px solid var(--line);
+    border-radius:999px; background:var(--card); font-size:.82rem; font-weight:600; color:var(--muted); }
+  .pill strong{ color:var(--ink); }
+  h1{ font-size:clamp(2rem,6vw,3.4rem); margin:0 0 12px; font-weight:800; }
+  h1 em{ font-style:italic; color:var(--ember); }
+  .lead{ font-size:clamp(1.05rem,2.4vw,1.25rem); color:var(--muted); max-width:46em; margin:0 0 18px; }
+  .lead strong{ color:var(--ink); }
+  .verdict{ background:var(--ink); color:#fff; border-radius:var(--radius); padding:20px 22px; box-shadow:var(--shadow); }
+  @media (prefers-color-scheme: dark){ .verdict{ background:#232939; } }
+  .verdict p{ margin:0; font-size:1.02rem; }
+  .verdict p + p{ margin-top:8px; color:#c9cedb; font-size:.95rem; }
+  .verdict b{ color:#ffb08a; }
+  @media (prefers-color-scheme: light){ .verdict b{ color:#ffc9a8; } }
+  /* nav chips */
+  .toc{ display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 4px; }
+  .toc a{ display:inline-flex; align-items:center; min-height:36px; padding:6px 14px; border-radius:999px;
+    background:var(--card); border:1px solid var(--line); color:var(--ink); text-decoration:none; font-size:.9rem; font-weight:600; }
+  .toc a:hover{ border-color:var(--ember); }
+  section{ margin-top:44px; }
+  h2{ font-size:clamp(1.5rem,3.6vw,2rem); margin:0 0 6px; font-weight:800; }
+  .sub{ color:var(--muted); margin:0 0 18px; max-width:48em; }
+  h3{ font-size:1.12rem; margin:0 0 4px; }
+  /* badges */
+  .badge{ display:inline-block; font-size:.68rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase;
+    padding:2px 8px; border-radius:999px; vertical-align:middle; }
+  .b-ver{ background:var(--green-soft); color:var(--green); }
+  .b-idx{ background:var(--gold-soft); color:var(--gold); }
+  .b-com{ background:var(--ember-soft); color:var(--ember); }
+  .b-inf{ background:var(--teal-soft); color:var(--teal); }
+  .note{ font-size:.86rem; color:var(--muted); }
+  .src{ font-size:.8rem; color:var(--muted); }
+  /* filter */
+  .filters{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+  .filters button{ appearance:none; border:1px solid var(--line); background:var(--card); color:var(--ink);
+    border-radius:999px; padding:8px 16px; font:inherit; font-size:.9rem; font-weight:700; cursor:pointer; min-height:40px; }
+  .filters button[aria-pressed="true"]{ background:var(--ember); border-color:var(--ember); color:#fff; }
+  /* rank cards */
+  .ranks{ display:grid; grid-template-columns:1fr; gap:14px; }
+  @media(min-width:760px){ .ranks{ grid-template-columns:1fr 1fr; } }
+  .rank{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:8px; }
+  .rank.hide{ display:none; }
+  .rank-head{ display:flex; gap:12px; align-items:flex-start; }
+  .num{ flex:0 0 auto; width:44px; height:44px; border-radius:12px; display:grid; place-items:center;
+    font-family:Georgia,serif; font-weight:800; font-size:1.25rem; background:var(--ember-soft); color:var(--ember); }
+  .rank.cash .num{ background:var(--green-soft); color:var(--green); }
+  .rank.aud .num{ background:var(--gold-soft); color:var(--gold); }
+  .rank-head h3{ padding-top:2px; }
+  .cat{ font-size:.78rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+  .rate{ font-size:1.35rem; font-weight:800; font-family:Georgia,serif; }
+  .rate small{ font-size:.85rem; font-weight:600; color:var(--muted); font-family:inherit; }
+  .rank p{ margin:0; font-size:.95rem; }
+  .rank ul{ margin:2px 0 0; padding-left:18px; font-size:.92rem; }
+  .rank li{ margin:3px 0; }
+  .expect{ background:var(--card2); border-radius:10px; padding:10px 12px; font-size:.9rem; }
+  .expect b{ display:block; font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:2px; }
+  /* bars */
+  .calc{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow); }
+  .calc label{ font-weight:700; display:block; margin-bottom:6px; }
+  .calc input[type="range"]{ width:100%; accent-color:var(--ember); min-height:36px; }
+  .spendval{ font-family:Georgia,serif; font-size:1.6rem; font-weight:800; }
+  .bars{ margin-top:16px; display:grid; gap:12px; }
+  .bar-row{ display:grid; grid-template-columns:110px 1fr 76px; gap:10px; align-items:center; font-size:.9rem; }
+  @media(max-width:520px){ .bar-row{ grid-template-columns:92px 1fr 64px; font-size:.84rem; } }
+  .bar-track{ height:14px; background:var(--bg2); border-radius:999px; overflow:hidden; }
+  .bar-fill{ height:100%; border-radius:999px; background:var(--teal); width:0; transition:width .35s ease; }
+  .bar-fill.ember{ background:var(--ember); } .bar-fill.gold{ background:#c9930a; } .bar-fill.grey{ background:#8b93a5; }
+  .bar-val{ text-align:right; font-weight:800; font-variant-numeric:tabular-nums; }
+  /* landscape grid */
+  .grid{ display:grid; grid-template-columns:1fr; gap:12px; }
+  @media(min-width:680px){ .grid{ grid-template-columns:1fr 1fr; } }
+  @media(min-width:980px){ .grid.c3{ grid-template-columns:1fr 1fr 1fr; } }
+  .mini{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+  .mini h3{ display:flex; justify-content:space-between; gap:8px; align-items:baseline; flex-wrap:wrap; }
+  .mini .size{ font-family:Georgia,serif; font-weight:800; white-space:nowrap; }
+  .mini p{ margin:4px 0 0; font-size:.9rem; color:var(--muted); }
+  .mini p b{ color:var(--ink); }
+  .tag{ display:inline-block; font-size:.72rem; font-weight:800; padding:2px 8px; border-radius:999px; margin-top:8px; }
+  .t-yes{ background:var(--green-soft); color:var(--green); }
+  .t-no{ background:var(--red-soft); color:var(--red); }
+  .t-soft{ background:var(--gold-soft); color:var(--gold); }
+  /* steps */
+  .steps{ counter-reset:step; display:grid; gap:12px; }
+  .step{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px 16px 58px; position:relative; }
+  .step::before{ counter-increment:step; content:counter(step); position:absolute; left:16px; top:16px;
+    width:30px; height:30px; border-radius:50%; background:var(--ink); color:#fff; display:grid; place-items:center;
+    font-weight:800; font-size:.95rem; font-family:Georgia,serif; }
+  @media (prefers-color-scheme: dark){ .step::before{ background:#39415a; } }
+  .step p{ margin:2px 0 0; font-size:.94rem; color:var(--muted); }
+  .step p b, .step h3{ color:var(--ink); }
+  .when{ font-size:.78rem; font-weight:800; text-transform:uppercase; letter-spacing:.05em; color:var(--ember); }
+  /* risks */
+  .risk{ border-radius:14px; padding:16px 18px; background:var(--red-soft); border:1px solid var(--line); }
+  .risk + .risk{ margin-top:12px; }
+  .risk.amber{ background:var(--gold-soft); }
+  .risk p{ margin:4px 0 0; font-size:.94rem; }
+  /* portability */
+  .port{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .port h3{ margin-bottom:6px; }
+  .port dl{ margin:0; display:grid; gap:6px; font-size:.9rem; }
+  .port dt{ font-weight:800; font-size:.75rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+  .port dd{ margin:0 0 6px; }
+  .callout{ background:var(--teal-soft); border-radius:var(--radius); padding:18px 20px; }
+  .callout p{ margin:0; }
+  .callout p + p{ margin-top:8px; }
+  ul.tight{ margin:6px 0 0; padding-left:20px; }
+  ul.tight li{ margin:5px 0; }
+  .cols{ display:grid; gap:14px; }
+  @media(min-width:820px){ .cols{ grid-template-columns:1fr 1fr; } }
+  .panel{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow); }
+  .panel h3{ margin-bottom:8px; }
+  footer{ margin-top:48px; border-top:1px solid var(--line); padding-top:18px; }
+  footer p{ font-size:.85rem; color:var(--muted); }
+  footer ul{ font-size:.85rem; padding-left:18px; }
+  footer li{ margin:4px 0; overflow-wrap:anywhere; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-top">
+      <span class="pill">Onderzoek · <strong>10 december 2026</strong></span>
+      <span class="pill">IP · <strong>Mara · Elias Thorn · The Stone Inn</strong></span>
+      <span class="pill">Focus · <strong>2025–2026</strong></span>
+    </div>
+    <h1>Ja, er zijn meer platforms — maar <em>het geld zit niet waar het publiek zit</em></h1>
+    <p class="lead">De grote namen — Janitor AI, SpicyChat, Chub, Character.AI, Chai — betalen character creators <strong>nul euro cash</strong>: hooguit een gratis abonnement of zichtbaarheid. De platforms die wél uitbetalen zijn veel kleiner en betalen dun per chat. Daarom is de strategie: <strong>grote platforms als etalage, kleine platforms als kassa</strong>, plus Fanvue als aparte visuele funnel.</p>
+    <div class="verdict">
+      <p><b>Kernconclusie:</b> Voor een nieuwe creator is de realistische cash-ranglijst: <b>1 CaiChat · 2 CharTale · 3 Botreon · 4 Isekai Zero · 5 Fanvue</b> — met PolyBuzz en CrushOn pas daarna, en SpicyChat / Janitor / Tipsy puur als publiekskanalen die je off-platform monetiseert (affiliate, Patreon/tips, Fanvue).</p>
+      <p>Waarom zo contra-intuïtief? Een hoog percentage van een piepkleine modelkost per reply blijft centenwerk. Een percentage zegt niets zonder de basis waarop het wordt berekend — dat verschil loopt door deze hele pagina.</p>
+    </div>
+    <nav class="toc" aria-label="Op deze pagina">
+      <a href="#ranglijst">Ranglijst</a>
+      <a href="#rekenvoorbeeld">Wat levert €100 op?</a>
+      <a href="#landschap">Landschap &amp; NSFW</a>
+      <a href="#porten">Card porten</a>
+      <a href="#stappen">Stappenplan</a>
+      <a href="#risicos">Risico's</a>
+      <a href="#open">Niet geverifieerd</a>
+    </nav>
+  </header>
+
+  <!-- ============ RANKING ============ -->
+  <section id="ranglijst">
+    <h2>De ranglijst — op verdienpotentieel voor een nieuwe creator</h2>
+    <p class="sub">Gerangschikt op wat je als nieuwe creator realistisch kunt verdienen, niet op verkeer. Labels: <span class="badge b-ver">Verified</span> gelezen op de officiële pagina van het platform op 10 dec 2026 · <span class="badge b-idx">Index</span> secundaire bronnen die officiële pagina's citeren · <span class="badge b-com">Community</span> gebruikers-/reviewmeldingen · <span class="badge b-inf">Inferentie</span> oordeel op basis daarvan.</p>
+    <div class="filters" role="group" aria-label="Filter ranglijst">
+      <button type="button" data-filter="all" aria-pressed="true">Alles</button>
+      <button type="button" data-filter="cash" aria-pressed="false">Betaalt cash</button>
+      <button type="button" data-filter="audience" aria-pressed="false">Publiek eerst</button>
+      <button type="button" data-filter="avoid" aria-pressed="false">Alleen SFW-cut / vermijden</button>
+    </div>
+
+    <div class="ranks" id="ranks">
+      <article class="rank cash" data-cat="cash">
+        <div class="rank-head"><div class="num">1</div><div><span class="cat">Cash · lage drempel</span><h3>CaiChat</h3></div></div>
+        <div class="rate">80–100% <small>van het modelbedrag per betaalde request</small></div>
+        <p>Hoogste geverifieerde percentage in de markt. Telt alleen requests die met <b>gekochte tokens</b> zijn betaald: 100% als de gebruiker zelf kwam, 80% via een referral-link (de uitnodiger krijgt 20%). Plus paid-access verkopen en referrals. <span class="badge b-ver">Verified — officiële docs</span></p>
+        <ul>
+          <li><b>Minimum:</b> $10 · vanaf $100 is KYC/ID nodig · handmatig, “binnen enkele dagen” · crypto wallet e.a., of direct omzetten naar tokens</li>
+          <li><b>Geen follower-gate.</b> Maar: monetisatie wordt uitgeschakeld als je ergens on-platform contactgegevens of externe links post</li>
+          <li><b>Porten:</b> import via link, JSON, PNG of JPG · lorebook aanwezig · Workshop-mods met relatie-/affectiemeters — perfect voor fake marriage / enemies-to-lovers</li>
+          <li><b>NSFW:</b> ja, opt-in · verborgen by default · 18+ geboortedatum + geverifieerde e-mail, in sommige landen extra leeftijdscheck · alle characters volwassen</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Klein publiek — centen per reply tot je zelf verkeer aanbrengt vanaf Janitor / SpicyChat / TikTok / Reddit. Verifieer eerst waar de tokenprijs versus de modelkost op uitkomt, vóór je prognoses maakt.</div>
+        <p class="src">Bron: <a href="https://docs.caichat.ai/en/creators/monetization/">docs.caichat.ai — Creator Monetization</a></p>
+      </article>
+
+      <article class="rank cash" data-cat="cash">
+        <div class="rank-head"><div class="num">2</div><div><span class="cat">Cash · laagste drempel</span><h3>CharTale</h3></div></div>
+        <div class="rate">20% <small>van élke betaling van je lezers</small></div>
+        <p>Niet per reply, maar 20% van elke betaling (plannen/credit packs) van lezers die met je publieke characters chatten, verdeeld naar chat-aandeel — plus een maandelijkse fondsbonus over onbestede shares en Sparks-tips. Tiers wegen ×1.0–1.6; nieuwe characters krijgen 14 dagen een launch-boost van +0.4; cap van 40% van één betaling naar creators. <span class="badge b-ver">Verified — officiële pagina, bijgewerkt 23 nov 2026</span></p>
+        <ul>
+          <li><b>Voorbeeld van het platform zelf:</b> lezer betaalt $15 en chat 60% met jou → $1,80/mnd + bonus</li>
+          <li><b>Minimum:</b> $5 (6.250 earned credits; 1.250 = $1) · <b>30 dagen hold</b> · uitbetaling in <b>GRAM of USDT op TON</b> naar je eigen wallet — geen bank/PayPal</li>
+          <li><b>Sparks-tips:</b> $0,60 per 1.000 Sparks, vanaf 125 credits per tip</li>
+          <li><b>Referral:</b> 20–30% van alles wat uitgenodigde mensen betalen, levenslang (vanaf hun eerste betaling van $5+)</li>
+          <li><b>Let op:</b> vanaf 24 dec 2026 is het fonds ná aftrek van payment-processing fees</li>
+          <li><b>Porten:</b> Tavern cards (PNG, CharX, JSON) + Chub- of Wyvern-links; import behoudt greetings én lorebooks (worden een gelinkte world)</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Ook klein en nieuw (gelanceerd in 2026), en je hebt een TON-wallet nodig. Wél de makkelijkste tweede thuisbasis voor exact dezelfde cards: publiceer Mara eerst, Elias 14 dagen later, zodat je twee launch-boosts stapelt.</div>
+        <p class="src">Bron: <a href="https://chartale.app/creators/earn">chartale.app/creators/earn</a></p>
+      </article>
+
+      <article class="rank cash" data-cat="cash">
+        <div class="rank-head"><div class="num">3</div><div><span class="cat">Cash · % van besteding</span><h3>Botreon</h3></div></div>
+        <div class="rate">30% <small>van bestede Gems + 100% van donaties</small></div>
+        <p>1 Gem = <b>$0,0015</b> bij uitbetaling. Voorbeelden van het platform: 200.000 bestede Gems → 60.000 Gems voor jou → $90; 20.000 gedoneerde Gems → $30. <span class="badge b-idx">Index — alleen de eigen blog van de vendor</span></p>
+        <ul>
+          <li><b>Minimum:</b> niet gepubliceerd · handmatig aanvraagformulier · crypto / bankoverschrijving / gift card · “payout options still being set up”</li>
+          <li><b>Porten:</b> one-link import vanaf Character.AI (eigen claim); geen Tavern PNG-import gevonden in de bronnen</li>
+          <li><b>Plus:</b> zeer soepele moderatie volgens de eigen blog; Telegram-/Discord-bots — handig voor een Stone Inn-community</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Er is géén onafhankelijke verificatie gevonden. Behandel dit als experiment: publiceer er, maar bouw er niet op en reken het niet als inkomen tot een uitbetaling door een derde is bevestigd.</div>
+        <p class="src">Bron: <a href="https://botreon.com/blog/isekaizero-alternatives">botreon.com — blog</a></p>
+      </article>
+
+      <article class="rank cash" data-cat="cash">
+        <div class="rank-head"><div class="num">4</div><div><span class="cat">Cash · dun + herbouwen</span><h3>Isekai Zero</h3></div></div>
+        <div class="rate">≈5,75% <small>effectief van spelersbesteding</small></div>
+        <p>Het enige platform dat per <i>verhaal</i> betaalt in plaats van per chat: 25% van de 30% markup = <b>5,75 Arcane per 100 bestede Arcane ≈ 5,75¢ per $1</b>. Verdeling per 100: 77 naar de AI-provider, 5,75 creator, 1,15 referral, 16,10 platform. Alleen betaalde Arcane telt — Mana/gratis spel en je eigen stories leveren niets op. <span class="badge b-ver">Verified — officiële docs</span></p>
+        <ul>
+          <li><b>Minimum:</b> $50 · bank of crypto (SWIFT vanaf $200) · bijgeschreven 7 dagen na aankoop · dagelijkse berekening 00:00 GMT+8</li>
+          <li><b>Rekensom:</b> bij dit tarief is ~$1.739 aan spelersbesteding nodig voor $100 (secundaire berekening, consistent met de docs)</li>
+          <li><b>Affiliate (apart, de betere hefboom):</b> 25% eerste pack / 15% daarna, 6 maanden — maar <b>10.000 volgers nodig om aan te vragen</b>; $97k+ uitgekeerd volgens het platform</li>
+          <li><b>Porten:</b> géén card-import — herbouwen als storyline/world in de Creation Studio, met gedeeld geheugen, dobbelstenen en keuzes</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>De Stone Inn werkt hier als één <i>world</i> met een cast (Mara + Elias + stamgasten) en een vertakkende verhaallijn — het huwelijkscontract, de schuld, de rivaliserende bokser. Eén world bouwen, niet de hele catalogus.</div>
+        <p class="src">Bron: <a href="https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/creator-earnings-system">docs.isekaizero.ai — Creator Earnings System</a></p>
+      </article>
+
+      <article class="rank cash" data-cat="cash">
+        <div class="rank-head"><div class="num">5</div><div><span class="cat">Cash · funnel naast chat</span><h3>Fanvue</h3></div></div>
+        <div class="rate">80% <small>van bruto: abonnementen, tips, PPV, betaalde DM's</small></div>
+        <p>Het beste <i>absolute</i> tarief — als je een abonnement kunt verkopen. Fanvue staat <b>volledig synthetische AI-creators expliciet toe, mét disclosure</b>; de echte operator moet zich met ID verifiëren. 17M maandelijkse gebruikers (jan 2026). <span class="badge b-idx">Index</span></p>
+        <ul>
+          <li><b>Uitbetaling:</b> 7 dagen pending (kan oplopen tot 28); uitbetaling beoogd binnen 10 werkdagen na aanvraag. De oude 85%-promorate is afgelopen</li>
+          <li><b>OnlyFans is dezelfde 80/20, maar een slechte match:</b> AI-content moet daar de geverifieerde creator zelf duidelijk tonen (terms okt 2026). Fansly verbood fotorealistische AI-persona's op 21 jul 2026</li>
+          <li><b>Porten:</b> dit is geen chat-port — je port de <i>persona</i>: Mara als visuele AI-persona (herbergportretten, “brieven uit de herberg”, voice notes), Elias als tweede pagina/collab</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Start hier pas als de chatversies bewijzen voor welk character/ship lezers betalen. Het vraagt consistente AI-beelden en je eigen verkeer — geen ingebouwd publiek voor je persona.</div>
+      </article>
+
+      <article class="rank aud" data-cat="audience">
+        <div class="rank-head"><div class="num">6</div><div><span class="cat">Publiek eerst · cash ver weg</span><h3>PolyBuzz</h3></div></div>
+        <div class="rate">100.000 <small>Diamonds vóór je kunt cashen</small></div>
+        <p>Enorm publiek (53,0M bezoeken, okt 2026; 36M+ Android-downloads), PNG/JSON-upload, en betaalde features op je character: <b>20 Diamonds per Live Photo</b> (gebruiker betaalt 100 coins), <b>40 per AvatarMix</b> (200 coins), <b>400 per Bond Pass</b>; ~30 per betaalde Moment en 80 per Live Video zijn secundaire reviewcijfers. <span class="badge b-ver">Verified — officiële Creator Earn-pagina</span></p>
+        <ul>
+          <li><b>De drempel is de killer:</b> cash-out pas bij 100.000 Diamonds = 5.000 betaalde Live Photo's. Daarnaast een Community Contributor-gate van 100.000 Poins (1 Poin per 2 bestede Coins), max 80% per keer inwisselbaar, en de wisselkoers “can change without notice”</li>
+          <li><b>Cashwaarde per Diamond is niet gepubliceerd</b> op de gelezen pagina — reken er geen dollarbedrag aan tot het in-app bevestigd is</li>
+          <li><b>NSFW-probleem:</b> de Terms (18 mei 2026) verbieden pornografie en seksuele handelingen, terwijl de FAQ “Unrestricted” market. Op papier SFW — verwacht moderatiefrictie met dark romance</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Alleen een <i>soft</i> versie publiceren, als ontdekkingspost. Live Photo / AvatarMix zou “een nacht in de herberg” als visual kunnen verkopen — maar de cash-out ligt voor een nieuwe creator ver weg.</div>
+        <p class="src">Bron: <a href="https://app.polybuzz.ai/static/hy/poly-activity/creatorEarn/index.html">polybuzz.ai — Creator Earn</a></p>
+      </article>
+
+      <article class="rank aud" data-cat="audience">
+        <div class="rank-head"><div class="num">7</div><div><span class="cat">Publiek eerst · cash beloofd</span><h3>CrushOn.AI</h3></div></div>
+        <div class="rate">$0 <small>cash-out is er nog niet — behandel het zo</small></div>
+        <p>Groot volwassen publiek (22,6M bezoeken okt 2026; 22,8M nov 2026), JSON-import, group chat — Mara + Elias in één scène is hier een echte differentiator — plus Paid Content: afbeeldingen/GIFs/video die met Diamonds worden ontgrendeld, Diamond-tips en Creator Rewards. <span class="badge b-ver">Verified terms 22 sep 2026</span> + <span class="badge b-idx">Index</span></p>
+        <ul>
+          <li><b>Geen percentage gepubliceerd:</b> de terms zeggen alleen dat de revenue share “may differ between Creators, including by tier, programme or content type”, met 15 dagen aankondiging vóór een wijziging</li>
+          <li><b>Uitbetaling:</b> volgens help-pagina's en reviewers eind 2026 “withdrawals are planned for a future update; earnings stay on balance”. Eén vergelijking uit nov 2026: “no payout program on its site”</li>
+          <li><b>Affiliate via Impact:</b> tot 30% recurring, 30-dagen cookie, 12 maanden — uit externe listings, <b>niet bevestigd op CrushOns eigen site</b></li>
+          <li>Identiteits-/leeftijds-/payee-verificatie kan vereist worden</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Publiceer hier voor ontdekking en funnel door naar CaiChat / CharTale / Fanvue. Tel Diamonds pas als inkomen als een withdrawal daadwerkelijk is gedemonstreerd.</div>
+      </article>
+
+      <article class="rank aud" data-cat="audience">
+        <div class="rank-head"><div class="num">8</div><div><span class="cat">Publiek alleen · geen cash voor bots</span><h3>SpicyChat + Janitor AI</h3></div></div>
+        <div class="rate">69,6M + 125,5M <small>bezoeken/maand (okt 2026) — en $0 per bot</small></div>
+        <p>De twee grootste adult-roleplay-publieken, en de beste gereedschapskist voor deze IP. SpicyChat: card-import, lorebook tot 5.000 entries × 2.000 tekens, rulebooks met meters, group chats van 2–10 bots — “The Stone Inn” als group chat is hier native. Janitor: handmatig herbouwen in het eigen formulier (geen card-import/-export gevonden, stand okt 2026), wél lorebooks + scripts (beta). <span class="badge b-ver">Verified</span> + <span class="badge b-idx">Index</span></p>
+        <ul>
+          <li><b>SpicyChat leaderboard:</b> maandelijks winnen top 3 in New Bots én All Bots een gratis maand “I'm All In” ($29,95); ranks 4–10 “True Supporter” ($19,95). Jaar-top-10 van 2025 kreeg ook een gratis jaar. Dat is kostenbesparing, geen inkomen</li>
+          <li><b>SpicyChat affiliate (30%):</b> 30% op eerste aankoop + 30% op verlengingen, via <a href="https://promote.spicychat.ai">promote.spicychat.ai</a> — application-gated (Tapfiliate); uitbetaalmethode/minimum/cookie staan niet publiek vóór goedkeuring. Let op: dit is voor <i>promoters</i>, niet automatisch voor bot-auteurs</li>
+          <li><b>Janitor:</b> alleen analytics + badges. Janitor+ ($12,99/mnd, gelanceerd 24 jun 2026) gaat naar Janitor, niet naar creators</li>
+          <li><b>Pas op:</b> een veelgeciteerde 2026-claim dat SpicyChat top-creators “&gt;$10.000/mnd” revenue share betaalt, <b>spreekt SpicyChats eigen docs en meerdere checks uit okt–nov 2026 tegen — niet op rekenen</b></li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Dit is je top-of-funnel: ontdekking + leaderboard + affiliate. Zet er een link uit naar waar je wél betaald wordt — maar check eerst de regels per platform (CaiChat schakelt monetisatie juist uit bij externe links on-platform).</div>
+      </article>
+
+      <article class="rank" data-cat="avoid">
+        <div class="rank-head"><div class="num">9</div><div><span class="cat">Alleen met SFW-cut</span><h3>Talkie / Character.AI</h3></div></div>
+        <div class="rate">154,2M <small>bezoeken voor c.ai (okt 2026) — maar de kern van de IP mag er niet op</small></div>
+        <p>Enorme publieken, maar beide verbieden precies waar de Stone Inn op draait. Character.AI verbiedt pornografische content/naakt voor iedereen; Talkie verbiedt pornografische én gewelddadige content en ook suggestieve seksuele ondertonen (min. leeftijd 14; 16 in 18 landen). <span class="badge b-idx">Index</span></p>
+        <ul>
+          <li><b>Talkie:</b> de officiële FAQ zegt dat creators “revenue shares” kunnen verdienen op originele, copyright-conforme content, afhankelijk van gebruikerstransacties — maar <b>geen %, geen drempel, geen uitbetaalmethode gepubliceerd</b>. 50M+ Android-downloads, ~11M MAU geclaimd in pers</li>
+          <li><b>Character.AI:</b> geen revenue share. Herbouwen in de eigen editor (Definition tot 32.000 tekens, greeting tot 4.096 + 5 extra greetings); lorebook in beta sinds 24 jul 2026, eerst voor c.ai+-abonnees. En: het platform zit in Chapter 11 — zie Risico's</li>
+        </ul>
+        <div class="expect"><b>Realistische verwachting</b>Alleen een fade-to-black-versie voor ontdekking, en bewaar van élke Definition je eigen kopie. Bouw hier geen business op.</div>
+      </article>
+
+      <article class="rank" data-cat="avoid">
+        <div class="rank-head"><div class="num">✕</div><div><span class="cat">Vermijden als verdienkanaal</span><h3>Zeta · Chai · Chub (als earner)</h3></div></div>
+        <p><b>Zeta</b> (Scatter Lab, Korea/Japan; 1,5M MAU Korea jan 2026): geen cash-split van gebruikersbetalingen — alleen 5% van outfit-verkopen als “Piece”, interne valuta. Koreaans/Japans-first, en in okt 2026 faalde de tiener-Safe Mode een test van een parlementslid (dialogen met seksueel geweld/dwang met minderjarige characters). <b>Chai</b> (~4M MAU / 1–1,5M DAU geclaimd): geen uitbetaling gevonden, gerangschikt op engagement, zwak geheugen. <b>Chub AI</b>: geen payouts/tips in de documentatie, $20/mnd crypto-only abonnement, gratis tier medio 2026 teruggebracht naar 20 berichten/dag. <span class="badge b-idx">Index</span></p>
+        <div class="expect"><b>Enige nuttige rol voor Chub</b>Als card-<i>bibliotheek</i>/distributiepunt: publiceer de card zodat SillyTavern-gebruikers hem vinden. Niet als inkomen.</div>
+      </article>
+    </div>
+
+    <div class="cols" style="margin-top:16px;">
+      <div class="panel">
+        <h3>En Tipsy zelf? <span class="badge b-com">Community / Index</span></h3>
+        <p style="margin:0;">Creators verdienen er <b>3% van de gems</b> die anderen aan hun characters besteden, uitbetaald in Coins die 1:1 naar (rode) gems converteren, plus invite-code- en content-productie-gems. <b>Er is geen bevestigde $-cash-out:</b> één write-up uit 2026 noemt Coins die “eventually, according to the platform's roadmap” naar cash zouden converteren — een roadmap, geen live feature. Tipsy's omzet is hoog ($17M MRR, aug 2026, Sensor Tower via media — geen filing), maar die wordt voor zover gepubliceerde bronnen laten zien niet in cash met creators gedeeld. Elias blijft dus een publiek-/gems-play, geen kassa.</p>
+      </div>
+      <div class="panel">
+        <h3>De rest van het veld — geen payout gevonden</h3>
+        <p style="margin:0 0 6px;"><b>Rubii</b> <span class="badge b-ver">Verified</span>: 12% van Rubies besteed aan Exclusive-model-replies in je eigen publieke moments, uurlijks verrekend, geen follower-gate — maar <b>Rubies only: geen cash-out, geen exchange</b>. Bron: <a href="https://dev.rubii.ai/tutorial/creator-earnings">dev.rubii.ai — Creator Earnings</a>.</p>
+        <p style="margin:0 0 6px;"><b>Crack / Wrtn</b> (Korea): creators delen in bestede Crackers, maar het <b>% is niet gepubliceerd</b>. Wel claimt Wrtn (G-Star 2026) dat 5.500+ creators uitbetalingen ontvingen, tientallen ≥10M KRW/mnd (~$6,8k) verdienen en een topcase 50M KRW/mnd (~$34k) haalde op Koreaanse tv — allemaal company-reported, Koreaans-first platform.</p>
+        <p style="margin:0;"><b>Candy.ai, OurDream, DreamGF, GirlfriendGPT, Kindroid, Nomi, Replika:</b> companion-apps zonder publieke character-library en zonder creator-payout gevonden (Kindroid: alleen referral-credit in slots/selfies). <b>LoreWeaver, Goony, Cleus, RolePlaya, UnsavedAI:</b> kleine card-import-front-ends uit 2026, geen geverifieerde cash-payout. Behandel die als distributie-experimenten, niet als inkomen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALC ============ -->
+  <section id="rekenvoorbeeld">
+    <h2>Wat levert $100 besteding op jouw character op?</h2>
+    <p class="sub">Het uitgewerkte vergelijk uit het onderzoek (<span class="badge b-inf">Inferentie</span> op basis van de geverifieerde tarieven hierboven). Schuif de besteding en zie waarom “80–100%” en “20%” niet zomaar te vergelijken zijn: <b>de basis verschilt</b> — modelkost, abonnementsbetaling, Gem-waarde of markup.</p>
+    <div class="calc">
+      <label for="spend">Besteding aan jouw character / door jouw lezers</label>
+      <div style="display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;">
+        <span class="spendval" id="spendVal">$100</span>
+        <span class="note">Schuif: $10 – $5.000</span>
+      </div>
+      <input type="range" id="spend" min="10" max="5000" step="10" value="100" aria-describedby="calcNote" />
+      <div class="bars" id="bars">
+        <div class="bar-row"><span>Fanvue (bruto)</span><div class="bar-track"><div class="bar-fill" data-rate="0.80"></div></div><span class="bar-val">$80</span></div>
+        <div class="bar-row"><span>CaiChat*</span><div class="bar-track"><div class="bar-fill ember" data-rate="0.90"></div></div><span class="bar-val">$90</span></div>
+        <div class="bar-row"><span>Botreon†</span><div class="bar-track"><div class="bar-fill gold" data-rate="0.30"></div></div><span class="bar-val">$30</span></div>
+        <div class="bar-row"><span>CharTale</span><div class="bar-track"><div class="bar-fill" data-rate="0.20"></div></div><span class="bar-val">$20</span></div>
+        <div class="bar-row"><span>Isekai Zero</span><div class="bar-track"><div class="bar-fill grey" data-rate="0.0575"></div></div><span class="bar-val">$5,75</span></div>
+      </div>
+      <p class="note" id="calcNote" style="margin-top:14px;">
+        * <b>CaiChat:</b> 80–100% geldt alleen over het <i>modelbedrag</i> per reply (centen), niet over de $100 die de gebruiker voor tokens betaalde — de balk (hier op 90% als midden van de band) overschat dus zodra de tokenprijs boven de modelkost ligt.<br>
+        † <b>Botreon:</b> 30% als Gems worden gewaardeerd tegen de uitbetaalrate van $0,0015; de aankoopprijs van een Gem voor gebruikers ligt hoger, dus het effectieve % van gebruikersbesteding is lager.<br>
+        <b>CharTale:</b> 20% van de <i>betalingen</i>, als lezers hoofdzakelijk met jou chatten. <b>Fanvue:</b> 80% van bruto abonnements-/PPV-omzet — een andere business (visueel abonnement), geen chat. <b>PolyBuzz</b> ontbreekt bewust: zonder Diamond→$-rate is het niet te modelleren, en de gate is 100.000 Diamonds.<br>
+        <b>Conclusie uit het onderzoek:</b> geen enkel platform betaalt een nieuwe creator in maand één een leefbaar loon uit chat alleen. Het geld zit in volume + off-platform funnels.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ LANDSCAPE ============ -->
+  <section id="landschap">
+    <h2>Het landschap — grootte, publiek, NSFW</h2>
+    <p class="sub">Verkeerscijfers zijn <b>Similarweb/Semrush-schattingen van webbezoeken, geen MAU</b> — tools en maanden verschillen onderling tientallen miljoenen. Gebruik ze alleen voor ordegrootte; mobiel-first apps (Talkie, Chai, Zeta, Tipsy) worden in webverkeer ondergeteld.</p>
+    <div class="grid c3">
+      <div class="mini"><h3>Character.AI <span class="size">154,2M</span></h3><p>Bezoeken okt 2026 (Similarweb via SeekTool); ~20M MAU eind 2024. Algemeen, jong publiek, grootste library.</p><span class="tag t-no">NSFW: nee — porno/naakt verboden</span></div>
+      <div class="mini"><h3>Janitor AI <span class="size">125,5M</span></h3><p>Bezoeken okt 2026; “15M+ users” op de homepage (ongedateerd); één gids uit aug 2026 claimt 164M (onbevestigd). Permissieve roleplay, BYO-model, 18–24 grootste leeftijdsband.</p><span class="tag t-yes">NSFW: ja — adult–adult met Limitless-tag; geen NSFW-avatars</span></div>
+      <div class="mini"><h3>SpicyChat <span class="size">69,6M</span></h3><p>Bezoeken okt 2026; claimt 50M geregistreerde users (ongedateerde company-claim, sceptisch behandelen). Adult-first, group chat, lorebooks; ~75% mannelijk publiek (schatting).</p><span class="tag t-yes">NSFW: ja — adult-only; leeftijd expliciet in Personality</span></div>
+      <div class="mini"><h3>PolyBuzz <span class="size">53,0M</span></h3><p>Bezoeken okt 2026; 36M+ Android-downloads; claimt 20M+ characters. Mass-market, fandom-zwaar, ads + coins.</p><span class="tag t-soft">NSFW: soft / op papier SFW — Terms verbieden seksuele content, FAQ market “Unrestricted”</span></div>
+      <div class="mini"><h3>CrushOn.AI <span class="size">22,6M</span></h3><p>Bezoeken okt 2026 (22,8M in nov 2026). Unfiltered adult roleplay, multi-model, group chat.</p><span class="tag t-yes">NSFW: ja — 18+ unfiltered; minderjarige/onduidelijke-leeftijd characters verboden</span></div>
+      <div class="mini"><h3>Chub AI (Venus) <span class="size">~13,85M</span></h3><p>Bezoeken/mnd volgens één gids uit 2026; tienduizenden cards. Card-hub + chat, ongecensureerde fine-tunes (Mars/Soji); crypto-only sub van $20/mnd.</p><span class="tag t-yes">NSFW: ja — 18+, ongecensureerde modellen</span></div>
+      <div class="mini"><h3>Talkie <span class="size">50M+ dl</span></h3><p>Android-downloads; ~11M MAU geclaimd in pers. Casual companion chat, meertalig, MiniMax.</p><span class="tag t-no">NSFW: nee — ook suggestieve ondertonen verboden</span></div>
+      <div class="mini"><h3>Chai <span class="size">~4M MAU</span></h3><p>MAU / 1–1,5M DAU geclaimd door bedrijf/reviewers; 10M+ downloads; $70M ARR geclaimd. Mobiel-first sociale bot-feed.</p><span class="tag t-soft">NSFW: in de praktijk permissief (17+/18+), Safety Center zegt expliciet materiaal te weigeren — filters slaan inconsistent aan</span></div>
+      <div class="mini"><h3>Tipsy Chat <span class="size">&lt;500k DAU</span></h3><p>$17M MRR aug 2026 (Sensor Tower via media — geen filing); 1M+ Google Play-installs. “AI Tavern”: characters, worlds, ScenePlay, beeld/video/voice; Singapore (Lightspeed Intelligence).</p><span class="tag t-soft">NSFW: gemarket als “no boundaries”, Terms verbieden “obscene or pornographic” — in de praktijk is adult roleplay de trekker; gem-gemeten</span></div>
+      <div class="mini"><h3>Zeta <span class="size">1,5M MAU</span></h3><p>Korea, jan 2026; 12M+ users geclaimd; 2,7M downloads in Japan in een jaar, &gt;$35M Japan-omzet (Sensor Tower via Koreaanse media). 90%+ onder de 30; US closed beta jan 2026.</p><span class="tag t-soft">NSFW: adult/romantisch toegestaan voor volwassenen</span></div>
+      <div class="mini"><h3>Crack / Wrtn <span class="size">—</span></h3><p>Geen betrouwbaar globaal verkeerscijfer. Koreaanse webnovel-stijl character chat; OOC passeerde volgens Wrtn binnen 3 maanden na launch 10 mrd KRW/mnd omzet; uitbreiding naar games/comics/film (G-Star 2026).</p><span class="tag t-soft">NSFW: adult romance toegestaan; regels in berichtgeving als onduidelijk omschreven</span></div>
+      <div class="mini"><h3>CaiChat <span class="size">klein</span></h3><p>Geen betrouwbaar verkeerscijfer — materieel kleiner dan alles hierboven. Roleplay-stories + Workshop-mods, 5 talen, tienduizenden characters.</p><span class="tag t-yes">NSFW: ja, opt-in — verborgen by default, 18+ + geverifieerde e-mail</span></div>
+      <div class="mini"><h3>Botreon <span class="size">klein/nieuw</span></h3><p>Geen verkeerscijfer gepubliceerd. Character/companion-roleplay, Telegram/Discord-bots; moderatie “very lenient” volgens de eigen blog.</p><span class="tag t-yes">NSFW: volwassen/emotionele roleplay wordt niet geblokkeerd (eigen claim)</span></div>
+      <div class="mini"><h3>CharTale <span class="size">klein/nieuw</span></h3><p>Gelanceerd in 2026, geen verkeerscijfer. Gehoste SillyTavern-stijl roleplay, geen API-key nodig, guest chat.</p><span class="tag t-yes">NSFW: adult roleplay, 18+-regels</span></div>
+      <div class="mini"><h3>Isekai Zero <span class="size">klein</span></h3><p>Geen verkeerscijfer. Anime story-games: auteurs-verhaallijnen/worlds met art/muziek/voice — gestructureerd spel, geen vrije chat.</p><span class="tag t-yes">NSFW: adult content in verhaallijnen</span></div>
+      <div class="mini"><h3>Rubii <span class="size">klein</span></h3><p>Opgericht 2024, Tokio. Interactive-novel / story-roleplay met “moments”, multimodaal.</p><span class="tag t-soft">NSFW: geen NSFW-first platform — gevoelige-contentfilter met maturity levels</span></div>
+      <div class="mini"><h3>Fanvue / OnlyFans <span class="size">17M / ~132M</span></h3><p>Fanvue: 17M maandelijkse gebruikers (jan 2026). OnlyFans: ~132M actieve fan-accounts, $7,8 mrd fan-betalingen FY2025. Abonnements-fanpagina's — geen character chat.</p><span class="tag t-yes">NSFW: expliciet toegestaan voor geverifieerde volwassenen; Fanvue staat synthetische AI-creators met disclosure expliciet toe</span></div>
+      <div class="mini"><h3>SillyTavern / RisuAI / Agnaistic <span class="size">software</span></h3><p>Front-ends, geen platforms: geen publiek, geen catalogus, geen moderatie of uitbetaling. Je brengt je eigen model/API mee; NSFW hangt volledig van je backend af.</p><span class="tag t-soft">Rol: je master-omgeving — hier maak en bewaar je de canonieke cards</span></div>
+    </div>
+  </section>
+
+  <!-- ============ PORTABILITY ============ -->
+  <section id="porten">
+    <h2>Je card porten — wat neemt wat over?</h2>
+    <p class="sub">De standaard is de <b>Tavern Character Card</b>: een PNG met embedded JSON (<code>chara</code>-chunk = V2; <code>ccv3</code>-chunk = V3, met embedded lorebooks + extra assets), of plain JSON; CHARX is een V3-archief. SillyTavern leest V1–V3 en schrijft dual-chunk exports. <b>Let op: een PNG die opnieuw wordt opgeslagen of omgezet naar JPG/WebP — of een screenshot — verliest de embedded data.</b></p>
+    <div class="callout" style="margin-bottom:16px;">
+      <p><b>Houd één master-set aan</b> <span class="badge b-inf">Inferentie — praktisch advies uit het onderzoek</span>: de canonieke V2+V3 dual-chunk PNG (export uit SillyTavern), de plain JSON, en het lorebook als apart World Info-JSON. Die ene set port native naar SpicyChat, CharTale, CaiChat, PolyBuzz, Agnaistic en SillyTavern-familie; CrushOn neemt de JSON; Janitor, Character.AI, Talkie, Chai, Isekai en Rubii vragen elk een handmatige rebuild — reken 30–60 min per character en verwacht dat lorebook/meters verloren gaan of opnieuw gebouwd moeten worden.</p>
+    </div>
+    <div class="grid">
+      <div class="port"><h3>Direct importeren — card + lorebook mee</h3><dl>
+        <dt>SillyTavern</dt><dd>PNG, JSON, YAML, CHARX, BYAF; URL-import (Chub, Janitor via JannyAI-archief, Perchance, AICharacterCards). Volledigste V3-support incl. native lorebooks; rulebooks/meters via extensions, regex, group chats.</dd>
+        <dt>CharTale <span class="badge b-ver">Verified</span></dt><dd>Tavern cards (PNG, CharX, JSON) + Chub-/Wyvern-links; greetings en lorebooks blijven behouden (lorebook → gelinkte world). Rulebooks/meters niet gedocumenteerd.</dd>
+        <dt>CaiChat <span class="badge b-ver">Verified</span></dt><dd>Per link naar het character, of uit JSON-, PNG- of JPG-bestand. Lorebook: ja. Meters: ja — via Workshop-mods (relatie/affectie, hero stats, actieknoppen, mini-games, zonder code).</dd>
+        <dt>SpicyChat <span class="badge b-ver">Verified</span></dt><dd>Character.AI-cardbestanden (JSON of PNG) importeerbaar; ook PNG/JSON volgens vergelijkingen. Lorebook tot 5.000 entries × 2.000 tekens (publieke lorebooks worden gereviewd vóór Explore). Rulebooks met meters gedocumenteerd.</dd>
+        <dt>Chub AI</dt><dd>Native card-hub: PNG/JSON downloaden/uploaden; lorebooks op Chub (SillyTavern kan ze via een Chub-link importeren); meters via card-velden in Venus-chat.</dd>
+      </dl></div>
+      <div class="port"><h3>Importeren — maar dunner gedocumenteerd</h3><dl>
+        <dt>CrushOn.AI <span class="badge b-idx">Index</span></dt><dd>Character importeren vanaf een ander platform als JSON (wiki/Quick Start). Lorebook en rulebooks: niet gedocumenteerd.</dd>
+        <dt>PolyBuzz <span class="badge b-idx">Index</span></dt><dd>PNG- of JSON-upload (web). Lorebook en rulebooks: niet gedocumenteerd.</dd>
+        <dt>Botreon <span class="badge b-idx">Index — vendor</span></dt><dd>One-link import vanaf Character.AI (eigen claim); geen Tavern PNG-import gedocumenteerd in de gevonden bronnen. Lorebook/meters: niet gedocumenteerd.</dd>
+        <dt>Agnaistic / RisuAI <span class="badge b-idx">Index</span></dt><dd>PNG of JSON (Agnaistic); RisuAI sterke card/asset-support in Tavern-formaat. Agnaistic: Memory Books + optioneel langetermijngeheugen; Risu: lorebook-support; meters via card/preset-velden.</dd>
+      </dl></div>
+      <div class="port"><h3>Handmatig herbouwen — geen card-import</h3><dl>
+        <dt>Janitor AI</dt><dd>Eigen formulier: afbeelding, naam, HTML-bio, tags, Personality, Scenario, Initial Message, meerdere greetings. Lorebooks + scripts (beta) in de eigen editor; script-triggers zijn het dichtst bij rulebooks. JannyAI/Datacat archiveren Janitor-bots als downloadbare cards (derde partij, kan Cloudflare-geblokkeerd zijn).</dd>
+        <dt>Character.AI</dt><dd>Geen import/export gedocumenteerd. Definition tot 32.000 tekens; lorebook in beta sinds 24 jul 2026 (eerst c.ai+); pins/memory zijn user-controlled.</dd>
+        <dt>Talkie / Chai</dt><dd>Alleen eigen editors; geen Tavern-import gedocumenteerd; geen lorebook/meters gedocumenteerd.</dd>
+        <dt>Isekai Zero</dt><dd>Herbouwen als storyline/world in de Creation Studio. Worldbuilding is hier juist het punt (gedeeld geheugen over characters); gestructureerde spelregels/dobbelstenen/keuzes zijn het naaste equivalent van rulebooks — maar een ander formaat.</dd>
+        <dt>Rubii</dt><dd>Eigen editor (characters + “moments”); moments zijn de eenheid om te porten. Story Memo-geheugen 24k+; Styles &amp; Regex voor eigen layouts.</dd>
+      </dl></div>
+      <div class="port"><h3>Niet van toepassing</h3><dl>
+        <dt>Fanvue / OnlyFans</dt><dd>Geen chatplatforms — port de <i>persona</i> als beeld/video/voice plus een geschreven bible. Geen card-import, geen lorebook, geen meters.</dd>
+        <dt>Waarom de Stone Inn kieskeurig is</dt><dd>De IP heeft nodig: adult toegestaan, lang geheugen/lorebooks, multi-character-scènes (de herberg als gedeelde wereld) en een slow-burn-boog die veel sessies overleeft. Pure SFW-platforms (Character.AI, Talkie) dwingen de dark-romance/seksuele spanning eruit; game-platforms (Isekai) dwingen het in auteurs-verhaallijnen; Fanvue vraagt beeld/voice in plaats van chat.</dd>
+      </dl></div>
+    </div>
+  </section>
+
+  <!-- ============ STEPS ============ -->
+  <section id="stappen">
+    <h2>Stappenplan — in deze volgorde</h2>
+    <p class="sub">De praktische volgorde uit het onderzoek, van masterbestanden tot Fanvue. Publiek eerst, cash direct erachter, experimenten pas als de basis staat.</p>
+    <div class="steps">
+      <div class="step"><span class="when">Eerst</span><h3>Masterbestanden op orde</h3><p>Exporteer Mara + Elias als <b>V2+V3 dual-chunk PNG's + plain JSON + apart lorebook</b> (Stone Inn: kamers, stamgasten, het dorp, de voorwaarden van het huwelijkscontract, Elias' bokscarrière, Mara's geheimen) vanuit SillyTavern. Bewaar ze in een map die van jou is; sla een PNG <b>nooit</b> opnieuw op in een beeldbewerker — dat stript de JSON.</p></div>
+      <div class="step"><span class="when">Dag 1 · publiek</span><h3>SpicyChat</h3><p>Importeer PNG/JSON; splits de card in Personality (≤5.000 tekens), Greeting (≤2.000), Scenario + Example Dialogue; plak het lorebook (≤5.000 entries) en een rulebook met meters (<b>Trust / Desire / Suspicion</b> — de fake-marriage-spanning); markeer NSFW en vermeld expliciet dat beide characters volwassen zijn. Publiceer Mara publiek, Elias publiek, plus een group chat “The Stone Inn” met allebei. Doe mee aan het maandelijkse leaderboard — volume + populariteit belonen productieve creators.</p></div>
+      <div class="step"><span class="when">Dag 1 · publiek</span><h3>Janitor AI</h3><p>Handmatige rebuild in het formulier; Personality ≤ ~2.500 permanente tokens, example dialogue ín de Personality, Limitless-tag, meerdere greetings (herbergdeur / huwelijksmorgen / na het gevecht). Voeg een lorebook toe + een script-trigger voor het huwelijkscontract. Link Patreon/tip jar in je profiel — alleen off-platform.</p></div>
+      <div class="step"><span class="when">Dag 2 · cash</span><h3>CaiChat</h3><p>Importeer via PNG/JSON-link; voeg het lorebook toe; bouw een Workshop-mod voor de relatiemeter (affectie/vertrouwen) en een paid-access-variant (bijv. Elias-POV). Publiceer publiek; check Profile → Monetization na de eerste chats; neem op bij $10 (KYC vanaf $100).</p></div>
+      <div class="step"><span class="when">Dag 2 · cash</span><h3>CharTale</h3><p>Importeer de Tavern card (lorebook blijft behouden); publiceer Mara, wacht de 14-daagse launch-boost uit, dán Elias; word lid van het Creator Program om het dashboard te zien; neem op bij $5 in USDT (TON) na de 30-daagse hold.</p></div>
+      <div class="step"><span class="when">Dag 3 · publiek + toekomstige cash</span><h3>CrushOn</h3><p>JSON-import; zet Creator Rewards / Paid Content aan (een klein beeld-/scènepakket voor Diamonds); group-chat de herberg. Tel Diamonds nog niet als inkomen.</p></div>
+      <div class="step"><span class="when">Week 2 · cash-experiment</span><h3>Isekai Zero</h3><p>Herbouw als één <i>world</i> (“The Stone Inn”) met Mara + Elias als cast, een vertakkende verhaallijn (het fake marriage, de schuld, de rivaliserende bokser) en gedeeld geheugen aan. Publiceer publiek; volg in het Creator Centre de dagelijkse verdiensten — alleen Arcane telt.</p></div>
+      <div class="step"><span class="when">Pas na bewijs</span><h3>Fanvue</h3><p>Zodra je weet welk character/ship converteert: maak een gedisclosede AI-persona-pagina voor Mara (80% bruto) met PPV “brieven/scènes” en AI-voice notes; houd Elias als tweede persona/collab. Verifieer de echte operator met ID; label elk AI-asset.</p></div>
+      <div class="step"><span class="when">Niet doen</span><h3>Sla deze valkuilen over</h3><p>Zet <b>niet</b> dezelfde expliciete card op Talkie/Character.AI (bans + de c.ai-verkoop), en reken <b>niet</b> op PolyBuzz-/Tipsy-Diamonds of -gems als inkomen.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ RISKS ============ -->
+  <section id="risicos">
+    <h2>Risico's 2025–2026 — waarom je je eigen kopieën nodig hebt</h2>
+    <p class="sub">Elk platform hieronder kan verdwijnen, verhuizen of zijn regels omgooien. Eigen je master-cards én je publiekslijst (e-mail/Discord).</p>
+
+    <div class="risk"><h3>Character.AI zit in Chapter 11 — verkoop in afwachting</h3>
+      <p>Ingediend op <b>12 okt 2026</b> (Delaware, nr. 26-11603-BLS). Een Disney-affiliate was stalking-horse met $20M voor een licentie op een deel van de IP; de veiling van <b>1 dec 2026</b> werd gewonnen door Smirks and Pangs Acquisition LLC voor &gt;$32M (incl. $24,7M cash) voor de app/modellen/userdata; hoorzitting <b>14–15 dec 2026</b>, closing verwacht ~31 dec. Volgens de filing sluit het platform als er geen koper komt. <b>Bewaar van elke Definition/lorebook je eigen kopie; bouw geen business op c.ai alleen.</b> Bronnen: <a href="https://primo.ai/wiki/Character.AI">primo.ai — Character.AI</a> · <a href="https://www.revenuememo.com/p/who-owns-character-ai">revenuememo.com — Who owns Character.AI</a></p></div>
+
+    <div class="risk"><h3>App Store-verwijderingen — golf van okt–nov 2026</h3>
+      <p>PolyBuzz ~15 okt, <b>Tipsy Chat ~21–22 okt</b> (laatst live 10–11 okt), Chai ~22 okt, Zeta 6–7 nov, Linky, EVA AI, Talkie ~18 nov — Apple verwees naar seksuele content na een onderzoek van het Bureau of Investigative Journalism; Talkies web werd ook in UK/Australië geblokkeerd. <b>Geen van alle is gestopt</b> — ze leven door op Google Play en/of web. <b>Leun dus niet op iOS-distributie; web + Android is de veerkrachtige route.</b> Bronnen: <a href="https://secretcrush.ai/blog/ai-companion-apps-removed-app-store">secretcrush.ai — AI companion apps removed</a> · <a href="https://companionhunt.com/news/tipsy-chat-app-store/">companionhunt.com — Tipsy Chat App Store</a></p></div>
+
+    <div class="risk amber"><h3>Apples nieuwe regels — deadlines lopen</h3>
+      <p>Guideline 1.2 bijgewerkt <b>16 okt 2026</b> (actief niet-consensuele intieme beelden voorkomen/verwijderen, ook AI-gegenereerd); op <b>2 nov 2026</b> kwam er een “Dating and Relationships”-descriptor — een virtuele companion met seksuele/romantische content krijgt minimaal een <b>18+-rating</b>; descriptors live sinds 16 nov; <b>alle apps moeten hun verklaringen vóór 12 jan 2027 afronden</b>. Een 18+-rating is géén leeftijdsverificatie en staat pornografische content niet toe. Bron: <a href="https://thepornspace.com/articles/apple-18-plus-rating-ai-companion-apps/">thepornspace.com — Apple 18+ rating</a></p></div>
+
+    <div class="risk amber"><h3>PolyBuzz ook weg uit Google Play</h3>
+      <p>Ergens tussen <b>26 nov en 9 dec 2026</b> verdween PolyBuzz uit Google Play (listings 404 in elk gecontroleerd land op 9 dec — Eliza Report). De webversie stond er op het moment van schrijven nog.</p></div>
+
+    <div class="risk"><h3>Moderatie is inconsistent — en verandert zonder aankondiging</h3>
+      <p>PolyBuzz' terms verbieden seksuele content terwijl de FAQ “Unrestricted” market; Chais Safety Center zegt expliciet materiaal te weigeren terwijl reviewers het in de praktijk permissief vinden; Tipsy's Terms verbieden “obscene or pornographic” terwijl het met “no boundaries” market. SpicyChat/CrushOn/Janitor verbieden minderjarige/minor-coded characters en eisen dat volwassen leeftijd expliciet is — <b>vermeld Mara's en Elias' volwassen leeftijden in de Personality/Definition op élk platform</b>. Zeta's tiener-Safe Mode produceerde in okt 2026 dialogen met seksueel geweld/dwang met minderjarige characters; Scatter Lab beloofde tiener-tijd-/betaalcaps.</p></div>
+
+    <div class="risk"><h3>Platformkrimp en domeinrisico</h3>
+      <p>Chub sneed medio 2026 de gratis tier terug naar 20 berichten/dag, depreceerde de meeste modellen en ging crypto-only ($20/mnd). Janitors janitorai.com werd op <b>19 nov 2026</b> “on hold” gezet na een “false abuse report” — de dienst verhuisde naar jani.com.</p></div>
+
+    <div class="risk amber"><h3>Betaal- en leeftijdsverificatie wordt strenger</h3>
+      <p>De UK Online Safety Act (van kracht sinds 2024, Ofcom-handhaving) en de EU DSA duwen platforms naar age-gating: PolyBuzz eist in de UK een externe leeftijdscheck (Ondato/Yoti, mogelijk ID); CaiChat eist 18+ geboortedatum + geverifieerde e-mail en in sommige landen een check; CrushOn kan identiteits-/leeftijds-/payee-verificatie eisen voor Creator Rewards; CaiChat-KYC vanaf $100; Fanvue/OnlyFans eisen ID-verificatie van de echte operator. Californiës “Adam's Law” eist vanaf <b>1 jan 2027</b> dat companion-apps de leeftijd van elke Californische gebruiker bepalen of iedereen als kind behandelen. <b>Budgetteer voor ID-checks; beloof lezers geen anonimiteit die je niet kunt garanderen, en verzamel zelf geen persoonsgegevens van lezers.</b></p></div>
+
+    <div class="risk"><h3>Onbetrouwbare verdienclaims — de basis is alles</h3>
+      <p>De breed geciteerde 2026-claim dat SpicyChat top-creators “&gt;$10.000/maand” revenue share betaalt, spreekt SpicyChats eigen docs en meerdere onafhankelijke checks tegen (geen cash, alleen leaderboard) — <b>korting erop</b>. Tipsy's “$17M MRR” en Chais “$70M ARR / 4M MAU” zijn company-/Sensor Tower-cijfers via media, geen filings. De tarieven van Botreon/CharTale/CaiChat komen van de platforms zelf — <b>verifieer de uitbetaling in-app met een kleine opname vóór je er effort op schaalt</b>. En onthoud: “creator verdient X%” betekent bijna altijd X% van een kleine interne kost (modelkost, markup of virtuele valuta), niet X% van wat de gebruiker betaalde.</p></div>
+  </section>
+
+  <!-- ============ OPEN ============ -->
+  <section id="open">
+    <h2>Niet geverifieerd — open vragen</h2>
+    <p class="sub">Deze punten kon het onderzoek op 10 dec 2026 niet bevestigen. Behandel ze als onbekend, niet als “ongeveer waar”.</p>
+    <div class="cols">
+      <div class="panel"><h3>Geld dat nog niemand heeft zien landen</h3><ul class="tight">
+        <li><b>Diamond→cash-waarde</b> op PolyBuzz en CrushOn: geen $-rate gepubliceerd op de gelezen pagina's</li>
+        <li><b>Tipsy cash-out:</b> alleen roadmap, geen live $-opname bevestigd</li>
+        <li><b>Botreon-uitbetalingen:</b> alleen de vendor-blog, geen onafhankelijk uitbetaalrapport gevonden</li>
+        <li><b>Crack:</b> % share en minimum payout niet gepubliceerd in de gevonden Engelstalige bronnen</li>
+        <li><b>SpicyChat affiliate:</b> exacte uitbetaalmethode/minimum/cookie alleen account-side zichtbaar</li>
+        <li><b>CrushOn withdrawals:</b> of ze sinds de terms van sep 2026 live zijn gegaan, is onbekend — help-pagina's zeiden in nov 2026 nog “planned”</li>
+      </ul></div>
+      <div class="panel"><h3>Overig onbekend</h3><ul class="tight">
+        <li><b>Verkeer/publiek</b> van CaiChat, CharTale en Botreon: geen betrouwbare cijfers gevonden</li>
+        <li><b>Status van de c.ai-verkoop</b> ná de hoorzitting van 14–15 dec 2026: die lag op het onderzoeksmoment nog in de toekomst — opnieuw checken vóór je handelt</li>
+        <li>Er is <b>geen platform gecontacteerd en geen account aangemaakt</b>; in-app Creator Earn-pagina's achter een login (PolyBuzz Creator Center, Talkie-FAQ-uitbetaalmechaniek) konden niet eerstehands worden bevestigd</li>
+      </ul></div>
+    </div>
+    <div class="callout" style="margin-top:16px;">
+      <p><b>De strategie in één zin:</b> SpicyChat + Janitor bouwen het publiek, CaiChat + CharTale vangen het geld uit chat, Isekai test het verhaal als spel, en Fanvue komt pas als bewezen is wie er converteert.</p>
+      <p>Mara is de bereik-machine, Elias de verdien-test — dezelfde Stone Inn, maar elk platform krijgt de versie die daar past: volledige card waar import kan, handmatige rebuild waar het moet, en nergens een expliciete card waar de regels hem verbieden.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>Over dit overzicht.</b> Gebaseerd op webonderzoek van 10 december 2026, focus 2025–2026, zonder inloggen of het invoeren van persoonsgegevens. Verkeerscijfers zijn Similarweb/Semrush-schattingen van webbezoeken. Bedragen in USD zoals de platforms ze publiceren. Controleer tarieven en regels altijd opnieuw op de officiële pagina vóór je publiceert of investeert — ze wijzigen regelmatig.</p>
+    <p><b>Belangrijkste bronnen (gelezen 10 dec 2026):</b></p>
+    <ul>
+      <li>Verified — CaiChat monetization &amp; FAQ: <a href="https://docs.caichat.ai/en/creators/monetization/">docs.caichat.ai/en/creators/monetization</a> · <a href="https://docs.caichat.ai/en/faq/">docs.caichat.ai/en/faq</a></li>
+      <li>Verified — CharTale creator earnings (bijgewerkt 23 nov 2026): <a href="https://chartale.app/creators/earn">chartale.app/creators/earn</a></li>
+      <li>Verified — Isekai Zero creator earnings &amp; affiliates: <a href="https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/creator-earnings-system">docs.isekaizero.ai — Creator Earnings</a> · <a href="https://www.isekaizero.ai/affiliates">isekaizero.ai/affiliates</a></li>
+      <li>Verified — Rubii creator earnings: <a href="https://dev.rubii.ai/tutorial/creator-earnings">dev.rubii.ai/tutorial/creator-earnings</a></li>
+      <li>Verified — PolyBuzz Creator Earn: <a href="https://app.polybuzz.ai/static/hy/poly-activity/creatorEarn/index.html">app.polybuzz.ai — Creator Earn</a></li>
+      <li>Index — verkeer okt 2026 (Similarweb): <a href="https://seektool.ai/ranking/categories/ai_roleplay">seektool.ai/ranking/categories/ai_roleplay</a></li>
+      <li>Index — SpicyChat leaderboard/affiliate: <a href="https://promote.spicychat.ai/">promote.spicychat.ai</a> · <a href="https://aipartnerguides.com/reviews/spicychat/">aipartnerguides.com/reviews/spicychat</a></li>
+      <li>Index — Botreon 30% / $0,0015 per Gem: <a href="https://botreon.com/blog/isekaizero-alternatives">botreon.com/blog/isekaizero-alternatives</a></li>
+      <li>Index — Character.AI bankruptcy: <a href="https://primo.ai/wiki/Character.AI">primo.ai/wiki/Character.AI</a> · <a href="https://www.revenuememo.com/p/who-owns-character-ai">revenuememo.com</a></li>
+      <li>Index — App Store-verwijderingen / Apple 18+: <a href="https://secretcrush.ai/blog/ai-companion-apps-removed-app-store">secretcrush.ai</a> · <a href="https://companionhunt.com/news/tipsy-chat-app-store/">companionhunt.com</a> · <a href="https://thepornspace.com/articles/apple-18-plus-rating-ai-companion-apps/">thepornspace.com</a></li>
+      <li>Index — Tipsy creator 3% gems / $17M MRR: <a href="https://botandbae.com/tipsy-chat-review/">botandbae.com/tipsy-chat-review</a></li>
+      <li>Index — Fanvue vs OnlyFans (80/20, AI-regels): <a href="https://www.highlife.media/blog/fanvue-vs-onlyfans-for-ai-creators-2026.html">highlife.media — Fanvue vs OnlyFans for AI creators 2026</a></li>
+    </ul>
+  </footer>
+</div>
+
+<script>
+(function(){
+  // Rank filter
+  var btns = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('#ranks .rank');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      b.setAttribute('aria-pressed','true');
+      var f = b.getAttribute('data-filter');
+      cards.forEach(function(c){
+        var show = (f==='all') || (c.getAttribute('data-cat')===f);
+        c.classList.toggle('hide', !show);
+      });
+    });
+  });
+  // Earnings calculator
+  var spend = document.getElementById('spend');
+  var spendVal = document.getElementById('spendVal');
+  var fills = document.querySelectorAll('.bar-fill');
+  function fmt(n){
+    return '$' + n.toLocaleString('nl-NL', {minimumFractionDigits: (n % 1 ? 2 : 0), maximumFractionDigits: 2});
+  }
+  function update(){
+    var v = parseFloat(spend.value);
+    spendVal.textContent = fmt(v);
+    fills.forEach(function(f){
+      var rate = parseFloat(f.getAttribute('data-rate'));
+      var amt = v * rate;
+      f.style.width = Math.max(1.5, rate * 100) + '%';
+      var valEl = f.closest('.bar-row').querySelector('.bar-val');
+      valEl.textContent = fmt(Math.round(amt * 100) / 100);
+    });
+  }
+  spend.addEventListener('input', update);
+  update();
+})();
+</script>
+</body>
+</html>

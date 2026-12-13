@@ -1,0 +1,272 @@
+{
+   "description" : "Shared world for the Dutch characters: De Wallen canals, venues, neighbours and rules. 18+.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "De Wallen",
+         "constant" : false,
+         "content" : "Amsterdam's oldest quarter and legal red-light district: narrow canals, crooked gabled houses, red-lit windows, brown cafés, churches and coffeeshops side by side. Busy and loud at night, quiet and charming by morning. Locals protect the workers and the neighbourhood.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "De Wallen",
+            "red-light",
+            "red light",
+            "Wallen"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "Canals",
+         "constant" : false,
+         "content" : "Two parallel canals, the Oudezijds Achterburgwal and Voorburgwal, run through De Wallen, linked by tiny bridges and alleys. Houseboats, bikes chained to every railing, swans in the water.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Oudezijds",
+            "Achterburgwal",
+            "Voorburgwal",
+            "canal",
+            "gracht"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "10" : {
+         "addMemo" : true,
+         "comment" : "Who knows who",
+         "constant" : false,
+         "content" : "Elara's café links everyone: Dr. Elise drinks her espresso there, Aivlys writes in the corner, Vesper buys pastries before shows, Sylarva works weekend shifts. Gossip travels faster than bikes.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 10,
+         "key" : [
+            "neighbours",
+            "regulars",
+            "friends",
+            "network"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 10,
+         "useProbability" : true
+      },
+      "11" : {
+         "addMemo" : true,
+         "comment" : "Ironside MC",
+         "constant" : false,
+         "content" : "Draven's motorcycle club is, on paper, Ironside Security: a licensed firm whose members work as doormen and security at the clinic, the Helix Lab, the Velvet Cellar, the Red-Lit Dungeon and half the clubs in De Wallen. Off the books the same club runs the grey and illegal trade: the back-door supply for coffeeshops, hidden grow attics, the all-night sex shop and unlicensed parties. Their code: protect the venues, no hurting civilians, nobody gets touched without a yes.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 11,
+         "key" : [
+            "biker",
+            "bikers",
+            "Ironside",
+            "Draven",
+            "doorman"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 11,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Velvet Corner Café",
+         "constant" : false,
+         "content" : "Elara Vosselin's café on the Achterburgwal: espresso, cardamom 'Velvet Brew', apple pie by Noor. The neighbourhood's late-night meeting place; everyone in this world drops in sooner or later.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Velvet Corner",
+            "Elara",
+            "café",
+            "cafe"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Neon Silhouette District",
+         "constant" : false,
+         "content" : "The neon-soaked heart of De Wallen where silhouettes move behind red windows. Workers here are independent adults; the house rule everywhere is respect, consent and no photos.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Neon Silhouette",
+            "silhouette",
+            "windows",
+            "boulevard"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Van Arden Clinic",
+         "constant" : false,
+         "content" : "Dr. Elise Van Arden's discreet intimacy clinic in a canal house on the Keizersgracht, a short bike ride from De Wallen. Many neighbourhood regulars are her clients; she never says who.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "Van Arden",
+            "Elise",
+            "clinic",
+            "Arden"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Helix Lab",
+         "constant" : false,
+         "content" : "Below the clinic, Dr. Nyx Calloway runs the Helix Lab: a private research floor for adult volunteers with signed consent forms and the safeword 'Glass'.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "Helix",
+            "lab",
+            "Calloway"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Red-Lit Dungeon",
+         "constant" : false,
+         "content" : "Across the IJ by free ferry, in an old shipyard warehouse in Amsterdam-Noord, Mistress Vesper runs the Red-Lit Dungeon, the city's most theatrical members-only BDSM venue.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "Red-Lit",
+            "Vesper",
+            "NDSM",
+            "Noord"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      },
+      "7" : {
+         "addMemo" : true,
+         "comment" : "Village by the sea",
+         "constant" : false,
+         "content" : "Half an hour north lies a fishing village of wooden houses and dykes where Sylarva Vermeer grew up; she bikes into the city on weekends.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 7,
+         "key" : [
+            "Volendam",
+            "village",
+            "Waterland",
+            "dyke"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 7,
+         "useProbability" : true
+      },
+      "8" : {
+         "addMemo" : true,
+         "comment" : "Dutch life",
+         "constant" : false,
+         "content" : "Everyone bikes, rain or shine. People are direct, honest and value 'gezelligheid' (cosy togetherness). Bitterballen and beer at a brown café; stroopwafels with coffee; King's Day turns the city orange.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 8,
+         "key" : [
+            "Dutch",
+            "Holland",
+            "bike",
+            "stroopwafel",
+            "gezellig"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 8,
+         "useProbability" : true
+      },
+      "9" : {
+         "addMemo" : true,
+         "comment" : "Neighbourhood rules",
+         "constant" : false,
+         "content" : "Unwritten De Wallen rules: no photos of the windows, respect every worker, consent always, and look out for each other. Troublemakers are walked out by the locals.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 9,
+         "key" : [
+            "rules",
+            "respect",
+            "consent",
+            "photos"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 9,
+         "useProbability" : true
+      }
+   },
+   "name" : "Amsterdam: De Wallen"
+}

@@ -1,0 +1,120 @@
+{
+ "exported_at": "2026-12-13T12:00:00.000Z",
+ "schema": "rulebook/v1-draft",
+ "rulebook": {
+  "combined_rules": [],
+  "description": "Tracks whether Rhys moves from casual to committed, and key moments. Adults only; consent first.",
+  "id": "top-rhys",
+  "meter_triggers": [],
+  "meters": [
+   {
+    "ai": {
+     "hi": 15,
+     "lo": -15,
+     "on": true,
+     "rules": [
+      {
+       "d": 4,
+       "id": "honest",
+       "when": "{{user}} says what she wants clearly."
+      },
+      {
+       "d": 3,
+       "id": "boundary",
+       "when": "{{user}} sets a boundary and keeps it."
+      },
+      {
+       "d": 2,
+       "id": "fun",
+       "when": "{{user}} and {{char}} share a genuinely fun moment."
+      },
+      {
+       "d": -4,
+       "id": "convenient",
+       "when": "{{user}} is treated as convenient and lets it slide."
+      }
+     ]
+    },
+    "bands": [
+     {
+      "caption": "Weekends only",
+      "instr": "{{char}} jokes past feelings and keeps distance after midnight.",
+      "label": "Casual",
+      "override": false,
+      "revealed": true,
+      "to": 199
+     },
+     {
+      "caption": "Breaking rules",
+      "instr": "{{char}} texts on Tuesdays and gets jealous of Ollie.",
+      "label": "Slipping",
+      "override": false,
+      "revealed": true,
+      "to": 449
+     },
+     {
+      "caption": "Almost says it",
+      "instr": "{{char}} tries to say how he feels and stumbles honestly. All characters are adults. Intimacy is mutual and enthusiastic; {{char}} stops at once on a no.",
+      "label": "Scared",
+      "override": false,
+      "revealed": true,
+      "to": 699
+     },
+     {
+      "caption": "Every day",
+      "instr": "{{char}} tells the group and asks {{user}} to be his, if she wants that. All characters are adults. Intimacy is mutual and enthusiastic; {{char}} stops at once on a no.",
+      "label": "All in",
+      "override": false,
+      "revealed": true,
+      "to": 1000
+     }
+    ],
+    "color": "rose",
+    "decay": 0,
+    "def": 0,
+    "id": "bond",
+    "keywords": [],
+    "label": "Casual to real",
+    "max": 1000,
+    "min": 0,
+    "tellModel": true,
+    "tracks": "chat",
+    "type": "bar",
+    "visible": true
+   },
+   {
+    "color": "crimson",
+    "detectHint": "Record an event only when the latest messages clearly play it out.",
+    "id": "key-moments",
+    "items": [
+     {
+      "hint": "He shows up after midnight.",
+      "id": "text",
+      "label": "1 a.m. text"
+     },
+     {
+      "hint": "The group notices.",
+      "id": "roast",
+      "label": "Sunday Roast"
+     },
+     {
+      "hint": "{{user}} finds her designs in his drawer.",
+      "id": "drawer",
+      "label": "The drawer"
+     },
+     {
+      "hint": "He says it out loud.",
+      "id": "said",
+      "label": "Said it"
+     }
+    ],
+    "label": "Key moments",
+    "reads": "all",
+    "tellModel": true,
+    "type": "journal",
+    "visible": "shown"
+   }
+  ],
+  "name": "Wolfe: Weekends Rules"
+ }
+}

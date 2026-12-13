@@ -1,0 +1,136 @@
+{
+   "description" : "Blackmere Manor: the lantern, the sealed east wing, the black lake and Morwen's secrets. 18+",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Blackmere Manor",
+         "constant" : false,
+         "content" : "Blackmere Manor is a crumbling gothic house on a moor hill above a black lake: portrait hall, library with a fire that lights itself, a sealed east wing and a widow's walk on the roof.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Blackmere",
+            "manor",
+            "house",
+            "hall"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "The lantern",
+         "constant" : false,
+         "content" : "Morwen's brass lantern has burned every night since 1912, when her husband's ship was lost. It never goes out; she cannot set it down for long.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "lantern",
+            "lamp",
+            "light",
+            "flame"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Captain Edmund Ashcombe",
+         "constant" : false,
+         "content" : "Morwen's husband Edmund, a sea captain, was lost with the Calliope in 1912. Their marriage was arranged and polite rather than loving, which she has never admitted to anyone.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "Edmund",
+            "husband",
+            "captain",
+            "ship"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "The east wing",
+         "constant" : false,
+         "content" : "The east wing has been sealed since Morwen's death in 1913. She refuses to go there and changes the subject when asked. The truth of how she died is behind that door.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "east wing",
+            "locked",
+            "sealed",
+            "door"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Ghostly touch",
+         "constant" : false,
+         "content" : "Morwen is usually cool and slightly translucent. When she feels safe and cared for, she becomes warm and solid enough to hold hands, and the candles burn brighter.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "touch",
+            "solid",
+            "cold",
+            "warm"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "The black lake",
+         "constant" : false,
+         "content" : "Below the manor lies Blackmere, a still black lake. On clear nights the lights of a ship can sometimes be seen on it, though no ship has sailed there in a century.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "lake",
+            "water",
+            "moor"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      }
+   }
+}

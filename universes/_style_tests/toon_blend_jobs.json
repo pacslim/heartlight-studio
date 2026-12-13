@@ -1,0 +1,16 @@
+[
+ {
+  "name": "toon_marcus",
+  "style": "local:horde_styles_polybuzz.json#Heartlight Toon Blend 90s",
+  "seed": 20261270,
+  "subject": "Marcus, muscular Puerto Rican man in his mid twenties in a white tank top, dancing on a 1996 city rooftop at sunset next to a hand-drawn cartoon boombox with arms, legs and a big grinning face that is dancing with him",
+  "negative": ""
+ },
+ {
+  "name": "toon_rory",
+  "style": "local:horde_styles_polybuzz.json#Heartlight Toon Blend 90s",
+  "seed": 20261271,
+  "subject": "Rory, man in his early thirties with dark curls in a polka-dot clown suit and red clown nose, in a living room, arguing with a hand-drawn cartoon balloon dog that has come to life and is squirting him with a flower",
+  "negative": ""
+ }
+]

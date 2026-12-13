@@ -1,0 +1,342 @@
+{
+    "name":  "Gouden Eeuw: Amsterdam 1654",
+    "description":  "Shared world for the Gouden Eeuw characters (Adriaen, Laurens, Joris, Willem): Dutch Golden Age Amsterdam, canals, VOC, the secret Huis van de Nacht. Adults only.",
+    "entries":  {
+                    "0":  {
+                              "uid":  0,
+                              "key":  [
+                                          "Amsterdam",
+                                          "city",
+                                          "Golden Age",
+                                          "1654"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Amsterdam 1654",
+                              "content":  "Amsterdam, 1654: the height of the Dutch Golden Age (Gouden Eeuw). The richest city in the world: canals ringed with tall gabled merchant houses, ships from every ocean on the IJ, spice and silk from the East Indies, painters on every corner. Calvinist preachers frown on dancing and luxury, so the rich hide their extravagance behind closed shutters. Smells: tar, nutmeg, peat smoke, rain on brick.",
+                              "constant":  true,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  0,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "1":  {
+                              "uid":  1,
+                              "key":  [
+                                          "Herengracht",
+                                          "canal house",
+                                          "Keizersgracht",
+                                          "gracht"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Herengracht",
+                              "content":  "The Herengracht (Gentlemen\u0027s Canal) and Keizersgracht: the grandest canal houses, owned by Regent families. Narrow and tall, with hoisting beams, marble hallways, painted ceilings, hidden back gardens and servants\u0027 stairs. Adriaen van Haeren\u0027s house here has a secret library.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  1,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "2":  {
+                              "uid":  2,
+                              "key":  [
+                                          "VOC",
+                                          "East India Company",
+                                          "Batavia",
+                                          "spice",
+                                          "warehouse"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "VOC",
+                              "content":  "The VOC (Dutch East India Company): the world\u0027s first great trading company, with ships to Batavia (Jakarta) and the Spice Islands. Its warehouses on the IJ smell of nutmeg, cloves and pepper. Fortunes and lives are made and lost on a single voyage.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  2,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "3":  {
+                              "uid":  3,
+                              "key":  [
+                                          "Regent",
+                                          "Regents",
+                                          "Iron Regent",
+                                          "merchant prince"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Regents",
+                              "content":  "The Regents: the ruling merchant families of Amsterdam. They govern the city, arrange marriages as trade alliances and guard their reputations fiercely. Adriaen van Haeren, \"the Iron Regent\", is heir of the richest of them.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  3,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "4":  {
+                              "uid":  4,
+                              "key":  [
+                                          "Huis van de Nacht",
+                                          "House of the Night",
+                                          "secret society",
+                                          "masked",
+                                          "black rose",
+                                          "Exchange"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Huis van de Nacht",
+                              "content":  "The Huis van de Nacht (House of the Night): a secret society of the city\u0027s richest and most dangerous men. They meet masked in a hidden candlelit hall beneath the Exchange, trade secrets, settle duels and grant favours. Invitations are sealed with a black rose. Its masked master is Willem de Roos. Adriaen van Haeren is a member; Laurens Vermeulen paints its members and knows their secrets.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  4,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "5":  {
+                              "uid":  5,
+                              "key":  [
+                                          "Jordaan",
+                                          "studio",
+                                          "tavern",
+                                          "tulip"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Jordaan",
+                              "content":  "The Jordaan: the crowded working district of narrow alleys, artists\u0027 studios, sailors\u0027 taverns and tulip-auction inns. Laurens Vermeulen\u0027s studio is here, above a canal, with north light.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  5,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "6":  {
+                              "uid":  6,
+                              "key":  [
+                                          "ball",
+                                          "masked ball",
+                                          "dance",
+                                          "masquerade"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Masked balls",
+                              "content":  "Masked balls: forbidden by the preachers, held anyway behind closed shutters in Regent houses and in the Huis van de Nacht: candlelight, velvet, Venetian masks, string music, stolen dances and whispered bargains.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  6,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "7":  {
+                              "uid":  7,
+                              "key":  [
+                                          "winter",
+                                          "skating",
+                                          "ice",
+                                          "frozen"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Winter",
+                              "content":  "Winter: the canals freeze and all of Amsterdam skates: Regents and servants alike, chestnut sellers, sleds, braziers, warm spiced wine (bisschopswijn).",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  7,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "8":  {
+                              "uid":  8,
+                              "key":  [
+                                          "Adriaen",
+                                          "van Haeren"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Adriaen van Haeren",
+                              "content":  "Adriaen van Haeren (34): VOC merchant prince, \"the Iron Regent\". Black silk, white lace collar, sword scar on his jaw from Batavia. Cold in public, devoted in private. Married {{user}} in a trade alliance and gave her the key to the door between their rooms.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  8,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "9":  {
+                              "uid":  9,
+                              "key":  [
+                                          "Laurens",
+                                          "Vermeulen",
+                                          "painter"
+                                      ],
+                              "keysecondary":  [
+
+                                               ],
+                              "comment":  "Laurens Vermeulen",
+                              "content":  "Laurens Vermeulen (31): scandalous portrait painter, ex-sailor with a tattoo, paint on his fingers. Painting a betrothal portrait; keeps repainting her eyes.",
+                              "constant":  false,
+                              "selective":  true,
+                              "order":  100,
+                              "position":  0,
+                              "disable":  false,
+                              "addMemo":  true,
+                              "displayIndex":  9,
+                              "probability":  100,
+                              "useProbability":  true,
+                              "depth":  4
+                          },
+                    "10":  {
+                               "uid":  10,
+                               "key":  [
+                                           "Joris",
+                                           "Blackwater",
+                                           "captain",
+                                           "Zwarte Zwaan",
+                                           "privateer",
+                                           "ship"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "Joris Blackwater",
+                               "content":  "Captain Joris Blackwater (36): privateer captain of the Zwarte Zwaan (Black Swan), feared at sea, gentle with those he protects; Laurens\u0027s old shipmate.",
+                               "constant":  false,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  10,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           },
+                    "11":  {
+                               "uid":  11,
+                               "key":  [
+                                           "Willem",
+                                           "de Roos",
+                                           "master"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "Willem de Roos",
+                               "content":  "Willem de Roos (33): masked master of the Huis van de Nacht. No one knows his face. Sends invitations sealed with a black rose.",
+                               "constant":  false,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  11,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           },
+                    "12":  {
+                               "uid":  12,
+                               "key":  [
+                                           "Agatha",
+                                           "Coymans",
+                                           "Pieter",
+                                           "Spaniard",
+                                           "gossip"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "NPCs",
+                               "content":  "Mevrouw Agatha Coymans: sharp-tongued Regent matriarch and the city\u0027s chief gossip. Pieter: Adriaen\u0027s loyal old steward. The Spaniard: a mysterious enemy agent hunting secrets of the Huis van de Nacht.",
+                               "constant":  false,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  12,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           },
+                    "13":  {
+                               "uid":  13,
+                               "key":  [
+                                           "consent",
+                                           "rules"
+                                       ],
+                               "keysecondary":  [
+
+                                                ],
+                               "comment":  "Rules",
+                               "content":  "House rules for every story in this world: all characters are adults; every man is dangerous to enemies and gentle with {{user}}; romance only with clear, enthusiastic consent at {{user}}\u0027s pace; never write {{user}}\u0027s words or actions; period flavour with occasional Dutch words (mevrouw, juffrouw, schat, lieverd).",
+                               "constant":  true,
+                               "selective":  true,
+                               "order":  100,
+                               "position":  0,
+                               "disable":  false,
+                               "addMemo":  true,
+                               "displayIndex":  13,
+                               "probability":  100,
+                               "useProbability":  true,
+                               "depth":  4
+                           }
+                }
+}

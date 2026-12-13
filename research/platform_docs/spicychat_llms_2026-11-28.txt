@@ -1,0 +1,83 @@
+# SpicyChat
+
+> Agents can also search and read this documentation through its [MCP server](https://docs.spicychat.ai/~gitbook/mcp).
+
+## Spicychat
+
+- [Welcome to SpicyChat.AI](https://docs.spicychat.ai/welcome-to-spicychat.ai.md)
+- [Profile Settings](https://docs.spicychat.ai/product-guides/profile-settings.md)
+- [Characters](https://docs.spicychat.ai/product-guides/characters.md)
+- [Character Chats](https://docs.spicychat.ai/product-guides/character-chats.md)
+- [Chat Appearance](https://docs.spicychat.ai/product-guides/character-chats/chat-appearance.md): Make your chats look the way you want, with themes, colors, fonts and bubble styles
+- [Group Chat](https://docs.spicychat.ai/product-guides/group-chat.md): Roleplay like never before
+- [Creating Chatbots](https://docs.spicychat.ai/product-guides/creating-chatbots.md)
+- [Name](https://docs.spicychat.ai/product-guides/creating-chatbots/name.md)
+- [Title](https://docs.spicychat.ai/product-guides/creating-chatbots/title.md)
+- [Greeting](https://docs.spicychat.ai/product-guides/creating-chatbots/greeting.md)
+- [Personality](https://docs.spicychat.ai/product-guides/creating-chatbots/personality.md)
+- [Visibility](https://docs.spicychat.ai/product-guides/creating-chatbots/visibility.md)
+- [Avatar](https://docs.spicychat.ai/product-guides/creating-chatbots/avatar.md)
+- [Tags](https://docs.spicychat.ai/product-guides/creating-chatbots/tags.md)
+- [Advanced Settings](https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings.md)
+- [Creators](https://docs.spicychat.ai/product-guides/creators.md)
+- [Creator's Leaderboard](https://docs.spicychat.ai/product-guides/creators/creators-leaderboard.md)
+- [Creator Analytics](https://docs.spicychat.ai/product-guides/creators/creator-analytics.md)
+- [Director Mode](https://docs.spicychat.ai/product-guides/director-mode.md)
+- [Search Command](https://docs.spicychat.ai/product-guides/search-command.md)
+- [Lorebook](https://docs.spicychat.ai/product-guides/lorebook.md)
+- [Rulebooks](https://docs.spicychat.ai/product-guides/rulebooks.md)
+- [Your first Rulebook in 10 minutes](https://docs.spicychat.ai/product-guides/rulebooks/your-first-rulebook-in-10-minutes.md)
+- [Using a Rulebook in chat](https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat.md)
+- [Meters](https://docs.spicychat.ai/product-guides/rulebooks/meters.md)
+- [Making meters move](https://docs.spicychat.ai/product-guides/rulebooks/making-meters-move.md)
+- [Influence rules](https://docs.spicychat.ai/product-guides/rulebooks/influence-rules.md)
+- [Playtest and checks](https://docs.spicychat.ai/product-guides/rulebooks/playtest-and-checks.md)
+- [Visibility, review and versions](https://docs.spicychat.ai/product-guides/rulebooks/visibility-review-and-versions.md)
+- [Import, export and AI](https://docs.spicychat.ai/product-guides/rulebooks/import-export-and-ai.md)
+- [Examples to clone](https://docs.spicychat.ai/product-guides/rulebooks/examples-to-clone.md)
+- [Common recipes](https://docs.spicychat.ai/product-guides/rulebooks/common-recipes.md)
+- [Troubleshooting, FAQ and limits](https://docs.spicychat.ai/product-guides/rulebooks/troubleshooting-faq-and-limits.md)
+- [Premium Features](https://docs.spicychat.ai/product-guides/premium-features.md)
+- [User Personas](https://docs.spicychat.ai/product-guides/premium-features/user-personas.md)
+- [Conversation Images](https://docs.spicychat.ai/product-guides/premium-features/conversation-images.md)
+- [Text-to-Speech](https://docs.spicychat.ai/product-guides/premium-features/text-to-speech.md)
+- [Custom Voices](https://docs.spicychat.ai/product-guides/premium-features/text-to-speech/custom-voices.md)
+- [Memory](https://docs.spicychat.ai/product-guides/premium-features/memory.md): How characters remember the important details of your chats
+- [AI Models](https://docs.spicychat.ai/product-guides/premium-features/ai-models.md)
+- [DeepSeek V3](https://docs.spicychat.ai/product-guides/premium-features/ai-models/deepseek-v3.md)
+- [Memory Manager](https://docs.spicychat.ai/product-guides/premium-features/memory-manager.md): See, add, pin, edit and delete what a character remembers
+- [Community Guidelines](https://docs.spicychat.ai/community-guidelines.md)
+- [Tokens & Context](https://docs.spicychat.ai/advanced/tokens-and-context.md)
+- [Generation Settings](https://docs.spicychat.ai/advanced/generation-settings.md)
+- [Generation Presets](https://docs.spicychat.ai/advanced/generation-settings/generation-presets.md)
+- [Markdowns](https://docs.spicychat.ai/advanced/markdowns.md)
+- [Image Prompts](https://docs.spicychat.ai/advanced/image-prompts.md)
+- [Importing Characters](https://docs.spicychat.ai/advanced/importing-characters.md)
+- [Mobile Apps](https://docs.spicychat.ai/advanced/mobile-apps.md)
+- [Age Verification](https://docs.spicychat.ai/advanced/age-verification.md)
+- [FAQs](https://docs.spicychat.ai/faqs.md): Frequently Asked Questions
+- [Support](https://docs.spicychat.ai/support.md)
+- [September 2026 Pricing Update FAQ](https://docs.spicychat.ai/september-2026-pricing-update-faq.md): Everything you need to know about the pricing change that took effect on September 8, 2026.
+- [iOS App Notice](https://docs.spicychat.ai/ios-app-notice.md): August 27, 2025
+- [Security & Vulnerability Reporting](https://docs.spicychat.ai/security-and-vulnerability-reporting.md)
+- [OpenAI API](https://docs.spicychat.ai/archive/openai-api.md)
+
+
+---
+
+# Agent Instructions
+This documentation is published with GitBook. GitBook is the documentation platform designed so that both humans and AI agents can read, navigate, and reason over technical content effectively. Learn more at gitbook.com.
+
+## Querying This Documentation
+This site has an agentic ask interface you may use to query the documentation dynamically by asking a question.
+
+Perform an HTTP GET request on the following URL with the `ask` and `goal` query parameters:
+
+```
+GET https://docs.spicychat.ai/index.md?ask=<question>&goal=<user_goal>
+```
+
+`ask` is the immediate question: it should be specific, self-contained, and written in natural language.
+`goal` is what the user is ultimately trying to achieve, the reason they need the answer. Sharing it helps GitBook give you a better, more relevant answer. A goal is most helpful when it describes the outcome the user wants rather than restating the question. For example, with `ask=how do I create an API token`, a goal like `automate deployments from our CI pipeline` lets GitBook tailor the answer to that use case.
+
+The response will contain a direct answer to the question and relevant excerpts and sources from the documentation.

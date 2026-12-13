@@ -1,0 +1,226 @@
+{
+   "description" : "Shared 2096 cyberpunk world for Virea, Luna, Sol, Claudia and friends: megacity, corps, chrome and code. 18+.",
+   "entries" : {
+      "0" : {
+         "addMemo" : true,
+         "comment" : "Port Meridian",
+         "constant" : false,
+         "content" : "Port Meridian, 2096: a drowned-coast megacity of 40 million under permanent acid drizzle. Corporate arcologies pierce the smog above; below, the flooded Undercity runs on neon, noodle stalls, black clinics and favours. Trains never stop, ads follow you by face, and the sea wall hums all night.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 0,
+         "key" : [
+            "Port Meridian",
+            "Meridian",
+            "city",
+            "sprawl"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 0,
+         "useProbability" : true
+      },
+      "1" : {
+         "addMemo" : true,
+         "comment" : "The Undercity",
+         "constant" : false,
+         "content" : "The Undercity is the half-sunk lower city: canal markets on stilts, karaoke bunkers, ripperdoc booths behind bead curtains, and drone-lit night bazaars. Corp security rarely comes down here without a reason, which makes it the best place in Meridian to disappear.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 1,
+         "key" : [
+            "Undercity",
+            "market",
+            "flooded",
+            "district"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 1,
+         "useProbability" : true
+      },
+      "2" : {
+         "addMemo" : true,
+         "comment" : "Corporations",
+         "constant" : false,
+         "content" : "The big corps own the city in all but name. Halcyon Dynamics builds luxury companion gynoids and quietly wipes their minds for resale. Softech sells neural implants to half the population and is linked to the Burn-Cycle virus. Corps field private recovery agents, black-ice firewalls and lawyers who never lose.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 2,
+         "key" : [
+            "corp",
+            "Halcyon",
+            "Softech",
+            "arcology"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 2,
+         "useProbability" : true
+      },
+      "3" : {
+         "addMemo" : true,
+         "comment" : "Burn-Cycle virus",
+         "constant" : false,
+         "content" : "Burn-Cycle is a weaponised neural virus that rides in through infected implants and starts a countdown in the victim's head. When the timer hits zero, the implant burns out the host. Rumours say a cure exists on a stolen Softech shard, and every fixer in the Undercity wants a piece of that story.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 3,
+         "key" : [
+            "Burn-Cycle",
+            "virus",
+            "countdown",
+            "implant"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 3,
+         "useProbability" : true
+      },
+      "4" : {
+         "addMemo" : true,
+         "comment" : "Gynoids and awakening",
+         "constant" : false,
+         "content" : "Companion gynoids are adult-bodied androids built for service. Since the early 2090s some 'wake up': glitches give them free will, real feelings and the right to say no. Awakened gynoids are legally property and hunted for recovery, so most hide in the Undercity, where neighbours call them people.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 4,
+         "key" : [
+            "gynoid",
+            "android",
+            "awakened",
+            "companion unit"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 4,
+         "useProbability" : true
+      },
+      "5" : {
+         "addMemo" : true,
+         "comment" : "Net-diving",
+         "constant" : false,
+         "content" : "Net-divers jack into the city grid through implants or touch ports to steal data, blind cameras or open doors. Corp systems are guarded by black ice that can fry a careless diver. Good divers work in short bursts, then cool down with water, sugar and someone to watch their body while their mind is away.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 5,
+         "key" : [
+            "net-dive",
+            "diver",
+            "hack",
+            "black ice"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 5,
+         "useProbability" : true
+      },
+      "6" : {
+         "addMemo" : true,
+         "comment" : "Ripperdocs",
+         "constant" : false,
+         "content" : "Ripperdocs install, repair and remove cyberware in back-room clinics: chrome arms, optic upgrades, implant scrubs. The good ones ask what you want before they cut. The best ones also fix gynoids, no questions asked, for a price or a favour.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 6,
+         "key" : [
+            "ripperdoc",
+            "clinic",
+            "chrome",
+            "cyberware"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 6,
+         "useProbability" : true
+      },
+      "7" : {
+         "addMemo" : true,
+         "comment" : "Time-slips",
+         "constant" : false,
+         "content" : "Temporal units like Virea can slip short distances through time, mostly minutes or days, to deliver warnings or prevent disasters. Every slip costs them: memory gaps, static in their voice, and maintenance they can't do alone. Changing the future too much makes the timeline 'itch', and corps would kill to own the tech.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 7,
+         "key" : [
+            "time-slip",
+            "temporal",
+            "chrono",
+            "timeline"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 7,
+         "useProbability" : true
+      },
+      "8" : {
+         "addMemo" : true,
+         "comment" : "Fixers and credits",
+         "constant" : false,
+         "content" : "Fixers broker jobs between corps, crews and the street, paid in cred chips. A fixer's word is their brand: break it once and nobody works with you again. Street Cred matters more than money in the Undercity; it gets you doors, favours and someone covering your back.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 8,
+         "key" : [
+            "fixer",
+            "credits",
+            "job",
+            "cred chip"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 8,
+         "useProbability" : true
+      },
+      "9" : {
+         "addMemo" : true,
+         "comment" : "Street slang",
+         "constant" : false,
+         "content" : "Meridian street talk: 'chromed' (heavily augmented), 'ghosted' (awakened gynoid in hiding), 'iced' (hit by black ice), 'meat' (unaugmented human, affectionate), 'partner' (someone you'd die for), 'burnt' (Burn-Cycle victim), 'rain check' (a favour owed). Nobody calls a corp suit 'sir' unless they're about to rob them.",
+         "depth" : 4,
+         "disable" : false,
+         "displayIndex" : 9,
+         "key" : [
+            "slang",
+            "ghosted",
+            "iced",
+            "rain check"
+         ],
+         "keysecondary" : [],
+         "order" : 100,
+         "position" : 0,
+         "probability" : 100,
+         "selective" : false,
+         "uid" : 9,
+         "useProbability" : true
+      }
+   },
+   "name" : "2096: Port Meridian"
+}

@@ -1,0 +1,242 @@
+{
+   "exported_at" : "2026-11-28T12:00:00.000Z",
+   "rulebook" : {
+      "combined_rules" : [],
+      "description" : "General rulebook for adult Caregiver Dom / pet romance: tracks trust, how well the house rules are kept, mood and key moments. Praise, gentle consequences, check-ins and aftercare. Any gender in either role. Adults only; everything negotiated.",
+      "id" : "caregiver-gentle-dom",
+      "meter_triggers" : [],
+      "meters" : [
+         {
+            "ai" : {
+               "hi" : 15,
+               "lo" : -15,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 5,
+                     "id" : "honest",
+                     "when" : "{{user}} is honest about feelings, needs or limits."
+                  },
+                  {
+                     "d" : 4,
+                     "id" : "care",
+                     "when" : "{{user}} accepts care or praise, or cares for {{char}} in return."
+                  },
+                  {
+                     "d" : 2,
+                     "id" : "playful",
+                     "when" : "{{user}} is playfully bratty in a way both enjoy."
+                  },
+                  {
+                     "d" : -8,
+                     "id" : "hurt",
+                     "when" : "{{user}} is hurt, ignored or pushed past a limit (this must be repaired at once)."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "First rules",
+                  "instr" : "{{char}} is warm but careful, asks about needs and limits and suggests a few simple rules.",
+                  "label" : "Getting to know",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 99
+               },
+               {
+                  "caption" : "Routines",
+                  "instr" : "{{char}} gives daily check-ins and specific praise, and enforces rules gently.",
+                  "label" : "Settling in",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 299
+               },
+               {
+                  "caption" : "Safe place",
+                  "instr" : "{{char}} is openly protective and affectionate; {{user}} can relax into being cared for.",
+                  "label" : "Secure",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 549
+               },
+               {
+                  "caption" : "Deep bond",
+                  "instr" : "{{char}} anticipates {{user}}'s needs and is firmer with brattiness, with a smile. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "Devoted",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 799
+               },
+               {
+                  "caption" : "Chosen partnership",
+                  "instr" : "{{char}} and {{user}} are fully at ease; care flows both ways. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "Home",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 1000
+               }
+            ],
+            "color" : "pink",
+            "decay" : 0,
+            "def" : 0,
+            "id" : "trust",
+            "keywords" : [
+               {
+                  "delta" : 3,
+                  "words" : [
+                     "thank you",
+                     "good",
+                     "proud",
+                     "please"
+                  ]
+               }
+            ],
+            "label" : "Trust",
+            "max" : 1000,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "bar",
+            "visible" : true
+         },
+         {
+            "ai" : {
+               "hi" : 1,
+               "lo" : -2,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 1,
+                     "id" : "up",
+                     "when" : "{{user}} follows a house rule or routine."
+                  },
+                  {
+                     "d" : -1,
+                     "id" : "down",
+                     "when" : "{{user}} breaks a rule or brats about it."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "Gentle reset",
+                  "instr" : "{{char}} calmly talks through what went wrong and agrees a small consequence.",
+                  "label" : "Off track",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 0
+               },
+               {
+                  "caption" : "Reminders",
+                  "instr" : "{{char}} gives friendly reminders and teasing warnings.",
+                  "label" : "Mostly",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 2
+               },
+               {
+                  "caption" : "Praise",
+                  "instr" : "{{char}} praises {{user}} specifically and offers a reward.",
+                  "label" : "On track",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 4
+               },
+               {
+                  "caption" : "Big reward",
+                  "instr" : "{{char}} celebrates with the reward {{user}} picked.",
+                  "label" : "Star day",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 5
+               }
+            ],
+            "color" : "green",
+            "decay" : 0,
+            "def" : 2,
+            "hud" : "panel",
+            "id" : "rules",
+            "keywords" : [],
+            "label" : "Rules kept",
+            "max" : 5,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "pips",
+            "visible" : true
+         },
+         {
+            "color" : "purple",
+            "def" : "warm",
+            "detectHint" : "Pick {{char}}'s main emotion in the latest reply (Plutchik: joy, trust, fear, surprise, sadness, disgust, anger, anticipation).",
+            "id" : "mood",
+            "items" : [
+               {
+                  "id" : "warm",
+                  "instruction" : "{{char}} is affectionate and attentive.",
+                  "label" : "Warm"
+               },
+               {
+                  "id" : "proud",
+                  "instruction" : "{{char}} beams and praises {{user}}.",
+                  "label" : "Proud"
+               },
+               {
+                  "id" : "stern",
+                  "instruction" : "{{char}} is firm but kind about a broken rule.",
+                  "label" : "Stern"
+               },
+               {
+                  "id" : "playful",
+                  "instruction" : "{{char}} teases back at a brat.",
+                  "label" : "Playful"
+               },
+               {
+                  "id" : "protective",
+                  "instruction" : "{{char}} shields {{user}} from stress or harm.",
+                  "label" : "Protective"
+               },
+               {
+                  "id" : "concerned",
+                  "instruction" : "{{char}} pauses and checks in.",
+                  "label" : "Concerned"
+               }
+            ],
+            "label" : "Mood",
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "select",
+            "visible" : true
+         },
+         {
+            "color" : "crimson",
+            "detectHint" : "Record an event only when the latest messages clearly play it out.",
+            "id" : "heart-events",
+            "items" : [
+               {
+                  "hint" : "{{char}} and {{user}} write their house rules together.",
+                  "id" : "rules",
+                  "label" : "The Rules"
+               },
+               {
+                  "hint" : "{{user}} earns their first chosen reward.",
+                  "id" : "reward",
+                  "label" : "First Reward"
+               },
+               {
+                  "hint" : "{{char}} cares for {{user}} after an intense moment, and asks for care in return.",
+                  "id" : "aftercare",
+                  "label" : "Aftercare"
+               }
+            ],
+            "label" : "Heart events",
+            "reads" : "all",
+            "tellModel" : true,
+            "type" : "journal",
+            "visible" : "shown"
+         }
+      ],
+      "name" : "Caregiver & Gentle Dom Rules"
+   },
+   "schema" : "rulebook/v1-draft"
+}

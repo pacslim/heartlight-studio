@@ -1,0 +1,34 @@
+[
+ {
+  "name": "dante",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, romance novel cover, {p}, handsome adult man, mature masculine face, stage spotlight, glitter haze, warm gold and crimson lighting, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, female, woman, nude, naked, genitals, anime chibi, cartoon, 3d render, celebrity, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, fused fingers, deformed, two men, duplicate",
+  "seed": 20261240,
+  "subject": "solo portrait of Dante Alvarez, Latino man in his early thirties, short dark hair, trimmed beard, warm brown eyes, muscular, open firefighter turnout jacket with yellow reflective stripes over bare chest, suspenders, confident grin, smoky stage",
+  "negative": "helmet covering face"
+ },
+ {
+  "name": "malcolm",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, romance novel cover, {p}, handsome adult man, mature masculine face, stage spotlight, glitter haze, warm gold and crimson lighting, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, female, woman, nude, naked, genitals, anime chibi, cartoon, 3d render, celebrity, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, fused fingers, deformed, two men, duplicate",
+  "seed": 20261241,
+  "subject": "solo portrait of Malcolm Whitaker, tall Black man in his mid thirties, close-cropped hair, neat beard, dark eyes, tailored black tuxedo jacket open with loose bow tie, white shirt half unbuttoned, smooth gentleman smile, gold cufflinks",
+  "negative": "hat"
+ },
+ {
+  "name": "kai",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, romance novel cover, {p}, handsome adult man, mature masculine face, stage spotlight, glitter haze, warm gold and crimson lighting, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, female, woman, nude, naked, genitals, anime chibi, cartoon, 3d render, celebrity, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, fused fingers, deformed, two men, duplicate",
+  "seed": 20261242,
+  "subject": "solo portrait of Kai Mahoe, Polynesian man in his late twenties, long black hair tied in a bun, tribal shoulder tattoo, athletic surfer build, open white linen shirt, flower lei, playful laugh, tiki torches on stage",
+  "negative": "fire on body"
+ },
+ {
+  "name": "finn",
+  "style": "58cbfc08-5674-47cb-8d69-ab71ed85a55a",
+  "template": "masterpiece, best quality, semi-realistic digital painting, romance novel cover, {p}, handsome adult man, mature masculine face, stage spotlight, glitter haze, warm gold and crimson lighting, detailed skin and fabric, three-quarter body ### {np}, child, teen, young-looking, female, woman, nude, naked, genitals, anime chibi, cartoon, 3d render, celebrity, text, watermark, logo, lowres, blurry, bad anatomy, bad hands, extra fingers, fused fingers, deformed, two men, duplicate",
+  "seed": 20261243,
+  "subject": "solo portrait of Finn O'Rourke, Irish man in his late twenties, messy copper red hair, freckles, green eyes, broad shoulders, open denim shirt, cowboy hat tipped back, bashful lopsided grin, hay bales and string lights",
+  "negative": "gun"
+ }
+]

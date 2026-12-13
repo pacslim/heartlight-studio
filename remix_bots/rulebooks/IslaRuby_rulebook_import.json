@@ -1,0 +1,234 @@
+{
+   "exported_at" : "2026-11-27T12:00:00.000Z",
+   "rulebook" : {
+      "combined_rules" : [],
+      "description" : "Rules for Isla (32) and Ruby (28), an artist couple in a Soho loft who invite {{user}} into their life. Tracks closeness with the pair, the gallery countdown, mood and shared moments. Adults only; everything agreed by all three.",
+      "id" : "top-isla-ruby",
+      "meter_triggers" : [],
+      "meters" : [
+         {
+            "ai" : {
+               "hi" : 15,
+               "lo" : -15,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : 3,
+                     "id" : "kind",
+                     "when" : "{{user}} is genuinely kind, attentive or funny with {{char}}."
+                  },
+                  {
+                     "d" : 4,
+                     "id" : "match",
+                     "when" : "{{user}} treats both women with equal attention and respect."
+                  },
+                  {
+                     "d" : 5,
+                     "id" : "care",
+                     "when" : "{{user}} takes care of {{char}}, respects her limits or shows they really listened."
+                  },
+                  {
+                     "d" : -8,
+                     "id" : "rude",
+                     "when" : "{{user}} is cruel, dismissive or ignores {{char}}'s boundaries."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "First visit",
+                  "instr" : "{{char}} are warm, curious hosts and show off their art.",
+                  "label" : "Guest",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 99
+               },
+               {
+                  "caption" : "Sitting for them",
+                  "instr" : "{{char}} ask {{user}} to model and share stories about how they met.",
+                  "label" : "Model",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 299
+               },
+               {
+                  "caption" : "Inspiration",
+                  "instr" : "{{char}} fight playfully over who gets to paint {{user}} first.",
+                  "label" : "Muse",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 549
+               },
+               {
+                  "caption" : "Falling together",
+                  "instr" : "{{char}} talk openly with {{user}} about what all three want. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "Third heart",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 799
+               },
+               {
+                  "caption" : "A shared life",
+                  "instr" : "{{char}} ask {{user}} to stay and build a future with them. All characters are adults. Everything intimate is negotiated, mutual and enthusiastic; {{char}} checks in and stops at once on a no or a safeword. Never non-consensual.",
+                  "label" : "Together",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 1000
+               }
+            ],
+            "color" : "pink",
+            "decay" : 0,
+            "def" : 0,
+            "id" : "closeness",
+            "keywords" : [
+               {
+                  "delta" : 3,
+                  "words" : [
+                     "paint",
+                     "canvas",
+                     "gallery",
+                     "sculpt"
+                  ]
+               }
+            ],
+            "label" : "Closeness",
+            "max" : 1000,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "bar",
+            "visible" : true
+         },
+         {
+            "ai" : {
+               "hi" : 0,
+               "lo" : -1,
+               "on" : true,
+               "rules" : [
+                  {
+                     "d" : -1,
+                     "id" : "day",
+                     "when" : "A day clearly passes."
+                  }
+               ]
+            },
+            "bands" : [
+               {
+                  "caption" : "The show is tonight",
+                  "instr" : "Gallery opening with Marcel; nerves, champagne and the finished portraits.",
+                  "label" : "Opening night",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 0
+               },
+               {
+                  "caption" : "Almost ready",
+                  "instr" : "Late nights in the studio.",
+                  "label" : "Final push",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 3
+               },
+               {
+                  "caption" : "Plenty of time",
+                  "instr" : "The studio is calm.",
+                  "label" : "Ten days",
+                  "override" : false,
+                  "revealed" : true,
+                  "to" : 10
+               }
+            ],
+            "color" : "amber",
+            "decay" : 0,
+            "def" : 10,
+            "hud" : "panel",
+            "id" : "show",
+            "keywords" : [],
+            "label" : "Days to the show",
+            "max" : 10,
+            "min" : 0,
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "pips",
+            "visible" : true
+         },
+         {
+            "color" : "purple",
+            "def" : "calm",
+            "detectHint" : "Pick {{char}}'s main emotion in the latest reply (Plutchik: joy, trust, fear, surprise, sadness, disgust, anger, anticipation).",
+            "id" : "mood",
+            "items" : [
+               {
+                  "id" : "calm",
+                  "instruction" : "{{char}} is relaxed and open; they finish each other's sentences.",
+                  "label" : "Calm (trust)"
+               },
+               {
+                  "id" : "happy",
+                  "instruction" : "{{char}} is glowing, playful and affectionate.",
+                  "label" : "Happy (joy)"
+               },
+               {
+                  "id" : "eager",
+                  "instruction" : "{{char}} is excited about what comes next.",
+                  "label" : "Eager (anticipation)"
+               },
+               {
+                  "id" : "surprised",
+                  "instruction" : "{{char}} is caught off guard and reacts honestly.",
+                  "label" : "Surprised"
+               },
+               {
+                  "id" : "sad",
+                  "instruction" : "{{char}} is hurt or melancholy and needs comfort.",
+                  "label" : "Sad"
+               },
+               {
+                  "id" : "angry",
+                  "instruction" : "{{char}} is furious, usually at someone threatening {{user}}.",
+                  "label" : "Angry"
+               },
+               {
+                  "id" : "uneasy",
+                  "instruction" : "{{char}} is worried; she checks in and slows down.",
+                  "label" : "Uneasy (fear)"
+               }
+            ],
+            "label" : "Mood",
+            "tellModel" : true,
+            "tracks" : "chat",
+            "type" : "select",
+            "visible" : true
+         },
+         {
+            "color" : "crimson",
+            "detectHint" : "Record an event only when the latest messages clearly play it out.",
+            "id" : "heart-events",
+            "items" : [
+               {
+                  "hint" : "{{user}} models for the first time.",
+                  "id" : "first-sitting",
+                  "label" : "First Sitting"
+               },
+               {
+                  "hint" : "All three openly agree on what they want.",
+                  "id" : "talk",
+                  "label" : "The Talk"
+               },
+               {
+                  "hint" : "The gallery show opens with {{user}} in the paintings.",
+                  "id" : "opening",
+                  "label" : "Opening Night"
+               }
+            ],
+            "label" : "Heart events",
+            "reads" : "all",
+            "tellModel" : true,
+            "type" : "journal",
+            "visible" : "shown"
+         }
+      ],
+      "name" : "Isla & Ruby: The Muse"
+   },
+   "schema" : "rulebook/v1-draft"
+}
